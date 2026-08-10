@@ -8,7 +8,13 @@
 </head>
 <body>
 
-    <h1>ErgoLand</h1>
+    <header class="header">
+        <div class="logo-container">
+            <img src="logo.png" alt="ErgoLand Logo" class="logo" onerror="this.style.display='none'">
+            <h1>ErgoLand</h1>
+        </div>
+        <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+    </header>
 
     <div class="filter-bar" id="filterBar" style="display:none;"></div>
     <div id="loading" class="loading">Loading projects...</div>
