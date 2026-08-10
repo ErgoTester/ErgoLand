@@ -134,10 +134,10 @@ body {
     transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease;
     text-decoration: none;
     color: inherit;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    align-items: start;
+    justify-items: center;
     text-align: center;
     min-height: 100px;
 }
@@ -148,9 +148,10 @@ body {
 }
 
 .card h3 {
-    margin: 0 0 8px 0;
+    margin: 0 0 12px 0;
     font-size: 1.25rem;
     color: var(--text-color);
+    grid-row: 1;
 }
 
 .card .description {
@@ -159,6 +160,8 @@ body {
     background: var(--desc-bg);
     padding: 4px 8px;
     border-radius: 4px;
+    grid-row: 2;
+    align-self: end;
 }
 
 .loading,
