@@ -1,7 +1,86 @@
-h1 {
-    text-align: center;
-    margin-bottom: 20px;
+:root {
+    --bg-color: #f9f9fb;
+    --text-color: #1a1a1a;
+    --card-bg: #ffffff;
+    --card-shadow: rgba(0, 0, 0, 0.05);
+    --card-hover-shadow: rgba(0, 0, 0, 0.1);
+    --desc-bg: #f0f2f5;
+    --desc-color: #666;
+    --btn-bg: #ffffff;
+    --btn-border: #dcdfe6;
+    --btn-text: #606266;
+    --btn-active-bg: #409eff;
+    --btn-active-text: #ffffff;
+}
+
+[data-theme="dark"] {
+    --bg-color: #121212;
+    --text-color: #e0e0e0;
+    --card-bg: #1e1e1e;
+    --card-shadow: rgba(0, 0, 0, 0.3);
+    --card-hover-shadow: rgba(0, 0, 0, 0.5);
+    --desc-bg: #2a2a2a;
+    --desc-color: #b0b0b0;
+    --btn-bg: #1e1e1e;
+    --btn-border: #333333;
+    --btn-text: #b0b0b0;
+    --btn-active-bg: #409eff;
+    --btn-active-text: #ffffff;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
     font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto 30px auto;
+    padding: 0 10px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+.theme-btn {
+    background: var(--card-bg);
+    border: 1px solid var(--btn-border);
+    color: var(--text-color);
+    font-size: 1.2rem;
+    padding: 8px 12px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+}
+
+.theme-btn:hover {
+    border-color: #409eff;
 }
 
 .filter-bar {
@@ -16,9 +95,9 @@ h1 {
 }
 
 .filter-btn {
-    background-color: #ffffff;
-    border: 1px solid #dcdfe6;
-    color: #606266;
+    background-color: var(--btn-bg);
+    border: 1px solid var(--btn-border);
+    color: var(--btn-text);
     padding: 8px 16px;
     font-size: 0.95rem;
     border-radius: 20px;
@@ -32,8 +111,8 @@ h1 {
 }
 
 .filter-btn.active {
-    background-color: #409eff;
-    color: #ffffff;
+    background-color: var(--btn-active-bg);
+    color: var(--btn-active-text);
     border-color: #409eff;
 }
 
@@ -43,16 +122,16 @@ h1 {
     gap: 20px;
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 20px;
+    padding: 0 10px;
 }
 
 .card {
-    background: #ffffff;
+    background: var(--card-bg);
     border-radius: 8px;
     padding: 20px;
-    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 4px 6px var(--card-shadow);
     cursor: pointer;
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease;
     text-decoration: none;
     color: inherit;
     display: flex;
@@ -65,19 +144,19 @@ h1 {
 
 .card:hover {
     transform: translateY(-4px);
-    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 8px 12px var(--card-hover-shadow);
 }
 
 .card h3 {
     margin: 0 0 8px 0;
     font-size: 1.25rem;
-    color: #1a1a1a;
+    color: var(--text-color);
 }
 
 .card .description {
     font-size: 0.85rem;
-    color: #666;
-    background: #f0f2f5;
+    color: var(--desc-color);
+    background: var(--desc-bg);
     padding: 4px 8px;
     border-radius: 4px;
 }
@@ -86,9 +165,8 @@ h1 {
 .error {
     text-align: center;
     font-size: 1.1rem;
-    color: #666;
+    color: var(--desc-color);
     margin-top: 50px;
-    font-family: sans-serif;
 }
 
 .error {
