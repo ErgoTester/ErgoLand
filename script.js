@@ -1,5 +1,10 @@
 const apiUrl = '/api/projects';
 
+// Global state variables
+let allProjects = [];
+let customCategoryOrder = [];
+let activeCategory = null;
+
 // Theme Switcher Logic
 const themeToggle = document.getElementById('themeToggle');
 const currentTheme = localStorage.getItem('theme') || 'light';
@@ -36,7 +41,10 @@ async function fetchProjects() {
 
         const data = await response.json();
 
-        displayUI(data.projects, data.customOrder);
+        allProjects = data.projects;
+        customCategoryOrder = data.customOrder;
+
+        displayUI();
         loadingEl.style.display = 'none';
     } catch (error) {
         loadingEl.textContent = 'Could not load projects. Please check the API configuration.';
@@ -44,15 +52,15 @@ async function fetchProjects() {
     }
 }
 
-function displayUI(projects, customOrder) {
+function displayUI() {
     const filterBar = document.getElementById('filterBar');
     filterBar.style.display = 'flex';
 
-    const availableCategories = [...new Set(projects.map(p => p.category || 'Uncategorized'))];
+    const availableCategories = [...new Set(allProjects.map(p => p.category || 'Uncategorized'))];
 
     const categories = availableCategories.sort((a, b) => {
-        let indexA = customOrder.indexOf(a);
-        let indexB = customOrder.indexOf(b);
+        let indexA = customCategoryOrder.indexOf(a);
+        let indexB = customCategoryOrder.indexOf(b);
 
         if (indexA === -1) indexA = 999;
         if (indexB === -1) indexB = 999;
@@ -63,7 +71,7 @@ function displayUI(projects, customOrder) {
         return a.localeCompare(b);
     });
 
-    const activeCategory = categories.length > 0 ? categories[0] : null;
+    activeCategory = categories.length > 0 ? categories[0] : null;
 
     filterBar.innerHTML = '';
 
@@ -79,15 +87,56 @@ function displayUI(projects, customOrder) {
         btn.addEventListener('click', () => {
             document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
             btn.classList.add('active');
-            renderProjects(projects, category);
+            activeCategory = category;
+            
+            // Clear search when switching categories manually
+            document.getElementById('searchInput').value = '';
+            renderProjects(allProjects, activeCategory);
         });
 
         filterBar.appendChild(btn);
     });
 
     if (activeCategory) {
-        renderProjects(projects, activeCategory);
+        renderProjects(allProjects, activeCategory);
     }
+
+    // Search input listener
+    const searchInput = document.getElementById('searchInput');
+    searchInput.addEventListener('input', (e) => {
+        const query = e.target.value.toLowerCase().trim();
+        handleSearch(query);
+    });
+}
+
+function handleSearch(query) {
+    const gridEl = document.getElementById('grid');
+    gridEl.innerHTML = '';
+
+    if (!query) {
+        // If search is cleared, restore active category view
+        renderProjects(allProjects, activeCategory);
+        return;
+    }
+
+    // Unselect filter buttons when searching globally
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+
+    // Filter across ALL projects regardless of category
+    const matchedProjects = allProjects.filter(project => {
+        const name = (project.name || '').toLowerCase();
+        const desc = (project.description || '').toLowerCase();
+        return name.includes(query) || desc.includes(query);
+    });
+
+    if (matchedProjects.length === 0) {
+        gridEl.innerHTML = '<div class="loading">No matching projects found.</div>';
+        return;
+    }
+
+    matchedProjects.forEach(project => {
+        createCard(project, gridEl);
+    });
 }
 
 function renderProjects(projects, selectedCategory) {
@@ -99,23 +148,27 @@ function renderProjects(projects, selectedCategory) {
     );
 
     filteredProjects.forEach(project => {
-        const card = document.createElement('a');
-        card.className = 'card';
-        card.href = project.websiteLink;
-        card.target = '_blank';
-        card.rel = 'noopener noreferrer';
-
-        const title = document.createElement('h3');
-        title.textContent = (project.name || '').trim();
-        card.appendChild(title);
-
-        const descTag = document.createElement('span');
-        descTag.className = 'description';
-        descTag.textContent = project.description || 'No description available';
-        card.appendChild(descTag);
-
-        gridEl.appendChild(card);
+        createCard(project, gridEl);
     });
+}
+
+function createCard(project, container) {
+    const card = document.createElement('a');
+    card.className = 'card';
+    card.href = project.websiteLink;
+    card.target = '_blank';
+    card.rel = 'noopener noreferrer';
+
+    const title = document.createElement('h3');
+    title.textContent = (project.name || '').trim();
+    card.appendChild(title);
+
+    const descTag = document.createElement('span');
+    descTag.className = 'description';
+    descTag.textContent = project.description || 'No description available';
+    card.appendChild(descTag);
+
+    container.appendChild(card);
 }
 
 fetchProjects();
