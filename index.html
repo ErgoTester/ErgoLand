@@ -112,7 +112,6 @@
     <div id="grid" class="grid"></div>
 
     <script>
-        // Calls the Vercel Serverless API route securely
         const apiUrl = '/api/projects';
 
         async function fetchProjects() {
@@ -127,9 +126,9 @@
                     throw new Error('Failed to fetch data');
                 }
 
-                const projects = await response.json();
+                const data = await response.json();
 
-                displayUI(projects);
+                displayUI(data.projects, data.customOrder);
                 loadingEl.style.display = 'none';
             } catch (error) {
                 loadingEl.textContent = 'Could not load projects. Please check the API configuration.';
@@ -137,12 +136,25 @@
             }
         }
 
-        function displayUI(projects) {
+        function displayUI(projects, customOrder) {
             const filterBar = document.getElementById('filterBar');
             filterBar.style.display = 'flex';
 
-            const categories = [...new Set(projects.map(p => p.category || 'Uncategorized'))]
-                .sort((a, b) => a.localeCompare(b));
+            const availableCategories = [...new Set(projects.map(p => p.category || 'Uncategorized'))];
+
+            // Sort categories based on sort.json order, pushing any unlisted items to the end alphabetically
+            const categories = availableCategories.sort((a, b) => {
+                let indexA = customOrder.indexOf(a);
+                let indexB = customOrder.indexOf(b);
+
+                if (indexA === -1) indexA = 999;
+                if (indexB === -1) indexB = 999;
+
+                if (indexA !== indexB) {
+                    return indexA - indexB;
+                }
+                return a.localeCompare(b);
+            });
 
             const activeCategory = categories.length > 0 ? categories[0] : null;
 
