@@ -136,7 +136,7 @@ body {
     color: inherit;
     display: flex;
     flex-direction: column;
-    justify-content: flex-start; /* Changed from center to flex-start */
+    justify-content: flex-start;
     align-items: center;
     text-align: center;
     min-height: 100px;
