@@ -11,6 +11,16 @@ export default async function handler(request, response) {
     const projectsFile = fs.readFileSync(projectsPath, 'utf8');
     const projectsData = JSON.parse(projectsFile);
 
+    // Extract projects array
+    let projects = projectsData.projects || projectsData;
+
+    // Sort projects alphabetically by name
+    projects.sort((a, b) => {
+      const nameA = (a.name || '').trim().toLowerCase();
+      const nameB = (b.name || '').trim().toLowerCase();
+      return nameA.localeCompare(nameB);
+    });
+
     // 2. Read local sort.json configuration file
     const sortPath = path.join(process.cwd(), 'sort.json');
     let customOrder = [];
@@ -21,7 +31,7 @@ export default async function handler(request, response) {
 
     // 3. Return both structures to the frontend
     return response.status(200).json({
-      projects: projectsData.projects || projectsData,
+      projects,
       customOrder
     });
   } catch (error) {
