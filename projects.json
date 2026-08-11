@@ -1181,5 +1181,17 @@
     "description": "Turn photos into permanent digital stories. Mint, share and connect on @ergo_platform moments, your ownership. Explore Pulseon.",
     "websiteLink": "http://pulseon-ergo.vercel.app/",
     "category": "dApps"
+  },
+  {
+    "name": "Mempool Watcher",
+    "description": "Investigative tool for understanding why valid Ergo transactions get passed up by miners. Polls a local Ergo node's mempool, records every tx and every block, and persists the data to Supabase for analysis.",
+    "websiteLink": "https://cannonq.github.io/ergo-mempool-watcher/",
+    "category": "Explore"
+  },
+  {
+    "name": "Matrix Pulse",
+    "description": "Real-time monitor for Ergo Matrix input-block (sub-block) activity — tails the node journal and streams a live activity view + Matrix-aware status header over SSE.",
+    "websiteLink": "https://github.com/odiseusme/matrix-pulse/",
+    "category": "Tooling"
   }
 ]
