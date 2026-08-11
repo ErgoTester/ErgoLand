@@ -58,22 +58,25 @@ function displayUI() {
 
     const availableCategories = [...new Set(allProjects.map(p => p.category || 'Uncategorized'))];
 
-    const categories = availableCategories.sort((a, b) => {
-        let indexA = customCategoryOrder.indexOf(a);
-        let indexB = customCategoryOrder.indexOf(b);
+    // Filter categories to ONLY include those present in customCategoryOrder, then sort them based on customOrder
+    const categories = availableCategories
+        .filter(category => customCategoryOrder.includes(category))
+        .sort((a, b) => {
+            let indexA = customCategoryOrder.indexOf(a);
+            let indexB = customCategoryOrder.indexOf(b);
 
-        if (indexA === -1) indexA = 999;
-        if (indexB === -1) indexB = 999;
-
-        if (indexA !== indexB) {
             return indexA - indexB;
-        }
-        return a.localeCompare(b);
-    });
+        });
 
     activeCategory = categories.length > 0 ? categories[0] : null;
 
     filterBar.innerHTML = '';
+
+    if (categories.length === 0) {
+        filterBar.innerHTML = '<div class="loading">No categories configured to display.</div>';
+        document.getElementById('grid').innerHTML = '';
+        return;
+    }
 
     categories.forEach(category => {
         const btn = document.createElement('button');
@@ -103,10 +106,10 @@ function displayUI() {
 
     // Search input listener
     const searchInput = document.getElementById('searchInput');
-    searchInput.addEventListener('input', (e) => {
+    searchInput.oninput = (e) => {
         const query = e.target.value.toLowerCase().trim();
         handleSearch(query);
-    });
+    };
 }
 
 function handleSearch(query) {
