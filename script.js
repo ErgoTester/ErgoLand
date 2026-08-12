@@ -26,7 +26,19 @@ themeToggle.addEventListener('click', () => {
         localStorage.setItem('theme', 'dark');
         themeToggle.textContent = '☀️';
     }
+
+    updateGitHubLogos();
 });
+
+function updateGitHubLogos() {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+
+    document.querySelectorAll('.github-icon').forEach(icon => {
+        icon.src = isDark
+            ? 'logo/app/githubwhite.png'
+            : 'logo/app/githubblack.png';
+    });
+}
 
 async function fetchProjects() {
     const loadingEl = document.getElementById('loading');
@@ -254,7 +266,8 @@ function createCard(project, container) {
 
         githubLink.innerHTML = `
             <img
-                src="logo/app/github.png"
+                class="github-icon"
+                src="logo/app/githubblack.png"
                 alt="GitHub"
             >
         `;
@@ -271,6 +284,8 @@ function createCard(project, container) {
     }
 
     container.appendChild(card);
+    
+    updateGitHubLogos();
 }
 
 fetchProjects();
