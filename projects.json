@@ -1272,11 +1272,11 @@
     "category": "dApps"
   },
   {
-    "name": "ERGODEX",
+    "name": "ErgoDEX",
     "description": "A non-custodial, decentralised exchange that allows a quick, effortless and secure transfer of liquidity between the Ergo and Cardano networks.",
     "websiteLink": "https://ergodex.io/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/spectrum-finance/interface",
+    "logo": "logo/project/ergodex.svg"
     "category": "dApps"
   },
   {
