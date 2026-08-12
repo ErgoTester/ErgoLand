@@ -147,40 +147,97 @@ body {
     padding: 0 10px;
 }
 
+/* Project Card */
+
 .card {
     background: var(--card-bg);
-    border-radius: 8px;
+    border: 1px solid var(--btn-border);
+    border-radius: 12px;
     padding: 20px;
     box-shadow: 0 4px 6px var(--card-shadow);
-    cursor: pointer;
-    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease;
-    text-decoration: none;
-    color: inherit;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.3s ease, border-color 0.2s ease;
+    min-height: 175px;
+    box-sizing: border-box;
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;
-    text-align: center;
-    min-height: 100px;
 }
 
 .card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 12px var(--card-hover-shadow);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px var(--card-hover-shadow);
+    border-color: #999;
+}
+
+.card-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.project-logo {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    object-fit: contain;
+    border-radius: 10px;
+    background: var(--desc-bg);
+}
+
+.project-info {
+    min-width: 0;
+    flex: 1;
 }
 
 .card h3 {
-    margin: 0 0 8px 0;
-    font-size: 1.25rem;
+    margin: 0;
+    font-size: 1.05rem;
+    line-height: 1.25;
     color: var(--text-color);
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
 }
 
 .card .description {
+    margin: 18px 0;
     font-size: 0.85rem;
+    line-height: 1.6;
     color: var(--desc-color);
-    background: var(--desc-bg);
-    padding: 4px 8px;
-    border-radius: 4px;
+    background: transparent;
+    padding: 0;
+    flex: 1;
+}
+
+.card-actions {
+    border-top: 1px solid var(--btn-border);
+    padding-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.icon-link {
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.icon-link:hover {
+    transform: scale(1.12);
+    opacity: 0.75;
+}
+
+.icon-link img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    display: block;
 }
 
 .loading,
