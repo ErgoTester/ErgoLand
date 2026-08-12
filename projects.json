@@ -492,14 +492,14 @@
     "description": "Consulting and Auditing group.",
     "websiteLink": null,
     "githubLink": "https://github.com/4EYESConsulting",
-    "logo": null,
+    "logo": "logo/project/4eyesconsulting.png",
     "category": "Explore"
   },
   {
     "name": "AVL Oracle Pool",
     "description": "Multi-feed price oracle on Ergo.",
     "websiteLink": "https://multi-oracle-dashboard.vercel.app/",
-    "githubLink": null,
+    "githubLink": "https://github.com/cannonQ/multi-oracle-dashboard/",
     "logo": null,
     "category": "Explore"
   },
@@ -516,7 +516,7 @@
     "description": "Your go to resource for on-chain data on Ergo.",
     "websiteLink": "https://ergexplorer.com/",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/ergexplorer.png",
     "category": "Explore"
   },
   {
@@ -524,7 +524,7 @@
     "description": "A comprehensive resource for learning development on the Ergo blockchain.",
     "websiteLink": "https://docs.ergoplatform.com/",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/ergodocs.png",
     "category": "Explore"
   },
   {
@@ -603,8 +603,8 @@
     "name": "ErgoWatch",
     "description": "Ergo Watch is a blockchain stats and monitoring utility that allows",
     "websiteLink": "https://ergo.watch/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/abchrisxyz/ergowatch/",
+    "logo": "logo/project/ergowatch.svg",
     "category": "Explore"
   },
   {
@@ -643,8 +643,8 @@
     "name": "Stability Nexus",
     "description": "An ecosystem for people who care about a more stable world.",
     "websiteLink": "https://stability.nexus/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/StabilityNexus/",
+    "logo": "logo/project/stabilitynexus.png",
     "category": "Explore"
   },
   {
@@ -659,8 +659,8 @@
     "name": "Blitz TCG",
     "description": "A trading card game built on Ergo.",
     "websiteLink": "https://www.blitz-tcg.com/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/Blitz-TCG/",
+    "logo": "logo/project/blitztcg.png",
     "category": "Gaming"
   },
   {
@@ -1076,7 +1076,7 @@
     "description": "Convert cryptocurrency to fiat or buy crypto with ease using Banxa. Fast, secure, and compliant fiat-to-crypto solutions trusted by businesses worldwide.",
     "websiteLink": "https://checkout.banxa.com/?coinType=ERG",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/banxa.png",
     "category": "OnRamp/Swap"
   },
   {
@@ -1476,7 +1476,7 @@
     "description": "The all-in-one crypto app Your assets. Your rules. Your future.",
     "websiteLink": "https://support.ledger.com/article/6892461437597-zd",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/ledgerwallet.png",
     "category": "Wallets"
   },
   {
@@ -1484,15 +1484,15 @@
     "description": "The first multi-platform wallet for ergo. Cold wallet",
     "websiteLink": null,
     "githubLink": "https://github.com/minotaur-ergo/minotaur-wallet",
-    "logo": null,
+    "logo": "logo/project/minotaurwallet.png",
     "category": "Wallets"
   },
   {
     "name": "Nautilus",
     "description": "dApps Wallet Designed for Ergo Network. Built-in secrecy, sourcing parts from unnamed sources. Roams the seas beyond the reach of land-based governments.",
     "websiteLink": "https://chrome.google.com/webstore/detail/nautilus-wallet/gjlmehlldlphhljhpnlddaodbjjcchai",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/nautls/nautilus-wallet/",
+    "logo": "logo/project/nautiluswallet.png",
     "category": "Wallets"
   },
   {
@@ -1500,15 +1500,15 @@
     "description": "Simple And Fast Ergo Wallet. Dapp connector and mixer functionality.",
     "websiteLink": null,
     "githubLink": "https://github.com/ThierryM1212/SAFEW",
-    "logo": null,
+    "logo": "logo/project/safewwallet.png",
     "category": "Wallets"
   },
   {
     "name": "Satergo",
     "description": "Desktop wallet for the cryptocurrency Ergo with embedded node functionality.",
     "websiteLink": "https://satergo.com/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/Satergo/Satergo/",
+    "logo": "logo/project/satergowallet.png",
     "category": "Wallets"
   },
   {
@@ -1524,7 +1524,7 @@
     "description": "A secure, non-custodial wallet offering true asset ownership.",
     "websiteLink": "https://zelcore.io/",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/zelcore.png",
     "category": "Wallets"
   },
   {
@@ -1555,8 +1555,8 @@
     "name": "Lumen",
     "description": "Real-time dashboard for node & oracle runners.Not another RPC table — something you can *see*.",
     "websiteLink": "https://ergolumen.net/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/from-ufa/lumen/",
+    "logo": "logo/project/lumen.png",
     "category": "Explore"
   },
   {
