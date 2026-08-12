@@ -1076,7 +1076,7 @@
     "description": "Convert cryptocurrency to fiat or buy crypto with ease using Banxa. Fast, secure, and compliant fiat-to-crypto solutions trusted by businesses worldwide.",
     "websiteLink": "https://checkout.banxa.com/?coinType=ERG",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/banxa.png",
     "category": "OnRamp/Swap"
   },
   {
@@ -1476,7 +1476,7 @@
     "description": "The all-in-one crypto app Your assets. Your rules. Your future.",
     "websiteLink": "https://support.ledger.com/article/6892461437597-zd",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/ledgerwallet.png",
     "category": "Wallets"
   },
   {
@@ -1484,7 +1484,7 @@
     "description": "The first multi-platform wallet for ergo. Cold wallet",
     "websiteLink": null,
     "githubLink": "https://github.com/minotaur-ergo/minotaur-wallet",
-    "logo": null,
+    "logo": "logo/project/minotaurwallet.png",
     "category": "Wallets"
   },
   {
@@ -1500,15 +1500,15 @@
     "description": "Simple And Fast Ergo Wallet. Dapp connector and mixer functionality.",
     "websiteLink": null,
     "githubLink": "https://github.com/ThierryM1212/SAFEW",
-    "logo": null,
+    "logo": "logo/project/safewwallet.png",
     "category": "Wallets"
   },
   {
     "name": "Satergo",
     "description": "Desktop wallet for the cryptocurrency Ergo with embedded node functionality.",
     "websiteLink": "https://satergo.com/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/Satergo/Satergo/",
+    "logo": "logo/project/satergowallet.png",
     "category": "Wallets"
   },
   {
