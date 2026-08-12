@@ -298,40 +298,40 @@
   {
     "name": " hergmes",
     "description": "Ergo node messaging layer.",
-    "websiteLink": "https://github.com/arobsn/hergmes",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/arobsn/hergmes",
     "logo": null,
     "category": "Dev"
   },
   {
     "name": "DeCo Ergo Education",
     "description": "DeCo is an education program for both experienced developers and",
-    "websiteLink": "https://github.com/DeCo-Education",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/DeCo-Education",
     "logo": null,
     "category": "Dev"
   },
   {
     "name": "Ergo Appkit",
     "description": "A Library for Polyglot Development of Ergo Applications",
-    "websiteLink": "https://github.com/ergoplatform/ergo-appkit",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/ergoplatform/ergo-appkit",
     "logo": null,
     "category": "Dev"
   },
   {
     "name": "Ergo Basic Template",
     "description": "A modular React template for building applications on the Ergo blockchain. This template provides a structured foundation with reusable components for wallet connection, token display, and a beautiful dashboard interface.",
-    "websiteLink": "https://github.com/ERGnomes/ergo-basic-template",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/ERGnomes/ergo-basic-template",
     "logo": null,
     "category": "Dev"
   },
   {
     "name": "Ergo dApp Connector React Package",
     "description": "The package contains a component that is an Ergo dApp Connector,",
-    "websiteLink": "https://github.com/nightowlcasino/dApp-connector-react-package",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/nightowlcasino/dApp-connector-react-package",
     "logo": null,
     "category": "Dev"
   },
@@ -346,8 +346,8 @@
   {
     "name": "Ergo Headless dApp Framework",
     "description": "The premier Rust framework for developing Ergo Headless dApps. The",
-    "websiteLink": "https://github.com/ergoplatform/ergo-headless-dapp-framework",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/ergoplatform/ergo-headless-dapp-framework",
     "logo": null,
     "category": "Dev"
   },
@@ -362,48 +362,48 @@
   {
     "name": "ergo lib go",
     "description": "Go wrapper around C bindings for ErgoLib from sigma-rust",
-    "websiteLink": "https://github.com/sigmaspace-io/ergo-lib-go",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/sigmaspace-io/ergo-lib-go",
     "logo": null,
     "category": "Dev"
   },
   {
     "name": "Ergo Python Appkit",
     "description": "This is a wrapper around Ergo's appkit, which is based on",
-    "websiteLink": "https://github.com/ergo-pad/ergo-python-appkit",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/ergo-pad/ergo-python-appkit",
     "logo": null,
     "category": "Dev"
   },
   {
     "name": "ergoc",
     "description": "A modern CLI compiler for ErgoScript, the smart contract language for the Ergo blockchain.",
-    "websiteLink": "https://github.com/arobsn/ergoc",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/arobsn/ergoc",
     "logo": null,
     "category": "Dev"
   },
   {
     "name": "ergonnection-go",
     "description": "A Go implementation of the Ergo blockchain P2P protocol.",
-    "websiteLink": "https://github.com/mgpai22/ergonnection-go",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/mgpai22/ergonnection-go",
     "logo": null,
     "category": "Dev"
   },
   {
     "name": "ErgoScript Compiler and Language Server",
     "description": "A command-line compiler and Language Server Protocol (LSP) implementation for ErgoScript, the smart contract language of the Ergo blockchain.",
-    "websiteLink": "https://github.com/Luivatra/ergoscript-compiler-lsp",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/Luivatra/ergoscript-compiler-lsp",
     "logo": null,
     "category": "Dev"
   },
   {
     "name": "ErgoScript for Zed",
     "description": "Syntax highlighting and Language Server Protocol (LSP) support for ErgoScript, the smart contract language for the Ergo blockchain.",
-    "websiteLink": "https://github.com/Luivatra/ergoscript-zed-extension",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/Luivatra/ergoscript-zed-extension",
     "logo": null,
     "category": "Dev"
   },
@@ -442,32 +442,32 @@
   {
     "name": "Fleet SDK",
     "description": "Fleet (Fluent Ergo Toolset) is a comprehensive TypeScript SDK for the Ergo Platform, designed to provide a seamless, fluent, and flexible approach to writing off-chain and on-chain code.",
-    "websiteLink": "https://github.com/fleet-sdk",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/fleet-sdk",
     "logo": null,
     "category": "Dev"
   },
   {
     "name": "FleetSharp",
     "description": "FleetSharp is a C# library for building transactions on the Ergo blockchain, inspired by the excellent TypeScript fleet-sdk.",
-    "websiteLink": "https://github.com/pulsarz/FleetSharp",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/pulsarz/FleetSharp",
     "logo": null,
     "category": "Dev"
   },
   {
     "name": "Sigma Rust",
     "description": "Rust implementation of ErgoScript cryptocurrency scripting",
-    "websiteLink": "https://github.com/ergoplatform/sigma-rust",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/ergoplatform/sigma-rust",
     "logo": null,
     "category": "Dev"
   },
   {
     "name": "sigma_rb",
     "description": "Ruby wrapper around C bindings for ErgoLib from Sigma-Rust.",
-    "websiteLink": "https://github.com/thedlop/sigma_rb",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/thedlop/sigma_rb",
     "logo": null,
     "category": "Dev"
   },
@@ -482,16 +482,16 @@
   {
     "name": " BetterMoneyLabs",
     "description": "Free Banking for Everyone!",
-    "websiteLink": "https://github.com/BetterMoneyLabs",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/BetterMoneyLabs",
     "logo": null,
     "category": "Explore"
   },
   {
     "name": "4EYES Consulting",
     "description": "Consulting and Auditing group.",
-    "websiteLink": "https://github.com/4EYESConsulting",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/4EYESConsulting",
     "logo": null,
     "category": "Explore"
   },
@@ -754,8 +754,8 @@
   {
     "name": "GuapSwap",
     "description": "Decentralized miner profit swapping for Ergo Platform.",
-    "websiteLink": "https://github.com/GuapSwap",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/GuapSwap",
     "logo": null,
     "category": "Mining"
   },
@@ -1122,16 +1122,16 @@
   {
     "name": "CYTI - Choose Your Token ID",
     "description": "A decentralized service allowing token minter to choose a specific pattern for the beginning of their token ID. This can be convenient and add some values to the tokens or token collections.",
-    "websiteLink": "https://github.com/ThierryM1212/cyti",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/ThierryM1212/cyti",
     "logo": null,
     "category": "Tooling"
   },
   {
     "name": "Ergo NFT Bulk Minter",
     "description": "This program will allow users to easily mint NFTs on the Ergo",
-    "websiteLink": "https://github.com/mgpai22/ergo-nft-bulk-minter",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/mgpai22/ergo-nft-bulk-minter",
     "logo": null,
     "category": "Tooling"
   },
@@ -1178,32 +1178,32 @@
   {
     "name": "ErgoVision",
     "description": "ErgoVision is a wallet and transaction analysis tool that can be used to visualize transactions on the Ergo network.",
-    "websiteLink": "https://github.com/CryptoCream/ErgoVision",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/CryptoCream/ErgoVision",
     "logo": null,
     "category": "Tooling"
   },
   {
     "name": "KuPyBot",
     "description": "Kucoin buy low sell high bot.",
-    "websiteLink": "https://github.com/FlyingPig5/KuPyBot",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/FlyingPig5/KuPyBot",
     "logo": null,
     "category": "Tooling"
   },
   {
     "name": "Machina Finance",
     "description": "Create order boxes with Grid Order/Limit Order.",
-    "websiteLink": "https://github.com/machinafi",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/machinafi",
     "logo": null,
     "category": "Tooling"
   },
   {
     "name": "Off the Grid",
     "description": "Decentralized grid trading on Ergo.",
-    "websiteLink": "https://github.com/Telefragged/off-the-grid",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/Telefragged/off-the-grid",
     "logo": null,
     "category": "Tooling"
   },
@@ -1226,8 +1226,8 @@
   {
     "name": "Citadel",
     "description": "A local-first desktop app for interacting with DeFi protocols on the Ergo blockchain. Connects directly to your Ergo node -- no cloud services, no tracking, no middlemen.",
-    "websiteLink": "https://github.com/arkadianet/citadel",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/arkadianet/citadel",
     "logo": null,
     "category": "dApps"
   },
@@ -1394,24 +1394,24 @@
   {
     "name": "TrufflΣ",
     "description": "TrufflΣ is a fast, self-custodial mobile trading app and wallet for the Ergo blockchain. It's built for traders who want to act quickly without giving up control.",
-    "websiteLink": "https://github.com/FlyingPig5/truffle",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/FlyingPig5/truffle",
     "logo": null,
     "category": "dApps"
   },
   {
     "name": "ErgoMixer",
     "description": "ErgoMixer is a web application for mixing ergs and tokens based on Ergo platform. ErgoMixer is completely serverless; It only needs to connect to the explorer and a node (any node! no api_key is needed).",
-    "websiteLink": "https://github.com/ergoMixer/ergoMixBack",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/ergoMixer/ergoMixBack",
     "logo": null,
     "category": "dApps"
   },
   {
     "name": "Zero-Knowledge Treasury",
     "description": "Ergo’s Zero-Knowledge Treasury enables users to easily create joint digital signatures, with bespoke conditions for spending funds, while ensuring the signatories to the created address remain hidden.",
-    "websiteLink": "https://github.com/anon-real/DistributedSigsServer",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/anon-real/DistributedSigsServer",
     "logo": null,
     "category": "dApps"
   },
@@ -1426,8 +1426,8 @@
   {
     "name": "Ergo Full Node",
     "description": "Run a node on the Ergo network. The official Ergo Platform full node wallet.",
-    "websiteLink": "https://github.com/ergoplatform/ergo/wiki/Set-up-a-full-node",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/ergoplatform/ergo/wiki/Set-up-a-full-node",
     "logo": null,
     "category": "Wallets"
   },
@@ -1450,8 +1450,8 @@
   {
     "name": "Ergo Rust Node",
     "description": "Independent Rust full node for the Ergo blockchain. Strict consensus parity with the Scala reference.",
-    "websiteLink": "https://github.com/arkadianet/ergo",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/arkadianet/ergo",
     "logo": null,
     "category": "Wallets"
   },
@@ -1466,8 +1466,8 @@
   {
     "name": "EWC - Ergo Wallet CLI",
     "description": "Command line interface tool for Ergo built with Fleet SDK and typescript.",
-    "websiteLink": "https://github.com/ThierryM1212/ewc",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/ThierryM1212/ewc",
     "logo": null,
     "category": "Wallets"
   },
@@ -1482,8 +1482,8 @@
   {
     "name": "Minotaur Wallet",
     "description": "The first multi-platform wallet for ergo. Cold wallet",
-    "websiteLink": "https://github.com/minotaur-ergo/minotaur-wallet",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/minotaur-ergo/minotaur-wallet",
     "logo": null,
     "category": "Wallets"
   },
@@ -1498,8 +1498,8 @@
   {
     "name": "SAFEW",
     "description": "Simple And Fast Ergo Wallet. Dapp connector and mixer functionality.",
-    "websiteLink": "https://github.com/ThierryM1212/SAFEW",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/ThierryM1212/SAFEW",
     "logo": null,
     "category": "Wallets"
   },
@@ -1530,16 +1530,16 @@
   {
     "name": "ErgoScript IntelliJ",
     "description": "ErgoScript LSP and IntelliJ 2026.2+ Plugin.",
-    "websiteLink": "https://github.com/Lithos-Protocol/ErgoScript-IntelliJ/",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/Lithos-Protocol/ErgoScript-IntelliJ/",
     "logo": null,
     "category": "Dev"
   },
   {
     "name": "Plasma Toolkit",
     "description": "An Ergo-Appkit based library providing an abstraction layer to easily interact with AVL Trees as an L2 Solution.",
-    "websiteLink": "https://github.com/K-Singh/Plasma-Toolkit/",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/K-Singh/Plasma-Toolkit/",
     "logo": null,
     "category": "Dev"
   },
@@ -1586,8 +1586,8 @@
   {
     "name": "Matrix Pulse",
     "description": "Real-time monitor for Ergo Matrix input-block (sub-block) activity — tails the node journal and streams a live activity view + Matrix-aware status header over SSE.",
-    "websiteLink": "https://github.com/odiseusme/matrix-pulse/",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/odiseusme/matrix-pulse/",
     "logo": null,
     "category": "Tooling"
   }
