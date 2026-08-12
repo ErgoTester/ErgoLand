@@ -1299,8 +1299,8 @@
     "name": "Etcha",
     "description": "Decentralized options on Ergo. Write calls and puts on crypto, commodities, and indices — peer-to-peer or through permissionless liquidity pools. Physical delivery of real tokens. Cash settlement in stablecoins.",
     "websiteLink": "https://ergo-p2p-options-frontend-web.vercel.app/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/cannonQ/ergo-p2p-options-frontend/",
+    "logo": "logo/project/etcha.svg",
     "category": "dApps"
   },
   {
@@ -1323,8 +1323,8 @@
     "name": "Hodlcoin",
     "description": "Self-Stabilizing Staking vaults where the price is mathematically proven to always increase!",
     "websiteLink": "https://app.hodlcoin.co.in/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/pulsarz/hodlcoin-frontend/",
+    "logo": "logo/project/hodlcoin.png",
     "category": "dApps"
   },
   {
@@ -1347,32 +1347,32 @@
     "name": "PhoenixFi",
     "description": "Self-Stabilizing Staking vaults where the price is mathematically proven to always increase!",
     "websiteLink": "https://www.phoenixfi.app/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/PhoenixErgo/",
+    "logo": "logo/project/phoenixfinance.png",
     "category": "dApps"
   },
   {
     "name": "Rosen Bridge",
     "description": "Rosen Bridge, an open-source protocol for cross-chain asset transfers.",
     "websiteLink": "https://rosen.tech/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/rosen-bridge/",
+    "logo": "logo/project/rosenbridge.svg",
     "category": "dApps"
   },
   {
     "name": "SigmaFi",
     "description": "A set of decentralized financial contracts which leverage the eUTXO model to allow for easy to use P2P DeFi.",
     "websiteLink": "https://sigmafi.app/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/capt-nemo429/sigmafi-ui/",
+    "logo": "logo/project/sigmafi.svg",
     "category": "dApps"
   },
   {
     "name": "SigmaO",
     "description": "The goal of the project is to provide a smart contract allowing to issue tokens behaving like an option.",
     "websiteLink": "https://sigmao.cc/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/ThierryM1212/sigmaO/",
+    "logo": "logo/project/sigmao.png",
     "category": "dApps"
   },
   {
@@ -1564,7 +1564,7 @@
     "description": "Multi-Chain Decentralized Chat.",
     "websiteLink": "https://multipulse.vercel.app/",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/pulse.svg",
     "category": "dApps"
   },
   {
