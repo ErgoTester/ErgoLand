@@ -122,7 +122,6 @@ function displayUI() {
         }
 
         btn.addEventListener('click', () => {
-
             document
                 .querySelectorAll('.filter-btn')
                 .forEach(button => {
@@ -187,7 +186,6 @@ function handleSearch(query) {
 
     // Search across ALL projects
     const matchedProjects = allProjects.filter(project => {
-
         const name = (project.name || '').toLowerCase();
         const description = (project.description || '').toLowerCase();
 
@@ -235,8 +233,8 @@ function renderProjects(projects, selectedCategory) {
 // ========================================
 
 function createCard(project, container) {
-
     const card = document.createElement('div');
+
     card.className = 'card';
 
 
@@ -245,6 +243,7 @@ function createCard(project, container) {
     // ========================================
 
     const cardHeader = document.createElement('div');
+
     cardHeader.className = 'card-header';
 
 
@@ -254,17 +253,16 @@ function createCard(project, container) {
     logo.className = 'project-logo';
 
     if (project.logo) {
-
         logo.src = project.logo;
         logo.alt = `${project.name || 'Project'} logo`;
 
-        // Fallback if project logo fails
+        // Fallback if project logo fails to load
         logo.onerror = () => {
             logo.src = 'logo/app/logo.svg';
+            logo.alt = 'ErgoLand logo';
         };
 
     } else {
-
         logo.src = 'logo/app/logo.svg';
         logo.alt = 'ErgoLand logo';
     }
@@ -272,6 +270,7 @@ function createCard(project, container) {
 
     // Project Info
     const projectInfo = document.createElement('div');
+
     projectInfo.className = 'project-info';
 
 
@@ -283,7 +282,7 @@ function createCard(project, container) {
     projectInfo.appendChild(title);
 
 
-    // Header
+    // Add logo + project information
     cardHeader.appendChild(logo);
     cardHeader.appendChild(projectInfo);
 
@@ -314,7 +313,6 @@ function createCard(project, container) {
     // ========================================
 
     if (project.websiteLink) {
-
         const websiteLink = document.createElement('a');
 
         websiteLink.href = project.websiteLink;
@@ -331,12 +329,10 @@ function createCard(project, container) {
         );
 
         websiteLink.innerHTML = `
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-                <circle cx="12" cy="12" r="9"></circle>
-                <line x1="3" y1="12" x2="21" y2="12"></line>
-                <path d="M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9"></path>
-                <path d="M12 3c-2.5 2.5-3.5 5.5-3.5 9s1 6.5 3.5 9"></path>
-            </svg>
+            <img
+                src="logo/app/globe.png"
+                alt="Website"
+            >
         `;
 
         actions.appendChild(websiteLink);
@@ -348,7 +344,6 @@ function createCard(project, container) {
     // ========================================
 
     if (project.githubLink) {
-
         const githubLink = document.createElement('a');
 
         githubLink.href = project.githubLink;
@@ -365,16 +360,10 @@ function createCard(project, container) {
         );
 
         githubLink.innerHTML = `
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 2C6.48 2 2 6.58 2 12.22c0 4.51 2.87 8.33 6.84 9.68.5.1.68-.22.68-.49
-                0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.38-3.37-1.38-.45-1.18-1.11-1.49-1.11-1.49
-                -.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85
-                .09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.06 0-1.12.39-2.03 1.03-2.75
-                -.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.2 9.2 0 0 1 12 7.76c.85 0 1.71.12 2.51.36
-                1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75
-                0 3.93-2.34 4.8-4.57 5.05.36.32.68.95.68 1.92 0 1.39-.01 2.51-.01 2.85
-                0 .27.18.6.69.49A10.22 10.22 0 0 0 22 12.22C22 6.58 17.52 2 12 2z"></path>
-            </svg>
+            <img
+                src="logo/app/github.png"
+                alt="GitHub"
+            >
         `;
 
         actions.appendChild(githubLink);
