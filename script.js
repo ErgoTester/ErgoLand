@@ -321,8 +321,6 @@ function createCard(project, container) {
 
         websiteLink.className = 'icon-link';
 
-        websiteLink.title = 'Visit website';
-
         websiteLink.setAttribute(
             'aria-label',
             `Visit ${project.name} website`
@@ -351,8 +349,6 @@ function createCard(project, container) {
         githubLink.rel = 'noopener noreferrer';
 
         githubLink.className = 'icon-link';
-
-        githubLink.title = 'View GitHub';
 
         githubLink.setAttribute(
             'aria-label',
