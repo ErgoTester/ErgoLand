@@ -603,8 +603,8 @@
     "name": "ErgoWatch",
     "description": "Ergo Watch is a blockchain stats and monitoring utility that allows",
     "websiteLink": "https://ergo.watch/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/abchrisxyz/ergowatch/",
+    "logo": "logo/project/ergowatch.svg",
     "category": "Explore"
   },
   {
@@ -1579,8 +1579,8 @@
     "name": "Mempool Watcher",
     "description": "Investigative tool for understanding why valid Ergo transactions get passed up by miners. Polls a local Ergo node's mempool, records every tx and every block, and persists the data to Supabase for analysis.",
     "websiteLink": "https://cannonq.github.io/ergo-mempool-watcher/",
-    "githubLink": "https://github.com/abchrisxyz/ergowatch/",
-    "logo": "logo/project/ergowatch.svg",
+    "githubLink": null,
+    "logo": null,
     "category": "Explore"
   },
   {
