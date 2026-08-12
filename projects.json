@@ -227,7 +227,7 @@
     "name": "PandaV",
     "description": "A blockchain base access control system can provide a secure way to manage access rights and ownership.",
     "websiteLink": "https://www.pandav.io/",
-    "githubLink": null,
+    "githubLink": "https://github.com/pandavio/",
     "logo": "logo/project/pandav.png",
     "category": "dApps"
   },
@@ -1219,7 +1219,7 @@
     "name": "Bene",
     "description": "Decentralized Fundraising Platform.",
     "websiteLink": "https://ergo.bene.stability.nexus/",
-    "githubLink": null,
+    "githubLink": "https://github.com/StabilityNexus/BenefactionPlatform-Ergo/",
     "logo": "logo/project/bene.png",
     "category": "dApps"
   },
@@ -1235,7 +1235,7 @@
     "name": "Crux Finance",
     "description": "Track your portolio and interact with DeFi in one place. Set alerts, place orders, monitor P&L, and even print tax reports.",
     "websiteLink": "https://cruxfinance.io/",
-    "githubLink": null,
+    "githubLink": "https://github.com/cruxfinance/",
     "logo": null,
     "category": "dApps"
   },
@@ -1308,7 +1308,7 @@
     "description": "A P2P lending platform with easy to use tools to borrow and lend",
     "websiteLink": "https://exle.io/",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/exle.svg",
     "category": "dApps"
   },
   {
@@ -1379,8 +1379,8 @@
     "name": "SigmaUSD",
     "description": "Experience the latest advancements in Stablecoins by buying and",
     "websiteLink": "https://sigmausd.io",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/anon-real/sigma-usd/",
+    "logo": "logo/project/sigmausd.svg",
     "category": "dApps"
   },
   {
@@ -1388,7 +1388,7 @@
     "description": "TokenJay empowers Ergo's token ecosystem.",
     "websiteLink": "https://tokenjay.app/app/#",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/tkenjay.png",
     "category": "dApps"
   },
   {
@@ -1396,7 +1396,7 @@
     "description": "TrufflΣ is a fast, self-custodial mobile trading app and wallet for the Ergo blockchain. It's built for traders who want to act quickly without giving up control.",
     "websiteLink": null,
     "githubLink": "https://github.com/FlyingPig5/truffle",
-    "logo": null,
+    "logo": "logo/project/truffle.png",
     "category": "dApps"
   },
   {
