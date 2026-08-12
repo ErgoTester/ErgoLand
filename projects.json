@@ -228,7 +228,7 @@
     "description": "A blockchain base access control system can provide a secure way to manage access rights and ownership.",
     "websiteLink": "https://www.pandav.io/",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/pandav.png",
     "category": "dApps"
   },
   {
@@ -1404,7 +1404,7 @@
     "description": "ErgoMixer is a web application for mixing ergs and tokens based on Ergo platform. ErgoMixer is completely serverless; It only needs to connect to the explorer and a node (any node! no api_key is needed).",
     "websiteLink": null,
     "githubLink": "https://github.com/ergoMixer/ergoMixBack",
-    "logo": null,
+    "logo": "logo/project/ergomixer.png",
     "category": "dApps"
   },
   {
