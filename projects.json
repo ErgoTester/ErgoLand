@@ -1220,7 +1220,7 @@
     "description": "Decentralized Fundraising Platform.",
     "websiteLink": "https://ergo.bene.stability.nexus/",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/bene.png",
     "category": "dApps"
   },
   {
@@ -1292,7 +1292,7 @@
     "description": "Decentralised Marketing Powered by Community.",
     "websiteLink": "https://www.ergone.io/",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/ergone.png",
     "category": "dApps"
   },
   {
