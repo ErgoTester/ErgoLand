@@ -1251,24 +1251,24 @@
     "name": "Degens World",
     "description": "The ultimate hub for blockchain degens across multiple chains. Discover dApps, connect with communities, and stay updated with the latest in crypto and AI.",
     "websiteLink": "https://degens.world/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/degens-world/",
+    "logo": "logo/project/degensworld.png",
     "category": "dApps"
   },
   {
     "name": "Duckpools",
     "description": "Decentralized Lending on Ergo.",
     "websiteLink": "https://www.duckpools.io/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/duckpools/",
+    "logo": "logo/project/duckpools.svg",
     "category": "dApps"
   },
   {
     "name": "Ergo Raffle",
     "description": "Ergo Raffle is an incentivized crowdfunding platform for the community to gather funding for their ideas.",
     "websiteLink": "https://ergoraffle.com/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/ErgoRaffle/",
+    "logo": "logo/project/ergoraffle.png",
     "category": "dApps"
   },
   {
@@ -1283,8 +1283,8 @@
     "name": "ErgoNames",
     "description": "A human-readable name for your Ergo wallet — an NFT you own for life. No renewals, no expiry, no middlemen able to take it back.",
     "websiteLink": "https://www.ergonames.io/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/ergonames/",
+    "logo": "logo/project/ergonames.png",
     "category": "dApps"
   },
   {
@@ -1315,8 +1315,8 @@
     "name": "Gluon",
     "description": "A novel autonomous crypto-backed stablecoin protocol.",
     "websiteLink": "https://gluon.gold/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/StabilityNexus/Gluon-Ergo-UI/",
+    "logo": "logo/project/gluon.png",
     "category": "dApps"
   },
   {
@@ -1332,15 +1332,15 @@
     "description": "The cutest decentralized finance on the Ergo Blockchain!",
     "websiteLink": "https://mewfinance.com/",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/mewfinance.png",
     "category": "dApps"
   },
   {
     "name": "Paideia",
     "description": "Paideia is an Ergopad incubated project, bringing a full suite of",
     "websiteLink": "https://paideia.im/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/paideiadao/",
+    "logo": "logo/project/paideia.svg",
     "category": "dApps"
   },
   {
@@ -1420,7 +1420,7 @@
     "description": "Your self-custody Ergo wallet with built-in token swaps, dApp browser, and full EIP-12 signing support.",
     "websiteLink": "https://swap.degens.world/download",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/degensworld.png",
     "category": "Wallets"
   },
   {
