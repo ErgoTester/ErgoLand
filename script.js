@@ -5,11 +5,7 @@ let allProjects = [];
 let customCategoryOrder = [];
 let activeCategory = null;
 
-
-// ========================================
-// Theme Switcher
-// ========================================
-
+// Theme Switcher Logic
 const themeToggle = document.getElementById('themeToggle');
 const currentTheme = localStorage.getItem('theme') || 'light';
 
@@ -19,7 +15,7 @@ if (currentTheme === 'dark') {
 }
 
 themeToggle.addEventListener('click', () => {
-    const theme = document.documentElement.getAttribute('data-theme');
+    let theme = document.documentElement.getAttribute('data-theme');
 
     if (theme === 'dark') {
         document.documentElement.removeAttribute('data-theme');
@@ -31,11 +27,6 @@ themeToggle.addEventListener('click', () => {
         themeToggle.textContent = '☀️';
     }
 });
-
-
-// ========================================
-// Fetch Projects
-// ========================================
 
 async function fetchProjects() {
     const loadingEl = document.getElementById('loading');
@@ -55,36 +46,21 @@ async function fetchProjects() {
         customCategoryOrder = data.customOrder;
 
         displayUI();
-
         loadingEl.style.display = 'none';
-
     } catch (error) {
         console.error(error);
-
-        loadingEl.textContent =
-            'Could not load projects. Please check the API configuration.';
-
+        loadingEl.textContent = 'Could not load projects. Please check the API configuration.';
         loadingEl.className = 'error';
     }
 }
 
-
-// ========================================
-// Display Filters + Projects
-// ========================================
-
 function displayUI() {
     const filterBar = document.getElementById('filterBar');
-
     filterBar.style.display = 'flex';
 
-    const availableCategories = [
-        ...new Set(
-            allProjects.map(
-                project => project.category || 'Uncategorized'
-            )
-        )
-    ];
+    const availableCategories = [...new Set(allProjects.map(
+        project => project.category || 'Uncategorized'
+    ))];
 
     // Only display categories that exist in sort.json
     const categories = availableCategories
@@ -96,18 +72,13 @@ function displayUI() {
             return indexA - indexB;
         });
 
-    activeCategory = categories.length > 0
-        ? categories[0]
-        : null;
+    activeCategory = categories.length > 0 ? categories[0] : null;
 
     filterBar.innerHTML = '';
 
     if (categories.length === 0) {
-        filterBar.innerHTML =
-            '<div class="loading">No categories configured to display.</div>';
-
+        filterBar.innerHTML = '<div class="loading">No categories configured to display.</div>';
         document.getElementById('grid').innerHTML = '';
-
         return;
     }
 
@@ -122,19 +93,15 @@ function displayUI() {
         }
 
         btn.addEventListener('click', () => {
-            document
-                .querySelectorAll('.filter-btn')
-                .forEach(button => {
-                    button.classList.remove('active');
-                });
+            document.querySelectorAll('.filter-btn').forEach(button => {
+                button.classList.remove('active');
+            });
 
             btn.classList.add('active');
-
             activeCategory = category;
 
             // Clear search when switching categories
             document.getElementById('searchInput').value = '';
-
             renderProjects(allProjects, activeCategory);
         });
 
@@ -145,30 +112,17 @@ function displayUI() {
         renderProjects(allProjects, activeCategory);
     }
 
-
-    // ========================================
-    // Search
-    // ========================================
-
+    // Search input listener
     const searchInput = document.getElementById('searchInput');
 
-    searchInput.oninput = (event) => {
-        const query = event.target.value
-            .toLowerCase()
-            .trim();
-
+    searchInput.oninput = event => {
+        const query = event.target.value.toLowerCase().trim();
         handleSearch(query);
     };
 }
 
-
-// ========================================
-// Search Handler
-// ========================================
-
 function handleSearch(query) {
     const gridEl = document.getElementById('grid');
-
     gridEl.innerHTML = '';
 
     if (!query) {
@@ -178,27 +132,20 @@ function handleSearch(query) {
     }
 
     // Remove active category when searching
-    document
-        .querySelectorAll('.filter-btn')
-        .forEach(button => {
-            button.classList.remove('active');
-        });
+    document.querySelectorAll('.filter-btn').forEach(button => {
+        button.classList.remove('active');
+    });
 
     // Search across ALL projects
     const matchedProjects = allProjects.filter(project => {
         const name = (project.name || '').toLowerCase();
         const description = (project.description || '').toLowerCase();
 
-        return (
-            name.includes(query) ||
-            description.includes(query)
-        );
+        return name.includes(query) || description.includes(query);
     });
 
     if (matchedProjects.length === 0) {
-        gridEl.innerHTML =
-            '<div class="loading">No matching projects found.</div>';
-
+        gridEl.innerHTML = '<div class="loading">No matching projects found.</div>';
         return;
     }
 
@@ -207,19 +154,12 @@ function handleSearch(query) {
     });
 }
 
-
-// ========================================
-// Render Projects
-// ========================================
-
 function renderProjects(projects, selectedCategory) {
     const gridEl = document.getElementById('grid');
-
     gridEl.innerHTML = '';
 
     const filteredProjects = projects.filter(
-        project =>
-            (project.category || 'Uncategorized') === selectedCategory
+        project => (project.category || 'Uncategorized') === selectedCategory
     );
 
     filteredProjects.forEach(project => {
@@ -227,29 +167,16 @@ function renderProjects(projects, selectedCategory) {
     });
 }
 
-
-// ========================================
-// Create Project Card
-// ========================================
-
 function createCard(project, container) {
     const card = document.createElement('div');
-
     card.className = 'card';
 
-
-    // ========================================
     // Header: Logo + Project Name
-    // ========================================
-
     const cardHeader = document.createElement('div');
-
     cardHeader.className = 'card-header';
-
 
     // Project Logo
     const logo = document.createElement('img');
-
     logo.className = 'project-logo';
 
     if (project.logo) {
@@ -261,64 +188,39 @@ function createCard(project, container) {
             logo.src = 'logo/app/logo.svg';
             logo.alt = 'ErgoLand logo';
         };
-
     } else {
         logo.src = 'logo/app/logo.svg';
         logo.alt = 'ErgoLand logo';
     }
 
-
     // Project Info
     const projectInfo = document.createElement('div');
-
     projectInfo.className = 'project-info';
-
 
     // Project Name
     const title = document.createElement('h3');
-
     title.textContent = (project.name || '').trim();
 
     projectInfo.appendChild(title);
-
-
-    // Add logo + project information
     cardHeader.appendChild(logo);
     cardHeader.appendChild(projectInfo);
 
-
-    // ========================================
     // Description
-    // ========================================
-
     const description = document.createElement('p');
-
     description.className = 'description';
+    description.textContent = project.description || 'No description available';
 
-    description.textContent =
-        project.description || 'No description available';
-
-
-    // ========================================
     // Action Links
-    // ========================================
-
     const actions = document.createElement('div');
-
     actions.className = 'card-actions';
 
-
-    // ========================================
     // Website — FIRST
-    // ========================================
-
     if (project.websiteLink) {
         const websiteLink = document.createElement('a');
 
         websiteLink.href = project.websiteLink;
         websiteLink.target = '_blank';
         websiteLink.rel = 'noopener noreferrer';
-
         websiteLink.className = 'icon-link';
 
         websiteLink.setAttribute(
@@ -336,18 +238,13 @@ function createCard(project, container) {
         actions.appendChild(websiteLink);
     }
 
-
-    // ========================================
     // GitHub — SECOND
-    // ========================================
-
     if (project.githubLink) {
         const githubLink = document.createElement('a');
 
         githubLink.href = project.githubLink;
         githubLink.target = '_blank';
         githubLink.rel = 'noopener noreferrer';
-
         githubLink.className = 'icon-link';
 
         githubLink.setAttribute(
@@ -365,11 +262,7 @@ function createCard(project, container) {
         actions.appendChild(githubLink);
     }
 
-
-    // ========================================
     // Assemble Card
-    // ========================================
-
     card.appendChild(cardHeader);
     card.appendChild(description);
 
@@ -379,10 +272,5 @@ function createCard(project, container) {
 
     container.appendChild(card);
 }
-
-
-// ========================================
-// Start
-// ========================================
 
 fetchProjects();
