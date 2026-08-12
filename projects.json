@@ -1236,7 +1236,7 @@
     "description": "Track your portolio and interact with DeFi in one place. Set alerts, place orders, monitor P&L, and even print tax reports.",
     "websiteLink": "https://cruxfinance.io/",
     "githubLink": "https://github.com/cruxfinance/",
-    "logo": null,
+    "logo": "logo/project/cruxfinance.png",
     "category": "dApps"
   },
   {
@@ -1388,7 +1388,7 @@
     "description": "TokenJay empowers Ergo's token ecosystem.",
     "websiteLink": "https://tokenjay.app/app/#",
     "githubLink": null,
-    "logo": "logo/project/tkenjay.png",
+    "logo": "logo/project/tokenjay.png",
     "category": "dApps"
   },
   {
