@@ -38,6 +38,10 @@
 }
 
 
+/* ========================================
+   Base
+======================================== */
+
 body {
     background-color: var(--bg-color);
     color: var(--text-color);
@@ -129,6 +133,10 @@ body {
 }
 
 
+/* ========================================
+   Theme Button
+======================================== */
+
 .theme-btn {
     background: var(--card-bg);
 
@@ -205,6 +213,7 @@ body {
 
 .filter-btn:hover {
     border-color: #409eff;
+
     color: #409eff;
 }
 
@@ -377,36 +386,28 @@ body {
     align-items: center;
     justify-content: center;
 
-    color: var(--text-color);
-
     text-decoration: none;
 
     transition:
-        color 0.2s ease,
-        transform 0.2s ease;
+        transform 0.2s ease,
+        opacity 0.2s ease;
 }
 
 
 .icon-link:hover {
-    color: #409eff;
-
     transform: scale(1.12);
+
+    opacity: 0.75;
 }
 
 
-.icon-link svg {
-    width: 18px;
-    height: 18px;
+.icon-link img {
+    width: 20px;
+    height: 20px;
 
-    fill: currentColor;
+    object-fit: contain;
 
-    stroke: currentColor;
-
-    stroke-width: 1.5;
-
-    stroke-linecap: round;
-
-    stroke-linejoin: round;
+    display: block;
 }
 
 
