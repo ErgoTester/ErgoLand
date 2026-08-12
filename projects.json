@@ -499,7 +499,7 @@
     "name": "AVL Oracle Pool",
     "description": "Multi-feed price oracle on Ergo.",
     "websiteLink": "https://multi-oracle-dashboard.vercel.app/",
-    "githubLink": null,
+    "githubLink": "https://github.com/cannonQ/multi-oracle-dashboard/",
     "logo": null,
     "category": "Explore"
   },
@@ -659,8 +659,8 @@
     "name": "Blitz TCG",
     "description": "A trading card game built on Ergo.",
     "websiteLink": "https://www.blitz-tcg.com/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/Blitz-TCG/",
+    "logo": "logo/project/blitztcg.png",
     "category": "Gaming"
   },
   {
@@ -1555,8 +1555,8 @@
     "name": "Lumen",
     "description": "Real-time dashboard for node & oracle runners.Not another RPC table — something you can *see*.",
     "websiteLink": "https://ergolumen.net/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/from-ufa/lumen/",
+    "logo": "logo/project/lumen.png",
     "category": "Explore"
   },
   {
