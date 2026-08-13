@@ -627,8 +627,8 @@
     "name": "RankMyWallet",
     "description": "Realtime blockchain rankings for Cardano and Ergo.",
     "websiteLink": "https://rankmywallet.com/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/alt3/rank-my-wallet/",
+    "logo": "logo/project/rankmywallet.svg",
     "category": "Explore"
   },
   {
@@ -636,7 +636,7 @@
     "description": "Your go to resource for on-chain data on Ergo.",
     "websiteLink": "https://sigmaspace.io/",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/sigmaspace.png",
     "category": "Explore"
   },
   {
@@ -676,7 +676,7 @@
     "description": "A browser-based cyberpunk MMORPG for Web3 punks.",
     "websiteLink": "https://www.cyberversegame.io/",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/cyberversegame.png",
     "category": "Gaming"
   },
   {
@@ -882,7 +882,7 @@
   {
     "name": "Voltpay",
     "description": "Convert cryptocurrency to gift cards instantly. Secure & trusted platform.",
-    "websiteLink": "https://voltpay.store/",
+    "websiteLink": "https://voltpay-nine.vercel.app/",
     "githubLink": null,
     "logo": null,
     "category": "OnRamp/Swap"
@@ -1020,7 +1020,7 @@
     "description": "Decentralized Exchange.",
     "websiteLink": "https://crystalpool.cc/",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/crystalpool.png",
     "category": "dApps"
   },
   {
@@ -1148,7 +1148,7 @@
     "description": "The goal of the project is to provide a smart contract allowing to issue tokens behaving like an option.",
     "websiteLink": "https://sigmao.cc/",
     "githubLink": "https://github.com/ThierryM1212/sigmaO/",
-    "logo": "logo/project/sigmao.png",
+    "logo": "logo/project/sigmao.svg",
     "category": "dApps"
   },
   {
