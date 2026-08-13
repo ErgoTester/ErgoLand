@@ -523,7 +523,7 @@
     "name": "Ergo Docs",
     "description": "A comprehensive resource for learning development on the Ergo blockchain.",
     "websiteLink": "https://docs.ergoplatform.com/",
-    "githubLink": null,
+    "githubLink": "https://github.com/ergoplatform/ergodocs/",
     "logo": "logo/project/ergodocs.png",
     "category": "Explore"
   },
@@ -547,7 +547,7 @@
     "name": "Ergo Tokens",
     "description": "Website to view information on tokens created on the Ergo blockchain.",
     "websiteLink": "https://ergotokens.org/",
-    "githubLink": null,
+    "githubLink": "https://github.com/ladopixel/ErgoTokens.org/",
     "logo": null,
     "category": "Explore"
   },
@@ -555,7 +555,7 @@
     "name": "Ergo Transcripts",
     "description": "Transcribing Ergo ecosystem videos into searchable, discoverable knowledge. Community calls, AMAs, technical discussions, and conference talks—from 2019 to present.",
     "websiteLink": "https://ergo-transcripts.vercel.app/",
-    "githubLink": null,
+    "githubLink": "https://github.com/cannonQ/ergo-transcripts/",
     "logo": null,
     "category": "Explore"
   },
@@ -1211,7 +1211,7 @@
     "name": "Ergo Mobile Wallet",
     "description": "Official Ergo Mobile Wallet for Android and iOS. Lightweight and simple to use.",
     "websiteLink": "https://ergoplatform.org/en/mobile-wallets/",
-    "githubLink": null,
+    "githubLink": "https://github.com/ergoplatform/ergo-wallet-app/",
     "logo": null,
     "category": "Wallets"
   },
@@ -1219,7 +1219,7 @@
     "name": "Ergo Paper Wallet",
     "description": "Ergo Paper Wallet is an easy-to-use cold wallet generator for Ergo Platform. With it is possible to completely offline generate a foldable and tamper-resistant paper wallet.",
     "websiteLink": "https://ergopaperwallet.org/",
-    "githubLink": null,
+    "githubLink": "https://github.com/arobsn/ergo-paper-wallet/",
     "logo": null,
     "category": "Wallets"
   },
