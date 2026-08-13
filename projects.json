@@ -882,7 +882,7 @@
   {
     "name": "Voltpay",
     "description": "Convert cryptocurrency to gift cards instantly. Secure & trusted platform.",
-    "websiteLink": "https://voltpay.store/",
+    "websiteLink": "https://voltpay-nine.vercel.app/",
     "githubLink": null,
     "logo": null,
     "category": "OnRamp/Swap"
