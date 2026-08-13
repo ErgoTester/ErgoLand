@@ -482,9 +482,9 @@
   {
     "name": " BetterMoneyLabs",
     "description": "Free Banking for Everyone!",
-    "websiteLink": null,
+    "websiteLink": "https://bettermoneylabs.org/",
     "githubLink": "https://github.com/BetterMoneyLabs",
-    "logo": null,
+    "logo": "logo/project/bettermoneylabs.png",
     "category": "Explore"
   },
   {
@@ -563,8 +563,8 @@
     "name": "Ergo Tutorials",
     "description": "This website has been created by the Ergo community for learning how to interact with the Ergo ecosystem. Do not hesitate to use and share the tutorials and videos, they are created for that purpose.",
     "websiteLink": "https://ergotutorials.com/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/ladopixel/ergotutorials.com/",
+    "logo": "logo/project/ergotutorials.png",
     "category": "Explore"
   },
   {
@@ -611,8 +611,8 @@
     "name": "NodeView",
     "description": "The decentralized blockchain explorer for Ergo.",
     "websiteLink": "http://nodeview.xyz/",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/jellymlg/nodeview.xyz/",
+    "logo": "logo/project/nodeview.png",
     "category": "Explore"
   },
   {
