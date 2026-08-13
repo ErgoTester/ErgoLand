@@ -1083,7 +1083,7 @@
     "name": "Exle",
     "description": "A P2P lending platform with easy to use tools to borrow and lend",
     "websiteLink": "https://exle.io/",
-    "githubLink": null,
+    "githubLink": "https://github.com/ergo-lend/",
     "logo": "logo/project/exle.svg",
     "category": "dApps"
   },
