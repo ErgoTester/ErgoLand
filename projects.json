@@ -290,7 +290,7 @@
   {
     "name": "Yoroi",
     "description": "Browser extension light wallet for Cardano and Ergo. Ergo not available in Yoroi for mobile.",
-    "websiteLink": "https://yoroi-wallet.com/#",
+    "websiteLink": "https://yoroi-wallet.com",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
