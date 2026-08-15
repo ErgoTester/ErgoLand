@@ -684,7 +684,7 @@
     "description": "A competitive platform where creators design game-services to evaluate AI solvers, and players build solver-services to maximize their scores — all recorded and verified on-chain.",
     "websiteLink": "https://game-of-prompts.github.io",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/gameofprompts.png",
     "category": "Gaming"
   },
   {
