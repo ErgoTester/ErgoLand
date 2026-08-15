@@ -587,9 +587,9 @@
     "name": "Ergomempool",
     "description": "Real-time Ergo Blockchain Mempool Visualizer.",
     "websiteLink": "https://ergomempool.com/",
-    "githubLink": null,
+    "githubLink": "https://github.com/2ndtlmining/Ergomempool/",
     "logo": null,
-    "category": "Explore"
+    "category": "Archive"
   },
   {
     "name": "Ergonodes",
@@ -597,7 +597,7 @@
     "websiteLink": "https://ergonodes.net/",
     "githubLink": null,
     "logo": null,
-    "category": "Explore"
+    "category": "Archive"
   },
   {
     "name": "ErgoWatch",
@@ -1366,5 +1366,13 @@
     "githubLink": "https://github.com/odiseusme/matrix-pulse/",
     "logo": null,
     "category": "Tooling"
-  }
+  },
+  {
+    "name": "Ergo Community Forum",
+    "description": null,
+    "websiteLink": "https://www.ergoforum.org/",
+    "githubLink": null,
+    "logo": null,
+    "category": "Explore"
+  },
 ]
