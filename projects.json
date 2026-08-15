@@ -2,7 +2,7 @@
   {
     "name": "8bits.at",
     "description": "A pixelated personifcation of the Ergo ecosystem.",
-    "websiteLink": "https://8bits.at/",
+    "websiteLink": "https://8bits.at",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -18,7 +18,7 @@
   {
     "name": "anetaBTC",
     "description": "Decentralized, On-chain Wrapped BTC on Ergo and Cardano.",
-    "websiteLink": "https://anetabtc.io/",
+    "websiteLink": "https://anetabtc.io",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -26,7 +26,7 @@
   {
     "name": "AuctionCoin",
     "description": "AuctionCoin is a decentralized financial game where tokens are periodically emitted through auctions. The capital acquired from the auctions' proceeds will be used to buy back AuctionCoin tokens from the liquidity pool.",
-    "websiteLink": "https://auctioncoin.app/",
+    "websiteLink": "https://auctioncoin.app",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -34,7 +34,7 @@
   {
     "name": "Azorus",
     "description": "The UTXO Blockchain Intelligence Platform|",
-    "websiteLink": "https://azorus.xyz/",
+    "websiteLink": "https://azorus.xyz",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -42,7 +42,7 @@
   {
     "name": "dAppstep",
     "description": "Interactive tutorials for javascript dApp development on Ergo Platform.",
-    "websiteLink": "https://play.dAppstep.com/",
+    "websiteLink": "https://play.dAppstep.com",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -58,7 +58,7 @@
   {
     "name": "Enigma Pool",
     "description": "Enigma Pool is a community oriented grassroots mining pool. 0% pool fees and funded by Ergo Foundation. Please distribute the hashrate. Support decentralization.",
-    "websiteLink": "https://enigmapool.com/",
+    "websiteLink": "https://enigmapool.com",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -66,7 +66,7 @@
   {
     "name": "Ergo Auction House",
     "description": "Ergo Auction House is a decentralized auction house, secure and",
-    "websiteLink": "https://ergoauctions.org/",
+    "websiteLink": "https://ergoauctions.org",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -74,7 +74,7 @@
   {
     "name": "Ergo Italy",
     "description": "An Italian community dedicated to Ergo's blockchain technology. Made up of Ergonauts, members who love and believe in this fantastic project.",
-    "websiteLink": "https://ergoitaly.it/",
+    "websiteLink": "https://ergoitaly.it",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -82,7 +82,7 @@
   {
     "name": "Ergo NFTS",
     "description": "Website to view information on nfts created on the Ergo blockchain.",
-    "websiteLink": "https://ergonfts.org/",
+    "websiteLink": "https://ergonfts.org",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -90,7 +90,7 @@
   {
     "name": "Ergo Node Spyder",
     "description": "Ergo Node Spyder captures node information for analytics and reporting on the Ergo network.",
-    "websiteLink": "https://ergo.nodespyder.io/",
+    "websiteLink": "https://ergo.nodespyder.io",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -106,7 +106,7 @@
   {
     "name": "Ergo Status",
     "description": "Ergo Status is an automated Ergo ecosystem health dashboard. Subscribe to the @ergo_status telegram channel for automated updates.",
-    "websiteLink": "http://ergo-status.net/",
+    "websiteLink": "http://ergo-status.net",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -114,7 +114,7 @@
   {
     "name": "Ergo URL Wallet",
     "description": "Ergo URL Wallet is an easy-to-use temporary wallet that functions entirely in your browser. Often useful when testing new dev ideas. WARNING: DO NOT USE THIS AS YOUR MAIN WALLET",
-    "websiteLink": "https://erg.urlwallet.org/",
+    "websiteLink": "https://erg.urlwallet.org",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -122,7 +122,7 @@
   {
     "name": "ErgoGames",
     "description": "ErgoGames.io is an organization that primarily builds and showcases",
-    "websiteLink": "https://www.ergogames.io/",
+    "websiteLink": "https://www.ergogames.io",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -130,7 +130,7 @@
   {
     "name": "ErgoPad",
     "description": "ErgoPad is a launch platform for offering token IDOs intended to",
-    "websiteLink": "https://ergopad.io/",
+    "websiteLink": "https://ergopad.io",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -146,7 +146,7 @@
   {
     "name": "Eternaeon",
     "description": "Eternaeon Games is partnering with Ergopad to build a future of gaming on the Ergo Platform. See you in the Gaming!",
-    "websiteLink": "https://www.eternaeon.io/",
+    "websiteLink": "https://www.eternaeon.io",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -154,7 +154,7 @@
   {
     "name": "F2Pool",
     "description": "The world’s leading cryptocurrency mining pool. Proudly securing",
-    "websiteLink": "https://www.f2pool.com/",
+    "websiteLink": "https://www.f2pool.com",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -170,7 +170,7 @@
   {
     "name": "Flypool",
     "description": "Let's start mining now!",
-    "websiteLink": "https://ergo.flypool.org/",
+    "websiteLink": "https://ergo.flypool.org",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -186,7 +186,7 @@
   {
     "name": "GrandGambit",
     "description": "Ergo Casino.",
-    "websiteLink": "https://www.grandgambit.io/",
+    "websiteLink": "https://www.grandgambit.io",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -194,7 +194,7 @@
   {
     "name": "LeafPool",
     "description": "Providing fast & stable crypto mining pools since 2017",
-    "websiteLink": "https://ergo.leafpool.com/",
+    "websiteLink": "https://ergo.leafpool.com",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -202,7 +202,7 @@
   {
     "name": "LILIUM",
     "description": "A next-generation smart contract platform to mint and launch NFT collections effortlessly.",
-    "websiteLink": "https://www.liliumergo.io/",
+    "websiteLink": "https://www.liliumergo.io",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -210,7 +210,7 @@
   {
     "name": "Mind Healer",
     "description": "Find Experts Anonymously to Improve Quality of Your Life",
-    "websiteLink": "https://mindhealer.cloud/",
+    "websiteLink": "https://mindhealer.cloud",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -218,7 +218,7 @@
   {
     "name": "Night Owl Casino",
     "description": "Night Owl is the world's first fully decentralized casino.",
-    "websiteLink": "https://www.nightowlcasino.io/",
+    "websiteLink": "https://www.nightowlcasino.io",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -226,15 +226,15 @@
   {
     "name": "PandaV",
     "description": "A blockchain base access control system can provide a secure way to manage access rights and ownership.",
-    "websiteLink": "https://www.pandav.io/",
-    "githubLink": "https://github.com/pandavio/",
+    "websiteLink": "https://www.pandav.io",
+    "githubLink": "https://github.com/pandavio",
     "logo": "logo/project/pandav.png",
     "category": "dApps"
   },
   {
     "name": "SigmaExplorer",
     "description": "A purely browser based Ergo explorer using WebAssembly and GraphQL.",
-    "websiteLink": "http://sigmaexplorer.org/",
+    "websiteLink": "http://sigmaexplorer.org",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -242,7 +242,7 @@
   {
     "name": "SigUSD Playground",
     "description": "The value of SigRSV can fluctuate depending on ERG price,",
-    "websiteLink": "https://sigusd.abchris.xyz/",
+    "websiteLink": "https://sigusd.abchris.xyz",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -250,7 +250,7 @@
   {
     "name": "Simpleexplorer",
     "description": "Ergo Simple Explorer Search addresses, tokens, and transactions",
-    "websiteLink": "https://simpleexplorer.codeutxo.com/",
+    "websiteLink": "https://simpleexplorer.codeutxo.com",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -258,7 +258,7 @@
   {
     "name": "SkyHarbor",
     "description": "The premium NFT marketplace on the Ergo blockchain. Buy and sell",
-    "websiteLink": "https://www.skyharbor.io/",
+    "websiteLink": "https://www.skyharbor.io",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -266,7 +266,7 @@
   {
     "name": "Solo Pool",
     "description": "Solo Mining Pools For Professional Miners",
-    "websiteLink": "https://erg.solopool.org/",
+    "websiteLink": "https://erg.solopool.org",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -274,7 +274,7 @@
   {
     "name": "Swamp Audio",
     "description": "A layer 1 on chain royalty management platform and DAO media publisher.",
-    "websiteLink": "https://swamp.audio/",
+    "websiteLink": "https://swamp.audio",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -290,7 +290,7 @@
   {
     "name": "Yoroi",
     "description": "Browser extension light wallet for Cardano and Ergo. Ergo not available in Yoroi for mobile.",
-    "websiteLink": "https://yoroi-wallet.com/#/",
+    "websiteLink": "https://yoroi-wallet.com",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -338,7 +338,7 @@
   {
     "name": "Ergo Explorer API",
     "description": "Open API for Ergo Explorer",
-    "websiteLink": "https://api.ergoplatform.com/api/v1/docs/",
+    "websiteLink": "https://api.ergoplatform.com/api/v1/docs",
     "githubLink": null,
     "logo": null,
     "category": "Dev"
@@ -354,7 +354,7 @@
   {
     "name": "Ergo Knowledge Base (EKB)",
     "description": "MCP server for Ergo blockchain development. Semantic search across 570+ documents, 65 ecosystem projects, EIPs, ErgoScript reference, API references, and cookbook recipes.",
-    "websiteLink": "https://ergo-knowledge-base.vercel.app/",
+    "websiteLink": "https://ergo-knowledge-base.vercel.app",
     "githubLink": null,
     "logo": null,
     "category": "Dev"
@@ -426,7 +426,7 @@
   {
     "name": "Ergpy",
     "description": "A python-jvm wrapper for interacting with the Ergo blockchain.",
-    "websiteLink": "https://pypi.org/project/ergpy/",
+    "websiteLink": "https://pypi.org/project/ergpy",
     "githubLink": null,
     "logo": null,
     "category": "Dev"
@@ -434,7 +434,7 @@
   {
     "name": "escript online",
     "description": "ErgoScript Compiler.",
-    "websiteLink": "https://escript.online/",
+    "websiteLink": "https://escript.online",
     "githubLink": null,
     "logo": null,
     "category": "Dev"
@@ -482,7 +482,7 @@
   {
     "name": " BetterMoneyLabs",
     "description": "Free Banking for Everyone!",
-    "websiteLink": "https://bettermoneylabs.org/",
+    "websiteLink": "https://bettermoneylabs.org",
     "githubLink": "https://github.com/BetterMoneyLabs",
     "logo": "logo/project/bettermoneylabs.png",
     "category": "Explore"
@@ -498,15 +498,15 @@
   {
     "name": "AVL Oracle Pool",
     "description": "Multi-feed price oracle on Ergo.",
-    "websiteLink": "https://multi-oracle-dashboard.vercel.app/",
-    "githubLink": "https://github.com/cannonQ/multi-oracle-dashboard/",
+    "websiteLink": "https://multi-oracle-dashboard.vercel.app",
+    "githubLink": "https://github.com/cannonQ/multi-oracle-dashboard",
     "logo": null,
     "category": "Explore"
   },
   {
     "name": "Ebiome",
     "description": "Real-time Ergo blockchain metrics and historical ecosystem analytics.",
-    "websiteLink": "https://ebiome.cc/",
+    "websiteLink": "https://ebiome.cc",
     "githubLink": null,
     "logo": null,
     "category": "Explore"
@@ -514,7 +514,7 @@
   {
     "name": "Ergexplorer",
     "description": "Your go to resource for on-chain data on Ergo.",
-    "websiteLink": "https://ergexplorer.com/",
+    "websiteLink": "https://ergexplorer.com",
     "githubLink": null,
     "logo": "logo/project/ergexplorer.png",
     "category": "Explore"
@@ -522,15 +522,15 @@
   {
     "name": "Ergo Docs",
     "description": "A comprehensive resource for learning development on the Ergo blockchain.",
-    "websiteLink": "https://docs.ergoplatform.com/",
-    "githubLink": "https://github.com/ergoplatform/ergodocs/",
+    "websiteLink": "https://docs.ergoplatform.com",
+    "githubLink": "https://github.com/ergoplatform/ergodocs",
     "logo": "logo/project/ergodocs.png",
     "category": "Explore"
   },
   {
     "name": "Ergo Explorer",
     "description": "Your go to resource for on-chain data on Ergo.",
-    "websiteLink": "https://explorer.ergoplatform.com/",
+    "websiteLink": "https://explorer.ergoplatform.com",
     "githubLink": null,
     "logo": null,
     "category": "Explore"
@@ -541,36 +541,36 @@
     "websiteLink": "https://babygrenade.github.io/ergo-tokenautics-frontend",
     "githubLink": null,
     "logo": null,
-    "category": "Explore"
+    "category": "Archive"
   },
   {
     "name": "Ergo Tokens",
     "description": "Website to view information on tokens created on the Ergo blockchain.",
-    "websiteLink": "https://ergotokens.org/",
-    "githubLink": "https://github.com/ladopixel/ErgoTokens.org/",
+    "websiteLink": "https://ergotokens.org",
+    "githubLink": "https://github.com/ladopixel/ErgoTokens.org",
     "logo": null,
     "category": "Explore"
   },
   {
     "name": "Ergo Transcripts",
     "description": "Transcribing Ergo ecosystem videos into searchable, discoverable knowledge. Community calls, AMAs, technical discussions, and conference talks—from 2019 to present.",
-    "websiteLink": "https://ergo-transcripts.vercel.app/",
-    "githubLink": "https://github.com/cannonQ/ergo-transcripts/",
+    "websiteLink": "https://ergo-transcripts.vercel.app",
+    "githubLink": "https://github.com/cannonQ/ergo-transcripts",
     "logo": null,
     "category": "Explore"
   },
   {
     "name": "Ergo Tutorials",
     "description": "This website has been created by the Ergo community for learning how to interact with the Ergo ecosystem. Do not hesitate to use and share the tutorials and videos, they are created for that purpose.",
-    "websiteLink": "https://ergotutorials.com/",
-    "githubLink": "https://github.com/ladopixel/ergotutorials.com/",
+    "websiteLink": "https://ergotutorials.com",
+    "githubLink": "https://github.com/ladopixel/ergotutorials.com",
     "logo": "logo/project/ergotutorials.png",
     "category": "Explore"
   },
   {
     "name": "Ergo Wallet Statement",
     "description": "Ergo Wallet Dashboard",
-    "websiteLink": "https://ergo-wallet-statement.vercel.app/",
+    "websiteLink": "https://ergo-wallet-statement.vercel.app",
     "githubLink": null,
     "logo": null,
     "category": "Explore"
@@ -578,7 +578,7 @@
   {
     "name": "ErgoFaucet",
     "description": "ErgoFaucet is a Faucet service that aims to enable anyone to gain assets(Erg, Tokens) needed for testing most beta Ergo Projects on Mainnet or Testnet networks.",
-    "websiteLink": "https://ergofaucet.org/",
+    "websiteLink": "https://ergofaucet.org",
     "githubLink": null,
     "logo": null,
     "category": "Explore"
@@ -586,39 +586,39 @@
   {
     "name": "Ergomempool",
     "description": "Real-time Ergo Blockchain Mempool Visualizer.",
-    "websiteLink": "https://ergomempool.com/",
-    "githubLink": null,
+    "websiteLink": "https://ergomempool.com",
+    "githubLink": "https://github.com/2ndtlmining/Ergomempool",
     "logo": null,
-    "category": "Explore"
+    "category": "Archive"
   },
   {
     "name": "Ergonodes",
     "description": "Ergonodes discovers the size of the Ergo network by finding all nodes participating in it.",
-    "websiteLink": "https://ergonodes.net/",
+    "websiteLink": "https://ergonodes.net",
     "githubLink": null,
     "logo": null,
-    "category": "Explore"
+    "category": "Archive"
   },
   {
     "name": "ErgoWatch",
     "description": "Ergo Watch is a blockchain stats and monitoring utility that allows",
-    "websiteLink": "https://ergo.watch/",
-    "githubLink": "https://github.com/abchrisxyz/ergowatch/",
+    "websiteLink": "https://ergo.watch",
+    "githubLink": "https://github.com/abchrisxyz/ergowatch",
     "logo": "logo/project/ergowatch.svg",
     "category": "Explore"
   },
   {
     "name": "NodeView",
     "description": "The decentralized blockchain explorer for Ergo.",
-    "websiteLink": "http://nodeview.xyz/",
-    "githubLink": "https://github.com/jellymlg/nodeview.xyz/",
+    "websiteLink": "http://nodeview.xyz",
+    "githubLink": "https://github.com/jellymlg/nodeview.xyz",
     "logo": "logo/project/nodeview.png",
     "category": "Explore"
   },
   {
     "name": "Oracle Pool Stats",
     "description": "Tracking published datapoint and refresh transactions.",
-    "websiteLink": "https://error1100.github.io/oracle-stats/",
+    "websiteLink": "https://error1100.github.io/oracle-stats",
     "githubLink": null,
     "logo": null,
     "category": "Explore"
@@ -626,15 +626,15 @@
   {
     "name": "RankMyWallet",
     "description": "Realtime blockchain rankings for Cardano and Ergo.",
-    "websiteLink": "https://rankmywallet.com/",
-    "githubLink": "https://github.com/alt3/rank-my-wallet/",
+    "websiteLink": "https://rankmywallet.com",
+    "githubLink": "https://github.com/alt3/rank-my-wallet",
     "logo": "logo/project/rankmywallet.svg",
     "category": "Explore"
   },
   {
     "name": "Sigmaspace",
     "description": "Your go to resource for on-chain data on Ergo.",
-    "websiteLink": "https://sigmaspace.io/",
+    "websiteLink": "https://sigmaspace.io",
     "githubLink": null,
     "logo": "logo/project/sigmaspace.png",
     "category": "Explore"
@@ -642,8 +642,8 @@
   {
     "name": "Stability Nexus",
     "description": "An ecosystem for people who care about a more stable world.",
-    "websiteLink": "https://stability.nexus/",
-    "githubLink": "https://github.com/StabilityNexus/",
+    "websiteLink": "https://stability.nexus",
+    "githubLink": "https://github.com/StabilityNexus",
     "logo": "logo/project/stabilitynexus.png",
     "category": "Explore"
   },
@@ -658,15 +658,15 @@
   {
     "name": "Blitz TCG",
     "description": "A trading card game built on Ergo.",
-    "websiteLink": "https://www.blitz-tcg.com/",
-    "githubLink": "https://github.com/Blitz-TCG/",
+    "websiteLink": "https://www.blitz-tcg.com",
+    "githubLink": "https://github.com/Blitz-TCG",
     "logo": "logo/project/blitztcg.png",
     "category": "Gaming"
   },
   {
     "name": "CyberRace",
     "description": "The ultimate NFT creature racing experience. Train your digital beasts, compete in high-stakes races, and climb the seasonal leaderboards.",
-    "websiteLink": "https://nft-races.vercel.app/",
+    "websiteLink": "https://nft-races.vercel.app",
     "githubLink": null,
     "logo": null,
     "category": "Gaming"
@@ -674,7 +674,7 @@
   {
     "name": "Cyberverse",
     "description": "A browser-based cyberpunk MMORPG for Web3 punks.",
-    "websiteLink": "https://www.cyberversegame.io/",
+    "websiteLink": "https://www.cyberversegame.io",
     "githubLink": null,
     "logo": "logo/project/cyberversegame.png",
     "category": "Gaming"
@@ -682,23 +682,23 @@
   {
     "name": "GAME OF PROMPTS",
     "description": "A competitive platform where creators design game-services to evaluate AI solvers, and players build solver-services to maximize their scores — all recorded and verified on-chain.",
-    "websiteLink": "https://game-of-prompts.github.io/",
+    "websiteLink": "https://game-of-prompts.github.io",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/gameofprompts.png",
     "category": "Gaming"
   },
   {
     "name": "GladiatERG",
     "description": "GladiatERG is an AI-powered gladiator battle royale on the Ergo blockchain. 4 real players each pay 5 ERG and write a strategy prompt (up to 280 characters). An AI interprets each strategy to fight on your behalf. The last gladiator standing wins 18 ERG.",
-    "websiteLink": "https://gladiaterg.duckdns.org/",
+    "websiteLink": "https://gladiaterg.duckdns.org",
     "githubLink": null,
     "logo": null,
-    "category": "Gaming"
+    "category": "Archive"
   },
   {
     "name": "Provably Fair Games",
     "description": "Play classic card and dice games with blockchain-verified randomness. No wallet needed, no signup required, completely free.",
-    "websiteLink": "https://provably-fair-games.vercel.app/",
+    "websiteLink": "https://provably-fair-games.vercel.app",
     "githubLink": null,
     "logo": null,
     "category": "Gaming"
@@ -706,7 +706,7 @@
   {
     "name": "Sigma Valley",
     "description": "Sigma Valley is a caricaturesque and up-to-date visualization of what is happening in the Ergo community.",
-    "websiteLink": "https://www.sigmavalley.org/",
+    "websiteLink": "https://www.sigmavalley.org",
     "githubLink": null,
     "logo": null,
     "category": "Gaming"
@@ -714,10 +714,10 @@
   {
     "name": "Space InvadERG",
     "description": "Pay 1ERG to Play, weekly high score wins the pot.",
-    "websiteLink": "https://spaceinvaderg.duckdns.org/",
+    "websiteLink": "https://spaceinvaderg.duckdns.org",
     "githubLink": null,
     "logo": null,
-    "category": "Gaming"
+    "category": "Archive"
   },
   {
     "name": "2Miners Pool",
@@ -738,7 +738,7 @@
   {
     "name": "CyberPool",
     "description": "Merged Mining Hub.",
-    "websiteLink": "https://cyberpool.io/",
+    "websiteLink": "https://cyberpool.io",
     "githubLink": null,
     "logo": null,
     "category": "Mining"
@@ -762,7 +762,7 @@
   {
     "name": "HashBay",
     "description": "Modern, transparent mining with real-time pool insight.",
-    "websiteLink": "https://hashbay.io/",
+    "websiteLink": "https://hashbay.io",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -770,7 +770,7 @@
   {
     "name": "HeroMiners Pool",
     "description": "CryptoCurrency Mining Pools for Altcoins. We stand for Miners!",
-    "websiteLink": "https://ergo.herominers.com/",
+    "websiteLink": "https://ergo.herominers.com",
     "githubLink": null,
     "logo": null,
     "category": "Mining"
@@ -778,7 +778,7 @@
   {
     "name": "JJPool",
     "description": "PPLNS French Pool.",
-    "websiteLink": "https://jjpool.fr/",
+    "websiteLink": "https://jjpool.fr",
     "githubLink": null,
     "logo": null,
     "category": "Mining"
@@ -794,7 +794,7 @@
   {
     "name": "Knight",
     "description": "A mining pool under Open Source Miners.",
-    "websiteLink": "https://ntminerpool.com/",
+    "websiteLink": "https://ntminerpool.com",
     "githubLink": null,
     "logo": null,
     "category": "Mining"
@@ -818,7 +818,7 @@
   {
     "name": "Lithos",
     "description": "A decentralized mining pool protocol which uses smart contracts to evaluate miner's work and pay them accordingly. Lithos uses Non-Interactive Share Proofs (NISPs) to efficiently prove a miner's work.",
-    "websiteLink": "https://lithos.work/",
+    "websiteLink": "https://lithos.work",
     "githubLink": null,
     "logo": null,
     "category": "Mining"
@@ -826,7 +826,7 @@
   {
     "name": "MoneroOcean",
     "description": "Here you can mine Monero or even more profitable coins but still get payments in Monero, the best private cryptocurrency.",
-    "websiteLink": "https://moneroocean.stream/",
+    "websiteLink": "https://moneroocean.stream",
     "githubLink": null,
     "logo": null,
     "category": "Mining"
@@ -834,7 +834,7 @@
   {
     "name": "NanoPool",
     "description": "Stable, anonymous, user-friendy pool. PPLNS, regular payouts, low comisson.",
-    "websiteLink": "https://ergo.nanopool.org/",
+    "websiteLink": "https://ergo.nanopool.org",
     "githubLink": null,
     "logo": null,
     "category": "Mining"
@@ -842,7 +842,7 @@
   {
     "name": "NextPool",
     "description": "A community-driven crypto mining pool that allows users to connect their computers, combine hashing power, and mine cryptocurrencies more efficiently together.",
-    "websiteLink": "https://nextpoolmining.com/",
+    "websiteLink": "https://nextpoolmining.com",
     "githubLink": null,
     "logo": null,
     "category": "Mining"
@@ -850,7 +850,7 @@
   {
     "name": "Sigmanauts Mining Pool",
     "description": "Join our cosmic mining journey and earn rewards through our reliable, efficient mining pool.",
-    "websiteLink": "https://ergominers.com/",
+    "websiteLink": "https://ergominers.com",
     "githubLink": null,
     "logo": null,
     "category": "Mining"
@@ -882,7 +882,7 @@
   {
     "name": "Voltpay",
     "description": "Convert cryptocurrency to gift cards instantly. Secure & trusted platform.",
-    "websiteLink": "https://voltpay-nine.vercel.app/",
+    "websiteLink": "https://voltpay-nine.vercel.app",
     "githubLink": null,
     "logo": null,
     "category": "OnRamp/Swap"
@@ -922,7 +922,7 @@
   {
     "name": "Ergo Token Minter",
     "description": "Ergo Token Minter is a dApp to mint and burn ergo tokens using Yoroi dApp connector.",
-    "websiteLink": "https://thierrym1212.github.io/tokenminter/",
+    "websiteLink": "https://thierrym1212.github.io/tokenminter",
     "githubLink": null,
     "logo": null,
     "category": "Tooling"
@@ -930,7 +930,7 @@
   {
     "name": "Ergo Transaction Builder",
     "description": "Ergo Transaction Builder allows you to have a UI to manipulate the code (json) of Ergo transactions.",
-    "websiteLink": "https://thierrym1212.github.io/txbuilder/",
+    "websiteLink": "https://thierrym1212.github.io/txbuilder",
     "githubLink": null,
     "logo": null,
     "category": "Tooling"
@@ -938,7 +938,7 @@
   {
     "name": "Ergo Utils",
     "description": "Ergo Utils is an app that contains different useful functionalities for all users. It is easy to use and supports all wallets. Currently, issuing new tokens and artwork NFTs are supported and more utilities will come to it soon.",
-    "websiteLink": "https://ergoutils.org/",
+    "websiteLink": "https://ergoutils.org",
     "githubLink": null,
     "logo": null,
     "category": "Tooling"
@@ -994,8 +994,8 @@
   {
     "name": "Bene",
     "description": "Decentralized Fundraising Platform.",
-    "websiteLink": "https://ergo.bene.stability.nexus/",
-    "githubLink": "https://github.com/StabilityNexus/BenefactionPlatform-Ergo/",
+    "websiteLink": "https://ergo.bene.stability.nexus",
+    "githubLink": "https://github.com/StabilityNexus/BenefactionPlatform-Ergo",
     "logo": "logo/project/bene.png",
     "category": "dApps"
   },
@@ -1010,15 +1010,15 @@
   {
     "name": "Crux Finance",
     "description": "Track your portolio and interact with DeFi in one place. Set alerts, place orders, monitor P&L, and even print tax reports.",
-    "websiteLink": "https://cruxfinance.io/",
-    "githubLink": "https://github.com/cruxfinance/",
+    "websiteLink": "https://cruxfinance.io",
+    "githubLink": "https://github.com/cruxfinance",
     "logo": "logo/project/cruxfinance.png",
     "category": "dApps"
   },
   {
     "name": "Crystalpool",
     "description": "Decentralized Exchange.",
-    "websiteLink": "https://crystalpool.cc/",
+    "websiteLink": "https://crystalpool.cc",
     "githubLink": null,
     "logo": "logo/project/crystalpool.png",
     "category": "dApps"
@@ -1026,47 +1026,47 @@
   {
     "name": "Degens World",
     "description": "The ultimate hub for blockchain degens across multiple chains. Discover dApps, connect with communities, and stay updated with the latest in crypto and AI.",
-    "websiteLink": "https://degens.world/",
-    "githubLink": "https://github.com/degens-world/",
+    "websiteLink": "https://degens.world",
+    "githubLink": "https://github.com/degens-world",
     "logo": "logo/project/degensworld.png",
     "category": "dApps"
   },
   {
     "name": "Duckpools",
     "description": "Decentralized Lending on Ergo.",
-    "websiteLink": "https://www.duckpools.io/",
-    "githubLink": "https://github.com/duckpools/",
+    "websiteLink": "https://www.duckpools.io",
+    "githubLink": "https://github.com/duckpools",
     "logo": "logo/project/duckpools.svg",
     "category": "dApps"
   },
   {
     "name": "Ergo Raffle",
     "description": "Ergo Raffle is an incentivized crowdfunding platform for the community to gather funding for their ideas.",
-    "websiteLink": "https://ergoraffle.com/",
-    "githubLink": "https://github.com/ErgoRaffle/",
+    "websiteLink": "https://ergoraffle.com",
+    "githubLink": "https://github.com/ErgoRaffle",
     "logo": "logo/project/ergoraffle.png",
     "category": "dApps"
   },
   {
     "name": "ErgoDEX",
     "description": "A non-custodial, decentralised exchange that allows a quick, effortless and secure transfer of liquidity between the Ergo and Cardano networks.",
-    "websiteLink": "https://ergodex.io/",
+    "websiteLink": "https://ergodex.io",
     "githubLink": "https://github.com/spectrum-finance/interface",
     "logo": "logo/project/ergodex.svg",
-    "category": "dApps"
+    "category": "Archive"
   },
   {
     "name": "ErgoNames",
     "description": "A human-readable name for your Ergo wallet — an NFT you own for life. No renewals, no expiry, no middlemen able to take it back.",
-    "websiteLink": "https://www.ergonames.io/",
-    "githubLink": "https://github.com/ergonames/",
+    "websiteLink": "https://www.ergonames.io",
+    "githubLink": "https://github.com/ergonames",
     "logo": "logo/project/ergonames.png",
     "category": "dApps"
   },
   {
     "name": "Ergone",
     "description": "Decentralised Marketing Powered by Community.",
-    "websiteLink": "https://www.ergone.io/",
+    "websiteLink": "https://www.ergone.io",
     "githubLink": null,
     "logo": "logo/project/ergone.png",
     "category": "dApps"
@@ -1074,39 +1074,39 @@
   {
     "name": "Etcha",
     "description": "Decentralized options on Ergo. Write calls and puts on crypto, commodities, and indices — peer-to-peer or through permissionless liquidity pools. Physical delivery of real tokens. Cash settlement in stablecoins.",
-    "websiteLink": "https://ergo-p2p-options-frontend-web.vercel.app/",
-    "githubLink": "https://github.com/cannonQ/ergo-p2p-options-frontend/",
+    "websiteLink": "https://ergo-p2p-options-frontend-web.vercel.app",
+    "githubLink": "https://github.com/cannonQ/ergo-p2p-options-frontend",
     "logo": "logo/project/etcha.svg",
     "category": "dApps"
   },
   {
     "name": "Exle",
     "description": "A P2P lending platform with easy to use tools to borrow and lend",
-    "websiteLink": "https://exle.io/",
-    "githubLink": "https://github.com/ergo-lend/",
+    "websiteLink": "https://exle.io",
+    "githubLink": "https://github.com/ergo-lend",
     "logo": "logo/project/exle.svg",
     "category": "dApps"
   },
   {
     "name": "Gluon",
     "description": "A novel autonomous crypto-backed stablecoin protocol.",
-    "websiteLink": "https://gluon.gold/",
-    "githubLink": "https://github.com/StabilityNexus/Gluon-Ergo-UI/",
+    "websiteLink": "https://gluon.gold",
+    "githubLink": "https://github.com/StabilityNexus/Gluon-Ergo-UI",
     "logo": "logo/project/gluon.png",
     "category": "dApps"
   },
   {
     "name": "Hodlcoin",
     "description": "Self-Stabilizing Staking vaults where the price is mathematically proven to always increase!",
-    "websiteLink": "https://app.hodlcoin.co.in/",
-    "githubLink": "https://github.com/pulsarz/hodlcoin-frontend/",
+    "websiteLink": "https://app.hodlcoin.co.in",
+    "githubLink": "https://github.com/pulsarz/hodlcoin-frontend",
     "logo": "logo/project/hodlcoin.png",
     "category": "dApps"
   },
   {
     "name": "Mew Finance",
     "description": "The cutest decentralized finance on the Ergo Blockchain!",
-    "websiteLink": "https://mewfinance.com/",
+    "websiteLink": "https://mewfinance.com",
     "githubLink": null,
     "logo": "logo/project/mewfinance.png",
     "category": "dApps"
@@ -1114,40 +1114,40 @@
   {
     "name": "Paideia",
     "description": "Paideia is an Ergopad incubated project, bringing a full suite of",
-    "websiteLink": "https://paideia.im/",
-    "githubLink": "https://github.com/paideiadao/",
+    "websiteLink": "https://paideia.im",
+    "githubLink": "https://github.com/paideiadao",
     "logo": "logo/project/paideia.svg",
     "category": "dApps"
   },
   {
     "name": "PhoenixFi",
     "description": "Self-Stabilizing Staking vaults where the price is mathematically proven to always increase!",
-    "websiteLink": "https://www.phoenixfi.app/",
-    "githubLink": "https://github.com/PhoenixErgo/",
+    "websiteLink": "https://www.phoenixfi.app",
+    "githubLink": "https://github.com/PhoenixErgo",
     "logo": "logo/project/phoenixfinance.png",
     "category": "dApps"
   },
   {
     "name": "Rosen Bridge",
     "description": "Rosen Bridge, an open-source protocol for cross-chain asset transfers.",
-    "websiteLink": "https://rosen.tech/",
-    "githubLink": "https://github.com/rosen-bridge/",
+    "websiteLink": "https://rosen.tech",
+    "githubLink": "https://github.com/rosen-bridge",
     "logo": "logo/project/rosenbridge.svg",
     "category": "dApps"
   },
   {
     "name": "SigmaFi",
     "description": "A set of decentralized financial contracts which leverage the eUTXO model to allow for easy to use P2P DeFi.",
-    "websiteLink": "https://sigmafi.app/",
-    "githubLink": "https://github.com/capt-nemo429/sigmafi-ui/",
+    "websiteLink": "https://sigmafi.app",
+    "githubLink": "https://github.com/capt-nemo429/sigmafi-ui",
     "logo": "logo/project/sigmafi.svg",
     "category": "dApps"
   },
   {
     "name": "SigmaO",
     "description": "The goal of the project is to provide a smart contract allowing to issue tokens behaving like an option.",
-    "websiteLink": "https://sigmao.cc/",
-    "githubLink": "https://github.com/ThierryM1212/sigmaO/",
+    "websiteLink": "https://sigmao.cc",
+    "githubLink": "https://github.com/ThierryM1212/sigmaO",
     "logo": "logo/project/sigmao.svg",
     "category": "dApps"
   },
@@ -1155,7 +1155,7 @@
     "name": "SigmaUSD",
     "description": "Experience the latest advancements in Stablecoins by buying and",
     "websiteLink": "https://sigmausd.io",
-    "githubLink": "https://github.com/anon-real/sigma-usd/",
+    "githubLink": "https://github.com/anon-real/sigma-usd",
     "logo": "logo/project/sigmausd.svg",
     "category": "dApps"
   },
@@ -1210,16 +1210,16 @@
   {
     "name": "Ergo Mobile Wallet",
     "description": "Official Ergo Mobile Wallet for Android and iOS. Lightweight and simple to use.",
-    "websiteLink": "https://ergoplatform.org/en/mobile-wallets/",
-    "githubLink": "https://github.com/ergoplatform/ergo-wallet-app/",
+    "websiteLink": "https://ergoplatform.org/en/mobile-wallets",
+    "githubLink": "https://github.com/ergoplatform/ergo-wallet-app",
     "logo": null,
     "category": "Wallets"
   },
   {
     "name": "Ergo Paper Wallet",
     "description": "Ergo Paper Wallet is an easy-to-use cold wallet generator for Ergo Platform. With it is possible to completely offline generate a foldable and tamper-resistant paper wallet.",
-    "websiteLink": "https://ergopaperwallet.org/",
-    "githubLink": "https://github.com/arobsn/ergo-paper-wallet/",
+    "websiteLink": "https://ergopaperwallet.org",
+    "githubLink": "https://github.com/arobsn/ergo-paper-wallet",
     "logo": null,
     "category": "Wallets"
   },
@@ -1234,10 +1234,10 @@
   {
     "name": "Ergo Wallets",
     "description": "Website to view information on wallets created on the Ergo blockchain.",
-    "websiteLink": "https://ergowallets.org/",
+    "websiteLink": "https://ergowallets.org",
     "githubLink": null,
     "logo": null,
-    "category": "Wallets"
+    "category": "Archive"
   },
   {
     "name": "EWC - Ergo Wallet CLI",
@@ -1267,14 +1267,14 @@
     "name": "Nautilus",
     "description": "dApps Wallet Designed for Ergo Network. Built-in secrecy, sourcing parts from unnamed sources. Roams the seas beyond the reach of land-based governments.",
     "websiteLink": "https://chrome.google.com/webstore/detail/nautilus-wallet/gjlmehlldlphhljhpnlddaodbjjcchai",
-    "githubLink": "https://github.com/nautls/nautilus-wallet/",
+    "githubLink": "https://github.com/nautls/nautilus-wallet",
     "logo": "logo/project/nautiluswallet.png",
     "category": "Wallets"
   },
   {
     "name": "SAFEW",
     "description": "Simple And Fast Ergo Wallet. Dapp connector and mixer functionality.",
-    "websiteLink": null,
+    "websiteLink": "https://chromewebstore.google.com/detail/safew-simple-and-fast-erg/fmpbldieijjehhalgjblbpgjmijencll",
     "githubLink": "https://github.com/ThierryM1212/SAFEW",
     "logo": "logo/project/safewwallet.png",
     "category": "Wallets"
@@ -1282,15 +1282,15 @@
   {
     "name": "Satergo",
     "description": "Desktop wallet for the cryptocurrency Ergo with embedded node functionality.",
-    "websiteLink": "https://satergo.com/",
-    "githubLink": "https://github.com/Satergo/Satergo/",
+    "websiteLink": "https://satergo.com",
+    "githubLink": "https://github.com/Satergo/Satergo",
     "logo": "logo/project/satergowallet.png",
     "category": "Wallets"
   },
   {
     "name": "Volt Wallet",
     "description": "The all-in-one mobile wallet for Ergo power users.",
-    "websiteLink": "https://mart-taupe.vercel.app/",
+    "websiteLink": "https://mart-taupe.vercel.app",
     "githubLink": null,
     "logo": null,
     "category": "Wallets"
@@ -1298,7 +1298,7 @@
   {
     "name": "Zelcore",
     "description": "A secure, non-custodial wallet offering true asset ownership.",
-    "websiteLink": "https://zelcore.io/",
+    "websiteLink": "https://zelcore.io",
     "githubLink": null,
     "logo": "logo/project/zelcore.png",
     "category": "Wallets"
@@ -1307,7 +1307,7 @@
     "name": "ErgoScript IntelliJ",
     "description": "ErgoScript LSP and IntelliJ 2026.2+ Plugin.",
     "websiteLink": null,
-    "githubLink": "https://github.com/Lithos-Protocol/ErgoScript-IntelliJ/",
+    "githubLink": "https://github.com/Lithos-Protocol/ErgoScript-IntelliJ",
     "logo": null,
     "category": "Dev"
   },
@@ -1315,14 +1315,14 @@
     "name": "Plasma Toolkit",
     "description": "An Ergo-Appkit based library providing an abstraction layer to easily interact with AVL Trees as an L2 Solution.",
     "websiteLink": null,
-    "githubLink": "https://github.com/K-Singh/Plasma-Toolkit/",
+    "githubLink": "https://github.com/K-Singh/Plasma-Toolkit",
     "logo": null,
     "category": "Dev"
   },
   {
     "name": "ERGO.games",
     "description": "Your TV, phone, and tablet are one device — a shared room where everyone plays together without buying new hardware.",
-    "websiteLink": "https://ergo.games/",
+    "websiteLink": "https://ergo.games",
     "githubLink": null,
     "logo": null,
     "category": "Gaming"
@@ -1330,15 +1330,15 @@
   {
     "name": "Lumen",
     "description": "Real-time dashboard for node & oracle runners.Not another RPC table — something you can *see*.",
-    "websiteLink": "https://ergolumen.net/",
-    "githubLink": "https://github.com/from-ufa/lumen/",
+    "websiteLink": "https://ergolumen.net",
+    "githubLink": "https://github.com/from-ufa/lumen",
     "logo": "logo/project/lumen.png",
     "category": "Explore"
   },
   {
     "name": "Pulse",
     "description": "Multi-Chain Decentralized Chat.",
-    "websiteLink": "https://multipulse.vercel.app/",
+    "websiteLink": "https://multipulse.vercel.app",
     "githubLink": null,
     "logo": "logo/project/pulse.svg",
     "category": "dApps"
@@ -1346,7 +1346,7 @@
   {
     "name": "PulseOn",
     "description": "Turn photos into permanent digital stories. Mint, share and connect on @ergo_platform moments, your ownership. Explore Pulseon.",
-    "websiteLink": "http://pulseon-ergo.vercel.app/",
+    "websiteLink": "http://pulseon-ergo.vercel.app",
     "githubLink": null,
     "logo": null,
     "category": "dApps"
@@ -1354,7 +1354,7 @@
   {
     "name": "Mempool Watcher",
     "description": "Investigative tool for understanding why valid Ergo transactions get passed up by miners. Polls a local Ergo node's mempool, records every tx and every block, and persists the data to Supabase for analysis.",
-    "websiteLink": "https://cannonq.github.io/ergo-mempool-watcher/",
+    "websiteLink": "https://cannonq.github.io/ergo-mempool-watcher",
     "githubLink": null,
     "logo": null,
     "category": "Explore"
@@ -1363,8 +1363,16 @@
     "name": "Matrix Pulse",
     "description": "Real-time monitor for Ergo Matrix input-block (sub-block) activity — tails the node journal and streams a live activity view + Matrix-aware status header over SSE.",
     "websiteLink": null,
-    "githubLink": "https://github.com/odiseusme/matrix-pulse/",
+    "githubLink": "https://github.com/odiseusme/matrix-pulse",
     "logo": null,
     "category": "Tooling"
+  },
+  {
+    "name": "Ergo Community Forum",
+    "description": null,
+    "websiteLink": "https://www.ergoforum.org",
+    "githubLink": null,
+    "logo": null,
+    "category": "Explore"
   }
 ]
