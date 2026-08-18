@@ -1374,5 +1374,45 @@
     "githubLink": null,
     "logo": null,
     "category": "Explore"
+  },
+  {
+    "name": "Ergo USE x402",
+    "description": "x402 USE payments on Ergo (Babel fees) + ACP agentic-checkout merchant.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/cannonQ/ergo-use-x402",
+    "logo": null,
+    "category": "Tooling"
+  },
+  {
+    "name": "Ergo Cloud",
+    "description": "Your decentralized drive.",
+    "websiteLink": "https://ergocloud.vercel.app/cloud",
+    "githubLink": null,
+    "logo": null,
+    "category": "dApps"
+  },
+  {
+    "name": "Ergo Bounties",
+    "description": "Ergo Ecosystem Bounties Posted Weekly in ERG equivalent.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/ErgoDevs/Ergo-Bounties",
+    "logo": null,
+    "category": "Dev"
+  },
+  {
+    "name": "Bounty Radar",
+    "description": "Find the bounties worth your time.",
+    "websiteLink": "https://ergologica.github.io/ergo-bounty-radar",
+    "githubLink": null,
+    "logo": null,
+    "category": "Dev"
+  },
+  {
+    "name": "SOAT Miner",
+    "description": "Open-source GPU miner with no dev fee. Currently supporting Autolykos2 (Ergo), built to add more algorithms. AMD via Vulkan compute — the first known Vulkan Autolykos miner — and NVIDIA via CUDA. Linux and Windows.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/blindrun/soat-miner",
+    "logo": null,
+    "category": "Mining"
   }
 ]
