@@ -668,7 +668,7 @@
     "description": "The ultimate NFT creature racing experience. Train your digital beasts, compete in high-stakes races, and climb the seasonal leaderboards.",
     "websiteLink": "https://nft-races.vercel.app",
     "githubLink": "https://github.com/cannonQ/nft-races",
-    "logo": null,
+    "logo": "logo/project/cyberrace.svg",
     "category": "Gaming"
   },
   {
@@ -1324,7 +1324,7 @@
     "description": "Your TV, phone, and tablet are one device — a shared room where everyone plays together without buying new hardware.",
     "websiteLink": "https://ergo.games",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/ergogames.png",
     "category": "Gaming"
   },
   {
