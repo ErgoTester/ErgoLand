@@ -508,7 +508,7 @@
     "description": "Real-time Ergo blockchain metrics and historical ecosystem analytics.",
     "websiteLink": "https://ebiome.cc",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/ebiome.png",
     "category": "Explore"
   },
   {
@@ -1004,7 +1004,7 @@
     "description": "A local-first desktop app for interacting with DeFi protocols on the Ergo blockchain. Connects directly to your Ergo node -- no cloud services, no tracking, no middlemen.",
     "websiteLink": null,
     "githubLink": "https://github.com/arkadianet/citadel",
-    "logo": null,
+    "logo": "logo/project/citadel.svg",
     "category": "dApps"
   },
   {
