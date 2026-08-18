@@ -355,7 +355,7 @@
     "name": "Ergo Knowledge Base (EKB)",
     "description": "MCP server for Ergo blockchain development. Semantic search across 570+ documents, 65 ecosystem projects, EIPs, ErgoScript reference, API references, and cookbook recipes.",
     "websiteLink": "https://ergo-knowledge-base.vercel.app",
-    "githubLink": null,
+    "githubLink": "https://github.com/cannonQ/ergo-knowledge-base",
     "logo": null,
     "category": "Dev"
   },
@@ -667,7 +667,7 @@
     "name": "CyberRace",
     "description": "The ultimate NFT creature racing experience. Train your digital beasts, compete in high-stakes races, and climb the seasonal leaderboards.",
     "websiteLink": "https://nft-races.vercel.app",
-    "githubLink": null,
+    "githubLink": "https://github.com/cannonQ/nft-races",
     "logo": null,
     "category": "Gaming"
   },
@@ -699,7 +699,7 @@
     "name": "Provably Fair Games",
     "description": "Play classic card and dice games with blockchain-verified randomness. No wallet needed, no signup required, completely free.",
     "websiteLink": "https://provably-fair-games.vercel.app",
-    "githubLink": null,
+    "githubLink": "https://github.com/cannonQ/provably-fair-games",
     "logo": null,
     "category": "Gaming"
   },
@@ -1414,5 +1414,13 @@
     "githubLink": "https://github.com/blindrun/soat-miner",
     "logo": null,
     "category": "Mining"
+  },
+  {
+    "name": "PoW Tokenomics",
+    "description": "Community-driven PoW tokenomics transparency tracker website.",
+    "websiteLink": "https://cannonq.github.io/pow-tracker-site",
+    "githubLink": null,
+    "logo": null,
+    "category": "Explore"
   }
 ]
