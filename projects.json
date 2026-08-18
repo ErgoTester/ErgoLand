@@ -1422,5 +1422,23 @@
     "githubLink": null,
     "logo": null,
     "category": "Explore"
+  },
+  {
+    "name": "Box Wallet",
+    "description": "BoxWallet is a browser based multi-coin wallet, that runs locally, and gets your coin-of-choice wallet/node set-up fast, with just a few clicks.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/richardltc/boxwallet2",
+    "logo": "logo/project/boxwallet.png",
+    "category": "Wallets",
+    "publish": false
+  },
+  {
+    "name": "Notis",
+    "description": "An invite-only network where reputation isn't for sale.",
+    "websiteLink": "https://notis.fun",
+    "githubLink": "https://github.com/mwaddip/notis",
+    "logo": "logo/project/notis.svg",
+    "category": "dApps",
+    "publish": false
   }
 ]
