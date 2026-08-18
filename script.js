@@ -56,7 +56,7 @@ async function fetchProjects() {
 
         const data = await response.json();
 
-        allProjects = data.projects;
+        allProjects = data.projects.filter(project => project.publish !== false);
         customCategoryOrder = data.customOrder;
 
         displayUI();
