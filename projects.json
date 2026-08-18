@@ -1420,7 +1420,7 @@
     "description": "Community-driven PoW tokenomics transparency tracker website.",
     "websiteLink": "https://cannonq.github.io/pow-tracker-site",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/powtokenomics.svg",
     "category": "Explore"
   },
   {
@@ -1440,5 +1440,13 @@
     "logo": "logo/project/notis.svg",
     "category": "dApps",
     "publish": false
+  },
+  {
+    "name": "Ergo Blockchain Org",
+    "description": null,
+    "websiteLink": "https://www.ergoblockchain.org",
+    "githubLink": null,
+    "logo": "logo/project/ergoblockchainorg.png",
+    "category": "Explore",
   }
 ]
