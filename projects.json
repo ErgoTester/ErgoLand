@@ -1428,7 +1428,7 @@
     "description": "BoxWallet is a browser based multi-coin wallet, that runs locally, and gets your coin-of-choice wallet/node set-up fast, with just a few clicks.",
     "websiteLink": null,
     "githubLink": "https://github.com/richardltc/boxwallet2",
-    "logo": "logo/project/boxwallet.svg",
+    "logo": "logo/project/boxwallet.png",
     "category": "Wallets",
     "publish": false
   },
