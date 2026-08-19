@@ -1461,9 +1461,17 @@
   {
     "name": "Celaut",
     "description": "A Peer-to-Peer Architecture for Software Design and Distribution",
-    "websiteLink": "https://celaut-project.github.io/",
+    "websiteLink": "https://celaut-project.github.io",
     "githubLink": null,
     "logo": "logo/project/celaut.png",
+    "category": "dApps"
+  },
+  {
+    "name": "Sigma Reputation and Payment Systems",
+    "description": "Decentralized Reputation System on Ergo",
+    "websiteLink": "https://reputation-systems.github.io/reputation-system",
+    "githubLink": null,
+    "logo": "logo/project/sigmareputationandpaymentsystems.png",
     "category": "dApps"
   }
 ]
