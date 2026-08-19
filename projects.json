@@ -1449,5 +1449,13 @@
     "githubLink": null,
     "logo": "logo/project/ergoblockchainorg.png",
     "category": "Explore"
+  },
+  {
+    "name": "Rosen Watcher Rewards",
+    "description": "Rosen bridge watchers statistics",
+    "websiteLink": "https://pwa-pages.github.io/rosen-watcher-pwa",
+    "githubLink": null,
+    "logo": null,
+    "category": "Explore"
   }
 ]
