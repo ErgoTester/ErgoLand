@@ -27,8 +27,8 @@
     "name": "AuctionCoin",
     "description": "AuctionCoin is a decentralized financial game where tokens are periodically emitted through auctions. The capital acquired from the auctions' proceeds will be used to buy back AuctionCoin tokens from the liquidity pool.",
     "websiteLink": "https://auctioncoin.app",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/orgs/Auction-Coin/repositories",
+    "logo": "logo/project/auctioncoin.png",
     "category": "Archive"
   },
   {
@@ -67,8 +67,8 @@
     "name": "Ergo Auction House",
     "description": "Ergo Auction House is a decentralized auction house, secure and",
     "websiteLink": "https://ergoauctions.org",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/anon-real/ErgoAuctionHouse",
+    "logo": "logo/project/auctionhouse.svg",
     "category": "Archive"
   },
   {
@@ -131,8 +131,9 @@
     "name": "ErgoPad",
     "description": "ErgoPad is a launch platform for offering token IDOs intended to",
     "websiteLink": "https://ergopad.io",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/ergopad",
+    "githubLink2": "https://github.com/ergo-pad",
+    "logo": "logo/project/ergopad.svg",
     "category": "Archive"
   },
   {
@@ -140,7 +141,7 @@
     "description": "Point of Sales Terminal In Ergo Blockchain",
     "websiteLink": "https://www.ergopos.io",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/ergopos.svg",
     "category": "Archive"
   },
   {
@@ -276,7 +277,7 @@
     "description": "A layer 1 on chain royalty management platform and DAO media publisher.",
     "websiteLink": "https://swamp.audio",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/swampmusic.svg",
     "category": "Archive"
   },
   {
