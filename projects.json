@@ -1154,7 +1154,7 @@
   },
   {
     "name": "SigmaUSD",
-    "description": "Experience the latest advancements in Stablecoins by buying and",
+    "description": "Experience the latest advancements in Stablecoins.",
     "websiteLink": "https://sigmausd.io",
     "githubLink": "https://github.com/anon-real/sigma-usd",
     "logo": "logo/project/sigmausd.svg",
@@ -1452,7 +1452,7 @@
   },
   {
     "name": "Rosen Watcher Rewards",
-    "description": "Rosen bridge watchers statistics",
+    "description": "Rosen bridge watchers statistics.",
     "websiteLink": "https://pwa-pages.github.io/rosen-watcher-pwa",
     "githubLink": null,
     "logo": null,
@@ -1460,7 +1460,7 @@
   },
   {
     "name": "Celaut",
-    "description": "A Peer-to-Peer Architecture for Software Design and Distribution",
+    "description": "A Peer-to-Peer Architecture for Software Design and Distribution.",
     "websiteLink": "https://celaut-project.github.io",
     "githubLink": null,
     "logo": "logo/project/celaut.png",
@@ -1468,7 +1468,7 @@
   },
   {
     "name": "Sigma Reputation and Payment Systems",
-    "description": "Decentralized Reputation System on Ergo",
+    "description": "Decentralized Reputation System on Ergo.",
     "websiteLink": "https://reputation-systems.github.io/reputation-system",
     "githubLink": null,
     "logo": "logo/project/sigmareputationandpaymentsystems.png",
