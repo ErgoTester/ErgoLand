@@ -1457,5 +1457,13 @@
     "githubLink": null,
     "logo": null,
     "category": "Explore"
+  },
+  {
+    "name": "Celaut",
+    "description": "A Peer-to-Peer Architecture for Software Design and Distribution",
+    "websiteLink": "https://celaut-project.github.io/",
+    "githubLink": null,
+    "logo": "logo/project/celaut.png",
+    "category": "dApps"
   }
 ]
