@@ -280,6 +280,32 @@ function createCard(project, container) {
         actions.appendChild(githubLink);
     }
 
+    // GitHub Link 2 — THIRD
+    if (project.githubLink2) {
+        const githubLink2 = document.createElement('a');
+
+        githubLink2.href = project.githubLink2;
+        githubLink2.target = '_blank';
+        githubLink2.rel = 'noopener noreferrer';
+        githubLink2.className = 'icon-link';
+
+        githubLink2.setAttribute(
+            'aria-label',
+            `View ${project.name} on GitHub (additional repository)`
+        );
+
+        githubLink2.innerHTML = `
+            <img
+                class="theme-icon"
+                data-icon="github"
+                src="logo/app/githubblack.png"
+                alt="GitHub"
+            >
+        `;
+
+        actions.appendChild(githubLink2);
+    }
+
     // Assemble Card
     card.appendChild(cardHeader);
     card.appendChild(description);
