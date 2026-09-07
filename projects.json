@@ -1198,7 +1198,7 @@
     "websiteLink": "https://swap.degens.world/download",
     "githubLink": null,
     "logo": "logo/project/degensworld.png",
-    "category": "Wallets"
+    "category": "Wallet"
   },
   {
     "name": "Ergo Full Node",
@@ -1206,7 +1206,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/ergoplatform/ergo/wiki/Set-up-a-full-node",
     "logo": null,
-    "category": "Wallets"
+    "category": "Wallet"
   },
   {
     "name": "Ergo Mobile Wallet",
@@ -1214,7 +1214,7 @@
     "websiteLink": "https://ergoplatform.org/en/mobile-wallets",
     "githubLink": "https://github.com/ergoplatform/ergo-wallet-app",
     "logo": null,
-    "category": "Wallets"
+    "category": "Wallet"
   },
   {
     "name": "Ergo Paper Wallet",
@@ -1222,7 +1222,7 @@
     "websiteLink": "https://ergopaperwallet.org",
     "githubLink": "https://github.com/arobsn/ergo-paper-wallet",
     "logo": null,
-    "category": "Wallets"
+    "category": "Wallet"
   },
   {
     "name": "Ergo Rust Node",
@@ -1230,7 +1230,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/arkadianet/ergo",
     "logo": null,
-    "category": "Wallets"
+    "category": "Wallet"
   },
   {
     "name": "Ergo Wallets",
@@ -1246,7 +1246,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/ThierryM1212/ewc",
     "logo": null,
-    "category": "Wallets"
+    "category": "Wallet"
   },
   {
     "name": "Ledger",
@@ -1254,7 +1254,7 @@
     "websiteLink": "https://support.ledger.com/article/6892461437597-zd",
     "githubLink": null,
     "logo": "logo/project/ledgerwallet.png",
-    "category": "Wallets"
+    "category": "Wallet"
   },
   {
     "name": "Minotaur Wallet",
@@ -1262,7 +1262,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/minotaur-ergo/minotaur-wallet",
     "logo": "logo/project/minotaurwallet.png",
-    "category": "Wallets"
+    "category": "Wallet"
   },
   {
     "name": "Nautilus",
@@ -1270,7 +1270,7 @@
     "websiteLink": "https://chrome.google.com/webstore/detail/nautilus-wallet/gjlmehlldlphhljhpnlddaodbjjcchai",
     "githubLink": "https://github.com/nautls/nautilus-wallet",
     "logo": "logo/project/nautiluswallet.png",
-    "category": "Wallets"
+    "category": "Wallet"
   },
   {
     "name": "SAFEW",
@@ -1278,7 +1278,7 @@
     "websiteLink": "https://chromewebstore.google.com/detail/safew-simple-and-fast-erg/fmpbldieijjehhalgjblbpgjmijencll",
     "githubLink": "https://github.com/ThierryM1212/SAFEW",
     "logo": "logo/project/safewwallet.png",
-    "category": "Wallets"
+    "category": "Wallet"
   },
   {
     "name": "Satergo",
@@ -1286,7 +1286,7 @@
     "websiteLink": "https://satergo.com",
     "githubLink": "https://github.com/Satergo/Satergo",
     "logo": "logo/project/satergowallet.png",
-    "category": "Wallets"
+    "category": "Wallet"
   },
   {
     "name": "Volt Wallet",
@@ -1294,7 +1294,7 @@
     "websiteLink": "https://mart-taupe.vercel.app",
     "githubLink": null,
     "logo": null,
-    "category": "Wallets"
+    "category": "Wallet"
   },
   {
     "name": "Zelcore",
@@ -1302,7 +1302,7 @@
     "websiteLink": "https://zelcore.io",
     "githubLink": null,
     "logo": "logo/project/zelcore.png",
-    "category": "Wallets"
+    "category": "Wallet"
   },
   {
     "name": "ErgoScript IntelliJ",
@@ -1385,9 +1385,9 @@
     "category": "Tooling"
   },
   {
-    "name": "Ergo Cloud",
+    "name": "Blocknest",
     "description": "Your decentralized drive.",
-    "websiteLink": "https://ergocloud.vercel.app/cloud",
+    "websiteLink": "https://blocknest.vercel.app",
     "githubLink": null,
     "logo": null,
     "category": "dApps"
@@ -1430,7 +1430,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/richardltc/boxwallet2",
     "logo": "logo/project/boxwallet.png",
-    "category": "Wallets",
+    "category": "Wallet",
     "publish": false
   },
   {
@@ -1439,8 +1439,7 @@
     "websiteLink": "https://notis.fun",
     "githubLink": "https://github.com/mwaddip/notis",
     "logo": "logo/project/notis.svg",
-    "category": "dApps",
-    "publish": false
+    "category": "dApps"
   },
   {
     "name": "Ergo Blockchain Org",
@@ -1473,5 +1472,45 @@
     "githubLink": null,
     "logo": "logo/project/sigmareputationandpaymentsystems.png",
     "category": "dApps"
+  },
+  {
+    "name": "Ergots",
+    "description": "Pure-TypeScript Ergo consensus stack — NiPoPoW proofs (prove + verify), ErgoTree interpreter + sigma-protocol verifier, AVL+ authenticated trees, transactions. Browser-runnable, no WASM; validated byte-for-byte against sigma-rust and the JVM references.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/mwaddip/ergots",
+    "logo": null,
+    "category": "Dev"
+  },
+  {
+    "name": "Argus",
+    "description": "Ergo Mobile Wallet.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/arkadianet/Argus",
+    "logo": "logo/project/argus.png",
+    "category": "Wallet"
+  },
+  {
+    "name": "Sigma Fleet",
+    "description": "Zero Knowledge Battleships on Ergo.",
+    "websiteLink": "https://games.ebiome.cc",
+    "githubLink": "https://github.com/FlyingPig5/SigmaFleet",
+    "logo": "logo/project/sigmafleet.png",
+    "category": "Gaming"
+  },
+  {
+    "name": "Ergo Forge",
+    "description": "The ErgoScript playground — build, write, read, audit, and test Ergo contracts on the same compiler and interpreter that run the Rust Ergo node.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/arkadianet/ergo-forge",
+    "logo": null,
+    "category": "Dev"
+  },
+  {
+    "name": "Kadia Explorer",
+    "description": "Standalone Ergo blockchain explorer: Rust indexer + API over redb, SvelteKit frontend.",
+    "websiteLink": "https://explorer.kadia.io",
+    "githubLink": "https://github.com/arkadianet/kadia-explorer",
+    "logo": null,
+    "category": "Explore"
   }
 ]
