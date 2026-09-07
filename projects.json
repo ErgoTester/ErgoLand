@@ -1450,11 +1450,11 @@
     "category": "Explore"
   },
   {
-    "name": "Rosen Watcher Rewards",
+    "name": "Rosen Watcher",
     "description": "Rosen bridge watchers statistics.",
     "websiteLink": "https://pwa-pages.github.io/rosen-watcher-pwa",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/rosenwatcher.png",
     "category": "Explore"
   },
   {
