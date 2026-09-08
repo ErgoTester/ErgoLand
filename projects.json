@@ -597,8 +597,8 @@
     "description": "Ergonodes discovers the size of the Ergo network by finding all nodes participating in it.",
     "websiteLink": "https://ergonodes.net",
     "githubLink": null,
-    "logo": null,
-    "category": "Archive"
+    "logo": "logo/project/ergonodes.png",
+    "category": "Explore"
   },
   {
     "name": "ErgoWatch",
