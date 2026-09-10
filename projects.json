@@ -40,9 +40,9 @@
     "category": "Archive"
   },
   {
-    "name": "dAppstep",
+    "name": "dApptep",
     "description": "Interactive tutorials for javascript dApp development on Ergo Platform.",
-    "websiteLink": "https://play.dAppstep.com",
+    "websiteLink": "https://play.dApptep.com",
     "githubLink": null,
     "logo": null,
     "category": "Archive"
@@ -230,7 +230,7 @@
     "websiteLink": "https://www.pandav.io",
     "githubLink": "https://github.com/pandavio",
     "logo": "logo/project/pandav.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "SigmaExplorer",
@@ -346,7 +346,7 @@
   },
   {
     "name": "Ergo Headless dApp Framework",
-    "description": "The premier Rust framework for developing Ergo Headless dApps. The",
+    "description": "The premier Rust framework for developing Ergo Headless dApp. The",
     "websiteLink": null,
     "githubLink": "https://github.com/ergoplatform/ergo-headless-dapp-framework",
     "logo": null,
@@ -998,7 +998,7 @@
     "websiteLink": "https://ergo.bene.stability.nexus",
     "githubLink": "https://github.com/StabilityNexus/BenefactionPlatform-Ergo",
     "logo": "logo/project/bene.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Citadel",
@@ -1006,7 +1006,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/arkadianet/citadel",
     "logo": "logo/project/citadel.svg",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Crux Finance",
@@ -1014,7 +1014,7 @@
     "websiteLink": "https://cruxfinance.io",
     "githubLink": "https://github.com/cruxfinance",
     "logo": "logo/project/cruxfinance.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Crystalpool",
@@ -1022,15 +1022,15 @@
     "websiteLink": "https://crystalpool.cc",
     "githubLink": null,
     "logo": "logo/project/crystalpool.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Degens World",
-    "description": "The ultimate hub for blockchain degens across multiple chains. Discover dApps, connect with communities, and stay updated with the latest in crypto and AI.",
+    "description": "The ultimate hub for blockchain degens across multiple chains. Discover dApp, connect with communities, and stay updated with the latest in crypto and AI.",
     "websiteLink": "https://degens.world",
     "githubLink": "https://github.com/degens-world",
     "logo": "logo/project/degensworld.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Duckpools",
@@ -1038,7 +1038,7 @@
     "websiteLink": "https://www.duckpools.io",
     "githubLink": "https://github.com/duckpools",
     "logo": "logo/project/duckpools.svg",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Ergo Raffle",
@@ -1046,7 +1046,7 @@
     "websiteLink": "https://ergoraffle.com",
     "githubLink": "https://github.com/ErgoRaffle",
     "logo": "logo/project/ergoraffle.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "ErgoDEX",
@@ -1062,7 +1062,7 @@
     "websiteLink": "https://www.ergonames.io",
     "githubLink": "https://github.com/ergonames",
     "logo": "logo/project/ergonames.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Ergone",
@@ -1070,7 +1070,7 @@
     "websiteLink": "https://www.ergone.io",
     "githubLink": null,
     "logo": "logo/project/ergone.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Etcha",
@@ -1078,7 +1078,7 @@
     "websiteLink": "https://ergo-p2p-options-frontend-web.vercel.app",
     "githubLink": "https://github.com/cannonQ/ergo-p2p-options-frontend",
     "logo": "logo/project/etcha.svg",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Exle",
@@ -1086,7 +1086,7 @@
     "websiteLink": "https://exle.io",
     "githubLink": "https://github.com/ergo-lend",
     "logo": "logo/project/exle.svg",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Gluon",
@@ -1094,7 +1094,7 @@
     "websiteLink": "https://gluon.gold",
     "githubLink": "https://github.com/StabilityNexus/Gluon-Ergo-UI",
     "logo": "logo/project/gluon.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Hodlcoin",
@@ -1102,7 +1102,7 @@
     "websiteLink": "https://app.hodlcoin.co.in",
     "githubLink": "https://github.com/pulsarz/hodlcoin-frontend",
     "logo": "logo/project/hodlcoin.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Mew Finance",
@@ -1110,7 +1110,7 @@
     "websiteLink": "https://mewfinance.com",
     "githubLink": null,
     "logo": "logo/project/mewfinance.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Paideia",
@@ -1118,7 +1118,7 @@
     "websiteLink": "https://paideia.im",
     "githubLink": "https://github.com/paideiadao",
     "logo": "logo/project/paideia.svg",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "PhoenixFi",
@@ -1126,7 +1126,7 @@
     "websiteLink": "https://www.phoenixfi.app",
     "githubLink": "https://github.com/PhoenixErgo",
     "logo": "logo/project/phoenixfinance.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Rosen Bridge",
@@ -1134,7 +1134,7 @@
     "websiteLink": "https://rosen.tech",
     "githubLink": "https://github.com/rosen-bridge",
     "logo": "logo/project/rosenbridge.svg",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "SigmaFi",
@@ -1142,7 +1142,7 @@
     "websiteLink": "https://sigmafi.app",
     "githubLink": "https://github.com/capt-nemo429/sigmafi-ui",
     "logo": "logo/project/sigmafi.svg",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "SigmaO",
@@ -1150,7 +1150,7 @@
     "websiteLink": "https://sigmao.cc",
     "githubLink": "https://github.com/ThierryM1212/sigmaO",
     "logo": "logo/project/sigmao.svg",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "SigmaUSD",
@@ -1158,7 +1158,7 @@
     "websiteLink": "https://sigmausd.io",
     "githubLink": "https://github.com/anon-real/sigma-usd",
     "logo": "logo/project/sigmausd.svg",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "TokenJay",
@@ -1166,7 +1166,7 @@
     "websiteLink": "https://tokenjay.app/app/#",
     "githubLink": null,
     "logo": "logo/project/tokenjay.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "TrufflΣ",
@@ -1174,7 +1174,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/FlyingPig5/truffle",
     "logo": "logo/project/truffle.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "ErgoMixer",
@@ -1182,7 +1182,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/ergoMixer/ergoMixBack",
     "logo": "logo/project/ergomixer.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Zero-Knowledge Treasury",
@@ -1190,7 +1190,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/anon-real/DistributedSigsServer",
     "logo": null,
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Degens Wallet",
@@ -1266,7 +1266,7 @@
   },
   {
     "name": "Nautilus",
-    "description": "dApps Wallet Designed for Ergo Network. Built-in secrecy, sourcing parts from unnamed sources. Roams the seas beyond the reach of land-based governments.",
+    "description": "dApp Wallet Designed for Ergo Network. Built-in secrecy, sourcing parts from unnamed sources. Roams the seas beyond the reach of land-based governments.",
     "websiteLink": "https://chrome.google.com/webstore/detail/nautilus-wallet/gjlmehlldlphhljhpnlddaodbjjcchai",
     "githubLink": "https://github.com/nautls/nautilus-wallet",
     "logo": "logo/project/nautiluswallet.png",
@@ -1342,7 +1342,7 @@
     "websiteLink": "https://multipulse.vercel.app",
     "githubLink": null,
     "logo": "logo/project/pulse.svg",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "PulseOn",
@@ -1350,7 +1350,7 @@
     "websiteLink": "http://pulseon-ergo.vercel.app",
     "githubLink": null,
     "logo": null,
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Mempool Watcher",
@@ -1390,7 +1390,7 @@
     "websiteLink": "https://blocknest.vercel.app",
     "githubLink": null,
     "logo": null,
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Ergo Bounties",
@@ -1439,7 +1439,7 @@
     "websiteLink": "https://notis.fun",
     "githubLink": "https://github.com/mwaddip/notis",
     "logo": "logo/project/notis.svg",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Ergo Blockchain Org",
@@ -1463,7 +1463,7 @@
     "websiteLink": "https://celaut-project.github.io",
     "githubLink": null,
     "logo": "logo/project/celaut.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Sigma Reputation and Payment Systems",
@@ -1471,7 +1471,7 @@
     "websiteLink": "https://reputation-systems.github.io/reputation-system",
     "githubLink": null,
     "logo": "logo/project/sigmareputationandpaymentsystems.png",
-    "category": "dApps"
+    "category": "dApp"
   },
   {
     "name": "Ergots",
@@ -1512,5 +1512,37 @@
     "githubLink": "https://github.com/arkadianet/kadia-explorer",
     "logo": null,
     "category": "Explore"
+  },
+  {
+    "name": "Ergodex Standalone",
+    "description": "Local ErgoDEX server as a portable app — trade on Ergo with zero platform fees, fully local and private.",
+    "websiteLink": null,
+    "githubLink": "https://codeberg.org/Fede88/Feeless-Ergodex-standalone",
+    "logo": null,
+    "category": "dApp"
+  },
+  {
+    "name": "Ergo Node CLI",
+    "description": "CLI for managing Ergo node profiles, lifecycle, upgrades, status, logs, and dashboard.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/Degens-World/Ergo-Node-CLI",
+    "logo": null,
+    "category": "Dev"
+  },
+  {
+    "name": "Ergo Vanitygen",
+    "description": "Generate Ergo addresses that start or end with a specific word.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/jellymlg/ergo-vanitygen",
+    "logo": null,
+    "category": "Tooling"
+  },
+  {
+    "name": "Ergo Vanity GPU",
+    "description": "GPU-accelerated Ergo vanity address generator using OpenCL.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/arkadianet/erg-vanity-gpu",
+    "logo": null,
+    "category": "Tooling"
   }
 ]
