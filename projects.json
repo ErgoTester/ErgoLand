@@ -1544,5 +1544,21 @@
     "githubLink": "https://github.com/arkadianet/erg-vanity-gpu",
     "logo": null,
     "category": "Tooling"
+  },
+  {
+    "name": "Bisq",
+    "description": "Buy and sell bitcoin for fiat (or other cryptocurrencies) privately and securely using Bisq's peer-to-peer network and open-source desktop software. No registration required.",
+    "websiteLink": "https://bisq.network",
+    "githubLink": "https://github.com/bisq-network",
+    "logo": "logo/project/bisq.png",
+    "category": "OnRamp/Swap"
+  },
+  {
+    "name": "Ergo Book",
+    "description": "A Roadmap For Trust-Minimized Monetary Stack And Digital Free Banking.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/kushti/ergo-book",
+    "logo": null,
+    "category": "Explore"
   }
 ]
