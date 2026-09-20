@@ -1294,7 +1294,8 @@
     "websiteLink": "https://mart-taupe.vercel.app",
     "githubLink": null,
     "logo": null,
-    "category": "Wallet"
+    "category": "Wallet",
+    "publish": false
   },
   {
     "name": "Zelcore",
@@ -1342,7 +1343,8 @@
     "websiteLink": "https://multipulse.vercel.app",
     "githubLink": null,
     "logo": "logo/project/pulse.svg",
-    "category": "dApp"
+    "category": "dApp",
+    "publish": false
   },
   {
     "name": "PulseOn",
@@ -1350,7 +1352,8 @@
     "websiteLink": "http://pulseon-ergo.vercel.app",
     "githubLink": null,
     "logo": null,
-    "category": "dApp"
+    "category": "dApp",
+    "publish": false
   },
   {
     "name": "Mempool Watcher",
@@ -1390,7 +1393,8 @@
     "websiteLink": "https://blocknest.vercel.app",
     "githubLink": null,
     "logo": null,
-    "category": "dApp"
+    "category": "dApp",
+    "publish": false
   },
   {
     "name": "Ergo Bounties",
@@ -1559,6 +1563,22 @@
     "websiteLink": null,
     "githubLink": "https://github.com/kushti/ergo-book",
     "logo": null,
+    "category": "Explore"
+  },
+  {
+    "name": "Ergo Explorer",
+    "description": "Fan-made block explorer for the Ergo mainnet.",
+    "websiteLink": "https://explorer.erg.vn",
+    "githubLink": "https://github.com/dungvn3000/ergoexplorer",
+    "logo": null,
+    "category": "Explore"
+  },
+  {
+    "name": "Ergo Scan",
+    "description": "A full Ergo (ERG) blockchain explorer, built as an independent alternative to the explorers that come from the network itself. You can look up blocks, transactions, boxes, addresses, tokens, and NFTs — and, in the same place, the parts of Ergo that usually live in other tools: storage rent, the mempool, ErgoDex, LithosDex, Rosen, and the oracle pools.",
+    "websiteLink": "https://ergoscan.me",
+    "githubLink": null,
+    "logo": "logo/project/ergoscan.svg",
     "category": "Explore"
   }
 ]
