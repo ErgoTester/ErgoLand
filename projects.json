@@ -516,7 +516,7 @@
     "name": "Ergexplorer",
     "description": "Your go to resource for on-chain data on Ergo.",
     "websiteLink": "https://ergexplorer.com",
-    "githubLink": null,
+    "githubLink": "https://github.com/AcoSmrkas/ErgExplorer",
     "logo": "logo/project/ergexplorer.png",
     "category": "Explore"
   },
@@ -701,7 +701,7 @@
     "description": "Play classic card and dice games with blockchain-verified randomness. No wallet needed, no signup required, completely free.",
     "websiteLink": "https://provably-fair-games.vercel.app",
     "githubLink": "https://github.com/cannonQ/provably-fair-games",
-    "logo": null,
+    "logo": "logo/project/provablyfairgames.svg",
     "category": "Gaming"
   },
   {
@@ -820,9 +820,9 @@
     "name": "Lithos",
     "description": "A decentralized mining pool protocol which uses smart contracts to evaluate miner's work and pay them accordingly. Lithos uses Non-Interactive Share Proofs (NISPs) to efficiently prove a miner's work.",
     "websiteLink": "https://lithos.work",
-    "githubLink": null,
-    "logo": null,
-    "category": "Mining"
+    "githubLink": "https://github.com/Lithos-Protocol",
+    "logo": "logo/project/lithos.png",
+    "category": "dApp"
   },
   {
     "name": "MoneroOcean",
