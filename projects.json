@@ -755,9 +755,9 @@
   {
     "name": "GuapSwap",
     "description": "Decentralized miner profit swapping for Ergo Platform.",
-    "websiteLink": null,
+    "websiteLink": "https://guapswap.org",
     "githubLink": "https://github.com/GuapSwap",
-    "logo": null,
+    "logo": "logo/project/guapswap.png",
     "category": "Mining"
   },
   {
@@ -822,7 +822,7 @@
     "websiteLink": "https://lithos.work",
     "githubLink": "https://github.com/Lithos-Protocol",
     "logo": "logo/project/lithos.png",
-    "category": "dApp"
+    "category": "Mining"
   },
   {
     "name": "MoneroOcean",
