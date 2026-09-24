@@ -213,15 +213,15 @@
     "description": "Find Experts Anonymously to Improve Quality of Your Life",
     "websiteLink": "https://mindhealer.cloud",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/mindhealer.png",
     "category": "Archive"
   },
   {
     "name": "Night Owl Casino",
     "description": "Night Owl is the world's first fully decentralized casino.",
     "websiteLink": "https://www.nightowlcasino.io",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/nightowlcasino",
+    "logo": "logo/project/nightowl.png",
     "category": "Archive"
   },
   {
