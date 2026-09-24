@@ -260,8 +260,8 @@
     "name": "SkyHarbor",
     "description": "The premium NFT marketplace on the Ergo blockchain. Buy and sell",
     "websiteLink": "https://www.skyharbor.io",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/skyharbor-market",
+    "logo": "logo/project/skyharbor.png",
     "category": "Archive"
   },
   {
