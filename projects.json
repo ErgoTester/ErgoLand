@@ -12,7 +12,7 @@
     "description": "Aneta Wallet is a lightweight mobile device application that allows",
     "websiteLink": "https://play.google.com/store/apps/details?id=io.anetabtc.android",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/aneta.png",
     "category": "Archive"
   },
   {
@@ -20,7 +20,7 @@
     "description": "Decentralized, On-chain Wrapped BTC on Ergo and Cardano.",
     "websiteLink": "https://anetabtc.io",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/aneta.png",
     "category": "Archive"
   },
   {
@@ -181,7 +181,7 @@
     "description": "The very first decentralized mining pool on Ergo! This ability will ultimately eliminate centralized mining pools with smart contracts and could ultimately help reduce the risk of 51% attacks and other downfalls that centralization brings.",
     "websiteLink": "https://ergo.getblok.io",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/getblok.png",
     "category": "Archive"
   },
   {
@@ -189,7 +189,7 @@
     "description": "Ergo Casino.",
     "websiteLink": "https://www.grandgambit.io",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/grandgambit.png",
     "category": "Archive"
   },
   {
@@ -204,8 +204,8 @@
     "name": "LILIUM",
     "description": "A next-generation smart contract platform to mint and launch NFT collections effortlessly.",
     "websiteLink": "https://www.liliumergo.io",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/liliumergo",
+    "logo": "logo/project/lilium.png",
     "category": "Archive"
   },
   {
@@ -582,14 +582,14 @@
     "websiteLink": "https://ergofaucet.org",
     "githubLink": null,
     "logo": null,
-    "category": "Archive"
+    "category": "explore"
   },
   {
     "name": "Ergomempool",
     "description": "Real-time Ergo Blockchain Mempool Visualizer.",
     "websiteLink": "https://ergomempool.com",
     "githubLink": "https://github.com/2ndtlmining/Ergomempool",
-    "logo": null,
+    "logo": "logo/project/ergomempool.png",
     "category": "Archive"
   },
   {
@@ -709,7 +709,7 @@
     "description": "Sigma Valley is a caricaturesque and up-to-date visualization of what is happening in the Ergo community.",
     "websiteLink": "https://www.sigmavalley.org",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/sigmavalley.png",
     "category": "Gaming"
   },
   {
