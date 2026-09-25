@@ -510,7 +510,7 @@
     "websiteLink": "https://ebiome.cc",
     "githubLink": null,
     "logo": "logo/project/ebiome.png",
-    "category": "Explore"
+    "category": "Archive"
   },
   {
     "name": "Ergexplorer",
@@ -532,7 +532,8 @@
     "name": "Ergo Explorer",
     "description": "Your go to resource for on-chain data on Ergo.",
     "websiteLink": "https://explorer.ergoplatform.com",
-    "githubLink": null,
+    "githubLink": "https://github.com/ergoplatform/explorer-frontend",
+    "githubLink2": "https://github.com/ergoplatform/explorer-backend",
     "logo": null,
     "category": "Explore"
   },
