@@ -1588,8 +1588,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/SavonarolaLabs/hodlbox-xyz",
     "logo": "logo/project/hodlbox.png",
-    "category": "dApp",
-    "publish": false
+    "category": "Archive"
   },
   {
     "name": "Single Tx Swap",
@@ -1597,8 +1596,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/danieloravec/ergo-token-swap",
     "logo": "logo/project/singletxswap.png",
-    "category": "dApp",
-    "publish": false
+    "category": "Archive"
   },
   {
     "name": "ObolFlip",
@@ -1606,8 +1604,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/ObolFlip/obolflip-client",
     "logo": null,
-    "category": "Gaming",
-    "publish": false
+    "category": "Archive"
   },
   {
     "name": "Ergo Poor Man's Wallet",
@@ -1616,5 +1613,21 @@
     "githubLink": "https://github.com/epmw/epmw",
     "logo": null,
     "category": "Wallet"
+  },
+  {
+    "name": "ErgoStats",
+    "description": "iOS app for staying up to date with ERGO blockchain statistics.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/ach2swift/ErgoStats",
+    "logo": "logo/project/ergostats.png",
+    "category": "Archive"
+  },
+  {
+    "name": "QuidGame",
+    "description": "Quid Games is a decentralised app that is a survival game based on the popular TV series Squid Game. The project aims to utilise the advanced cryptographic features of the ergo platform that provide a fun but challenging game.",
+    "websiteLink": "https://quid-game.netlify.app",
+    "githubLink": "https://github.com/hypo10use/quid-games",
+    "logo": "logo/project/quidgame.png",
+    "category": "Archive"
   }
 ]
