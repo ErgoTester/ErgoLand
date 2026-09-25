@@ -124,7 +124,7 @@
     "description": "ErgoGames.io is an organization that primarily builds and showcases",
     "websiteLink": "https://www.ergogames.io",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/ergogames.png",
     "category": "Archive"
   },
   {
@@ -293,7 +293,7 @@
     "description": "Browser extension light wallet for Cardano and Ergo. Ergo not available in Yoroi for mobile.",
     "websiteLink": "https://yoroi-wallet.com",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/yoroi.png",
     "category": "Archive"
   },
   {
