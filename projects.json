@@ -580,8 +580,8 @@
     "name": "ErgoFaucet",
     "description": "ErgoFaucet is a Faucet service that aims to enable anyone to gain assets(Erg, Tokens) needed for testing most beta Ergo Projects on Mainnet or Testnet networks.",
     "websiteLink": "https://ergofaucet.org",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/zargarzadehm/ergo-faucet",
+    "logo": "logo/project/ergofaucet.png",
     "category": "Explore"
   },
   {
