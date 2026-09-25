@@ -1581,5 +1581,23 @@
     "githubLink": null,
     "logo": "logo/project/ergoscan.svg",
     "category": "Explore"
+  },
+  {
+    "name": "HodlBox",
+    "description": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/SavonarolaLabs/hodlbox-xyz",
+    "logo": "logo/project/hodlbox.png",
+    "category": "dApp",
+    "publish": false
+  },
+  {
+    "name": "Single Tx Swap",
+    "description": "A trustless multisignature escrow service for Ergo blockchain.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/danieloravec/ergo-token-swap",
+    "logo": "logo/project/singletxswap.png",
+    "category": "dApp",
+    "publish": false
   }
 ]
