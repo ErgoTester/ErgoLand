@@ -1599,5 +1599,22 @@
     "logo": "logo/project/singletxswap.png",
     "category": "dApp",
     "publish": false
+  },
+  {
+    "name": "ObolFlip",
+    "description": "ObolFlip client can be used for taking bets on a flip or for managing flips and earning revenue, depending on what's legal in your location. You can even deploy it on a server and let other users do bets, earning extra revenue for withdrawals.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/ObolFlip/obolflip-client",
+    "logo": null,
+    "category": "Gaming",
+    "publish": false
+  },
+  {
+    "name": "Ergo Poor Man's Wallet",
+    "description": "The Ergo Poors Man's Wallet (EPMW) project is a simple, DIY, low-cost hardware wallet for Ergo cryptocurrency, which was created during ErgoHackVII hackathon from the Ergo Hackathon series in October 2023. The wallet is designed to be affordable, with a total cost of around $10, including shipping cost of components to Europe.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/epmw/epmw",
+    "logo": null,
+    "category": "Wallet"
   }
 ]
