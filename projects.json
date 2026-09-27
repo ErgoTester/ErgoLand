@@ -1645,5 +1645,13 @@
     "githubLink": "https://github.com/cafebedouin/peeryard",
     "logo": null,
     "category": "Dev"
+  },
+  {
+    "name": "Robespierre",
+    "description": "L'explorer che interpreta — Ergo explorer that explains transactions in plain language",
+    "websiteLink": "https://github.com/Ergologica/robespierre",
+    "githubLink": null,
+    "logo": null,
+    "category": "Explorer"
   }
 ]
