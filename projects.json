@@ -1629,5 +1629,21 @@
     "githubLink": "https://github.com/hypo10use/quid-games",
     "logo": "logo/project/quidgame.png",
     "category": "Archive"
+  },
+  {
+    "name": "Learn Me An Ergo",
+    "description": "A simple yet technical guide to how the Ergo blockchain actually works — from boxes and transactions to ErgoScript and Autolykos — illustrated with blocks being mined right now.",
+    "websiteLink": "https://learnmeanergo.com/",
+    "githubLink": "https://github.com/dungvn3000/learnmeanergo",
+    "logo": "logo/project/learnmeanergo.png",
+    "category": "Discover"
+  },
+  {
+    "name": "PeerYard",
+    "description": "Tests Ergo nodes as a network on one Linux host: shaped links, partitions, crashes, mixed Scala/Rust/Matrix nodes, before/after verdicts on a PR (experimental).",
+    "websiteLink": null,
+    "githubLink": "https://github.com/cafebedouin/peeryard",
+    "logo": null,
+    "category": "Dev"
   }
 ]
