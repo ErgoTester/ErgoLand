@@ -486,7 +486,7 @@
     "websiteLink": "https://bettermoneylabs.org",
     "githubLink": "https://github.com/BetterMoneyLabs",
     "logo": "logo/project/bettermoneylabs.png",
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "4EYES Consulting",
@@ -494,7 +494,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/4EYESConsulting",
     "logo": "logo/project/4eyesconsulting.png",
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "AVL Oracle Pool",
@@ -502,7 +502,7 @@
     "websiteLink": "https://multi-oracle-dashboard.vercel.app",
     "githubLink": "https://github.com/cannonQ/multi-oracle-dashboard",
     "logo": null,
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "Ebiome",
@@ -518,7 +518,7 @@
     "websiteLink": "https://ergexplorer.com",
     "githubLink": "https://github.com/AcoSmrkas/ErgExplorer",
     "logo": "logo/project/ergexplorer.png",
-    "category": "Explore"
+    "category": "Explorer"
   },
   {
     "name": "Ergo Docs",
@@ -526,7 +526,7 @@
     "websiteLink": "https://docs.ergoplatform.com",
     "githubLink": "https://github.com/ergoplatform/ergodocs",
     "logo": "logo/project/ergodocs.png",
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "Ergo Explorer",
@@ -535,7 +535,7 @@
     "githubLink": "https://github.com/ergoplatform/explorer-frontend",
     "githubLink2": "https://github.com/ergoplatform/explorer-backend",
     "logo": null,
-    "category": "Explore"
+    "category": "Explorer"
   },
   {
     "name": "Ergo Tokenautics",
@@ -551,7 +551,7 @@
     "websiteLink": "https://ergotokens.org",
     "githubLink": "https://github.com/ladopixel/ErgoTokens.org",
     "logo": null,
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "Ergo Transcripts",
@@ -559,7 +559,7 @@
     "websiteLink": "https://ergo-transcripts.vercel.app",
     "githubLink": "https://github.com/cannonQ/ergo-transcripts",
     "logo": null,
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "Ergo Tutorials",
@@ -567,7 +567,7 @@
     "websiteLink": "https://ergotutorials.com",
     "githubLink": "https://github.com/ladopixel/ergotutorials.com",
     "logo": "logo/project/ergotutorials.png",
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "Ergo Wallet Statement",
@@ -575,7 +575,7 @@
     "websiteLink": "https://ergo-wallet-statement.vercel.app",
     "githubLink": null,
     "logo": null,
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "ErgoFaucet",
@@ -583,7 +583,7 @@
     "websiteLink": "https://ergofaucet.org",
     "githubLink": "https://github.com/zargarzadehm/ergo-faucet",
     "logo": "logo/project/ergofaucet.png",
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "Ergomempool",
@@ -599,7 +599,7 @@
     "websiteLink": "https://ergonodes.net",
     "githubLink": null,
     "logo": "logo/project/ergonodes.png",
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "ErgoWatch",
@@ -607,7 +607,7 @@
     "websiteLink": "https://ergo.watch",
     "githubLink": "https://github.com/abchrisxyz/ergowatch",
     "logo": "logo/project/ergowatch.svg",
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "NodeView",
@@ -615,7 +615,7 @@
     "websiteLink": "http://nodeview.xyz",
     "githubLink": "https://github.com/jellymlg/nodeview.xyz",
     "logo": "logo/project/nodeview.png",
-    "category": "Explore"
+    "category": "Explorer"
   },
   {
     "name": "Oracle Pool Stats",
@@ -623,7 +623,7 @@
     "websiteLink": "https://error1100.github.io/oracle-stats",
     "githubLink": null,
     "logo": null,
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "RankMyWallet",
@@ -631,7 +631,7 @@
     "websiteLink": "https://rankmywallet.com",
     "githubLink": "https://github.com/alt3/rank-my-wallet",
     "logo": "logo/project/rankmywallet.svg",
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "Sigmaspace",
@@ -639,7 +639,7 @@
     "websiteLink": "https://sigmaspace.io",
     "githubLink": null,
     "logo": "logo/project/sigmaspace.png",
-    "category": "Explore"
+    "category": "Explorer"
   },
   {
     "name": "Stability Nexus",
@@ -647,7 +647,7 @@
     "websiteLink": "https://stability.nexus",
     "githubLink": "https://github.com/StabilityNexus",
     "logo": "logo/project/stabilitynexus.png",
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "The Ergonaut Handbook",
@@ -1336,7 +1336,7 @@
     "websiteLink": "https://ergolumen.net",
     "githubLink": "https://github.com/from-ufa/lumen",
     "logo": "logo/project/lumen.png",
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "Pulse",
@@ -1362,7 +1362,7 @@
     "websiteLink": "https://cannonq.github.io/ergo-mempool-watcher",
     "githubLink": null,
     "logo": null,
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "Matrix Pulse",
@@ -1378,7 +1378,7 @@
     "websiteLink": "https://www.ergoforum.org",
     "githubLink": null,
     "logo": null,
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "Ergo USE x402",
@@ -1427,7 +1427,7 @@
     "websiteLink": "https://cannonq.github.io/pow-tracker-site",
     "githubLink": null,
     "logo": "logo/project/powtokenomics.svg",
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "Box Wallet",
@@ -1452,7 +1452,7 @@
     "websiteLink": "https://www.ergoblockchain.org",
     "githubLink": null,
     "logo": "logo/project/ergoblockchainorg.png",
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "Rosen Watcher",
@@ -1460,7 +1460,7 @@
     "websiteLink": "https://pwa-pages.github.io/rosen-watcher-pwa",
     "githubLink": null,
     "logo": "logo/project/rosenwatcher.png",
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "Celaut",
@@ -1516,7 +1516,7 @@
     "websiteLink": "https://explorer.kadia.io",
     "githubLink": "https://github.com/arkadianet/kadia-explorer",
     "logo": null,
-    "category": "Explore"
+    "category": "Explorer"
   },
   {
     "name": "Ergodex Standalone",
@@ -1564,7 +1564,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/kushti/ergo-book",
     "logo": null,
-    "category": "Explore"
+    "category": "Discover"
   },
   {
     "name": "Ergo Explorer",
@@ -1572,7 +1572,7 @@
     "websiteLink": "https://explorer.erg.vn",
     "githubLink": "https://github.com/dungvn3000/ergoexplorer",
     "logo": null,
-    "category": "Explore"
+    "category": "Explorer"
   },
   {
     "name": "Ergo Scan",
@@ -1580,7 +1580,7 @@
     "websiteLink": "https://ergoscan.me",
     "githubLink": null,
     "logo": "logo/project/ergoscan.svg",
-    "category": "Explore"
+    "category": "Explorer"
   },
   {
     "name": "HodlBox",
