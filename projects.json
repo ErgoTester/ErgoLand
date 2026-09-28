@@ -1653,5 +1653,29 @@
     "githubLink": null,
     "logo": null,
     "category": "Explorer"
+  },
+  {
+    "name": "Eidos",
+    "description": "A Lean library exploring formal verification of ErgoScript contracts.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/Lithos-Protocol/Eidos",
+    "logo": null,
+    "category": "Dev"
+  },
+  {
+    "name": "Ergotree Lean",
+    "description": "Lean 4 model of ErgoTree evaluation, diff-tested against sigma-rust, with proof tooling for Ergo contracts.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/cruxfinance/ergotree-lean",
+    "logo": null,
+    "category": "Dev"
+  },
+  {
+    "name": "Ergo Stratum RS",
+    "description": "A modern Rust Stratum server for solo GPU mining to any Ergo node (Autolykos2) — the ergo-solo binary.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/arkadianet/ergo-stratum-rs",
+    "logo": null,
+    "category": "Tooling"
   }
 ]
