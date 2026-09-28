@@ -9,7 +9,7 @@
   },
   {
     "name": "Aneta Wallet",
-    "description": "Aneta Wallet is a lightweight mobile device application that allows",
+    "description": "Aneta Wallet is a lightweight mobile device application that allows.",
     "websiteLink": "https://play.google.com/store/apps/details?id=io.anetabtc.android",
     "githubLink": null,
     "logo": "logo/project/aneta.png",
@@ -65,7 +65,7 @@
   },
   {
     "name": "Ergo Auction House",
-    "description": "Ergo Auction House is a decentralized auction house, secure and",
+    "description": "Decentralized auction on top of Ergo.",
     "websiteLink": "https://ergoauctions.org",
     "githubLink": "https://github.com/anon-real/ErgoAuctionHouse",
     "logo": "logo/project/auctionhouse.svg",
@@ -113,7 +113,7 @@
   },
   {
     "name": "Ergo URL Wallet",
-    "description": "Ergo URL Wallet is an easy-to-use temporary wallet that functions entirely in your browser. Often useful when testing new dev ideas. WARNING: DO NOT USE THIS AS YOUR MAIN WALLET",
+    "description": "Ergo URL Wallet is an easy-to-use temporary wallet that functions entirely in your browser. Often useful when testing new dev ideas. WARNING: DO NOT USE THIS AS YOUR MAIN WALLET.",
     "websiteLink": "https://erg.urlwallet.org",
     "githubLink": null,
     "logo": null,
@@ -121,7 +121,7 @@
   },
   {
     "name": "ErgoGames",
-    "description": "ErgoGames.io is an organization that primarily builds and showcases",
+    "description": "ErgoGames.io is an organization that primarily builds and showcases.",
     "websiteLink": "https://www.ergogames.io",
     "githubLink": null,
     "logo": "logo/project/ergogames.png",
@@ -129,7 +129,7 @@
   },
   {
     "name": "ErgoPad",
-    "description": "ErgoPad is a launch platform for offering token IDOs intended to",
+    "description": "ErgoPad is a launch platform for offering token IDOs intended to.",
     "websiteLink": "https://ergopad.io",
     "githubLink": "https://github.com/ergopad",
     "githubLink2": "https://github.com/ergo-pad",
@@ -138,7 +138,7 @@
   },
   {
     "name": "ErgoPOS",
-    "description": "Point of Sales Terminal In Ergo Blockchain",
+    "description": "Point of Sales Terminal In Ergo Blockchain.",
     "websiteLink": "https://www.ergopos.io",
     "githubLink": null,
     "logo": "logo/project/ergopos.svg",
@@ -154,7 +154,7 @@
   },
   {
     "name": "F2Pool",
-    "description": "The world’s leading cryptocurrency mining pool. Proudly securing",
+    "description": "The world’s leading cryptocurrency mining pool. Proudly securing.",
     "websiteLink": "https://www.f2pool.com",
     "githubLink": null,
     "logo": null,
@@ -194,7 +194,7 @@
   },
   {
     "name": "LeafPool",
-    "description": "Providing fast & stable crypto mining pools since 2017",
+    "description": "Providing fast & stable crypto mining pools since 2017.",
     "websiteLink": "https://ergo.leafpool.com",
     "githubLink": null,
     "logo": null,
@@ -210,7 +210,7 @@
   },
   {
     "name": "Mind Healer",
-    "description": "Find Experts Anonymously to Improve Quality of Your Life",
+    "description": "Find Experts Anonymously to Improve Quality of Your Life.",
     "websiteLink": "https://mindhealer.cloud",
     "githubLink": null,
     "logo": "logo/project/mindhealer.png",
@@ -250,7 +250,7 @@
   },
   {
     "name": "Simpleexplorer",
-    "description": "Ergo Simple Explorer Search addresses, tokens, and transactions",
+    "description": "Ergo Simple Explorer Search addresses, tokens, and transactions.",
     "websiteLink": "https://simpleexplorer.codeutxo.com",
     "githubLink": null,
     "logo": null,
@@ -258,7 +258,7 @@
   },
   {
     "name": "SkyHarbor",
-    "description": "The premium NFT marketplace on the Ergo blockchain. Buy and sell",
+    "description": "The premium NFT marketplace on the Ergo blockchain. Buy and sell.",
     "websiteLink": "https://www.skyharbor.io",
     "githubLink": "https://github.com/skyharbor-market",
     "logo": "logo/project/skyharbor.png",
@@ -266,7 +266,7 @@
   },
   {
     "name": "Solo Pool",
-    "description": "Solo Mining Pools For Professional Miners",
+    "description": "Solo Mining Pools For Professional Miners.",
     "websiteLink": "https://erg.solopool.org",
     "githubLink": null,
     "logo": null,
@@ -282,7 +282,7 @@
   },
   {
     "name": "Whalesburg Mining Platform",
-    "description": "Reborn from the ashes. Proven trustworthy team, new spirit, new",
+    "description": "Reborn from the ashes. Proven trustworthy team, new spirit.",
     "websiteLink": "https://whalesburg.com",
     "githubLink": null,
     "logo": null,
