@@ -297,7 +297,7 @@
     "category": "Archive"
   },
   {
-    "name": " hergmes",
+    "name": "hergmes",
     "description": "Ergo node messaging layer.",
     "websiteLink": null,
     "githubLink": "https://github.com/arobsn/hergmes",
@@ -481,7 +481,7 @@
     "category": "Dev"
   },
   {
-    "name": " BetterMoneyLabs",
+    "name": "BetterMoneyLabs",
     "description": "Free Banking for Everyone!",
     "websiteLink": "https://bettermoneylabs.org",
     "githubLink": "https://github.com/BetterMoneyLabs",
@@ -1677,5 +1677,29 @@
     "githubLink": "https://github.com/arkadianet/ergo-stratum-rs",
     "logo": null,
     "category": "Tooling"
+  },
+  {
+    "name": "CyberverseWiki",
+    "description": "This website is dedicated entirely to CyberVerse, an indie blockchain game currently available on Ergo, Cardano and Ronin. At the heart of this site is the wiki, a comprehensive repository of knowledge about the game.",
+    "websiteLink": "https://www.cyberversewiki.com",
+    "githubLink": null,
+    "logo": "logo/project/cyberversewiki.png",
+    "category": "Discover"
+  },
+  {
+    "name": "Sigmanauts",
+    "description": "A community to empower users of the Ergo blockchain.",
+    "websiteLink": "https://sigmanauts.com",
+    "githubLink": "https://github.com/sigmanauts",
+    "logo": "logo/project/sigmanauts.png",
+    "category": "Discover"
+  },
+  {
+    "name": "Ergo Infrastructure DAO",
+    "description": "Real-time Network Status Dashboard.",
+    "websiteLink": "https://infra-p2p.ergoplatform.com",
+    "githubLink": null,
+    "logo": null,
+    "category": "Discover"
   }
 ]
