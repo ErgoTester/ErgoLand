@@ -180,7 +180,7 @@
     "name": "GetBlok",
     "description": "The very first decentralized mining pool on Ergo! This ability will ultimately eliminate centralized mining pools with smart contracts and could ultimately help reduce the risk of 51% attacks and other downfalls that centralization brings.",
     "websiteLink": "https://ergo.getblok.io",
-    "githubLink": null,
+    "githubLink": "https://github.com/GetBlok-io",
     "logo": "logo/project/getblok.png",
     "category": "Archive"
   },
