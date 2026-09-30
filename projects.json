@@ -1230,7 +1230,7 @@
     "description": "Independent Rust full node for the Ergo blockchain. Strict consensus parity with the Scala reference.",
     "websiteLink": null,
     "githubLink": "https://github.com/arkadianet/ergo",
-    "logo": null,
+    "logo": "logo/project/ergorustnode.svg",
     "category": "Wallet"
   },
   {
@@ -1410,7 +1410,7 @@
     "description": "Find the bounties worth your time.",
     "websiteLink": "https://ergologica.github.io/ergo-bounty-radar",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/bountyradar.svg",
     "category": "Dev"
   },
   {
@@ -1651,7 +1651,7 @@
     "description": "L'explorer che interpreta — Ergo explorer that explains transactions in plain language",
     "websiteLink": "https://ergologica.github.io/robespierre",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/robespierre.svg",
     "category": "Explorer"
   },
   {
