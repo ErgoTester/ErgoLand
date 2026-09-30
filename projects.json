@@ -433,11 +433,11 @@
     "category": "Dev"
   },
   {
-    "name": "escript online",
+    "name": "Escript Online",
     "description": "ErgoScript Compiler.",
     "websiteLink": "https://escript.online",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/escriptonline.png",
     "category": "Dev"
   },
   {
