@@ -1701,5 +1701,13 @@
     "githubLink": null,
     "logo": null,
     "category": "Discover"
+  },
+  {
+    "name": "Ergo Node Radar",
+    "description": "This radar tracks public Ergo nodes and the peer advertisements they report. While a peer advertisement indicates that one node is aware of another, an active connection cannot be confirmed from this data alone. A higher number of reachable public nodes alongside active peer advertisements boosts overall network resilience, fault tolerance, and peer discovery.",
+    "websiteLink": "https://ergonoderadar.com",
+    "githubLink": null,
+    "logo": "logo/project/ergonoderadar.png",
+    "category": "Discover"
   }
 ]
