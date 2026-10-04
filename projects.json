@@ -1740,7 +1740,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/kii-dot/rosen-port",
     "logo": null,
-    "category": "Archieve"
+    "category": "Archive"
   },
   {
     "name": "Atomic Analog Swap",
@@ -1748,7 +1748,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/dzyphr/AtomicAnalogSwapWebsite",
     "logo": null,
-    "category": "Archieve"
+    "category": "Archive"
   },
   {
     "name": "Moria Finance",
@@ -1756,6 +1756,6 @@
     "websiteLink": null,
     "githubLink": "https://github.com/Moria-Finance/moria-backend",
     "logo": "logo/project/moriafinance.png",
-    "category": "Archieve"
+    "category": "Archive"
   }
 ]
