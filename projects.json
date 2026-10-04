@@ -1749,5 +1749,13 @@
     "githubLink": "https://github.com/dzyphr/AtomicAnalogSwapWebsite",
     "logo": null,
     "category": "Archieve"
+  },
+  {
+    "name": "Moria Finance",
+    "description": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/Moria-Finance/moria-backend",
+    "logo": "logo/project/moriafinance.png",
+    "category": "Archieve"
   }
 ]
