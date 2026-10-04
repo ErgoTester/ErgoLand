@@ -626,6 +626,14 @@
     "category": "Discover"
   },
   {
+    "name": "Storage Rent tracker",
+    "description": "Scanning Ergo blocks newest-first and summarizing storage-rent collection transactions.",
+    "websiteLink": "https://error1100.github.io/sr-tracker",
+    "githubLink": null,
+    "logo": null,
+    "category": "Discover"
+  },
+  {
     "name": "RankMyWallet",
     "description": "Realtime blockchain rankings for Cardano and Ergo.",
     "websiteLink": "https://rankmywallet.com",
@@ -1578,7 +1586,7 @@
     "name": "Ergo Scan",
     "description": "A full Ergo (ERG) blockchain explorer, built as an independent alternative to the explorers that come from the network itself. You can look up blocks, transactions, boxes, addresses, tokens, and NFTs — and, in the same place, the parts of Ergo that usually live in other tools: storage rent, the mempool, ErgoDex, LithosDex, Rosen, and the oracle pools.",
     "websiteLink": "https://ergoscan.me",
-    "githubLink": null,
+    "githubLink": "https://github.com/kayolo-ergoscan/ergoscan",
     "logo": "logo/project/ergoscan.svg",
     "category": "Explorer"
   },
@@ -1709,5 +1717,37 @@
     "githubLink": null,
     "logo": "logo/project/ergonoderadar.png",
     "category": "Discover"
+  },
+  {
+    "name": "Djed Alliance",
+    "description": "The open union of all stablecoins based on the Djed Stablecoin Protocol.",
+    "websiteLink": "https://djed.one",
+    "githubLink": "https://github.com/DjedAlliance",
+    "logo": "logo/project/djedalliance.png",
+    "category": "Discover"
+  },
+  {
+    "name": "Nurse Shark Bot",
+    "description": "A vigilant Ergo blockchain monitoring system that keeps watch over your addresses and notifies you of any activity through Telegram.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/The-Last-Byte-Bar/Nurse-Shark-Bot",
+    "logo": null,
+    "category": "Tooling"
+  },
+  {
+    "name": "Rosen Port",
+    "description": "This is the documentation for Rosen-Port.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/kii-dot/rosen-port",
+    "logo": null,
+    "category": "Archieve"
+  },
+  {
+    "name": "Atomic Analog Swap",
+    "description": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/dzyphr/AtomicAnalogSwapWebsite",
+    "logo": null,
+    "category": "Archieve"
   }
 ]
