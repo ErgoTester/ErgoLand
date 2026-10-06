@@ -1757,5 +1757,13 @@
     "githubLink": "https://github.com/Moria-Finance/moria-backend",
     "logo": "logo/project/moriafinance.png",
     "category": "Archive"
+  },
+  {
+    "name": "ErgoSphere",
+    "description": "A personal Ergo ecosystem.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/jellymlg/ErgoSphere",
+    "logo": "logo/project/ergosphere.png",
+    "category": "Archive"
   }
 ]
