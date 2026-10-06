@@ -68,7 +68,7 @@
     "description": "Decentralized auction on top of Ergo.",
     "websiteLink": "https://ergoauctions.org",
     "githubLink": "https://github.com/anon-real/ErgoAuctionHouse",
-    "logo": "logo/project/auctionhouse.svg",
+    "logo": "logo/project/auctionhouse.png",
     "category": "Archive"
   },
   {
@@ -1046,7 +1046,7 @@
     "description": "Decentralized Lending on Ergo.",
     "websiteLink": "https://www.duckpools.io",
     "githubLink": "https://github.com/duckpools",
-    "logo": "logo/project/duckpools.svg",
+    "logo": "logo/project/duckpools.png",
     "category": "dApp"
   },
   {
