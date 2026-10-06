@@ -1765,5 +1765,29 @@
     "githubLink": "https://github.com/jellymlg/ErgoSphere",
     "logo": "logo/project/ergosphere.png",
     "category": "Archive"
+  },
+  {
+    "name": "Ergo Price MCP",
+    "description": "A Model Context Protocol (MCP) server that provides LLMs with real-time access to Ergo blockchain token pricing data through the CRUX Finance API.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/codeUTXO/ergo-price-mcp",
+    "logo": null,
+    "category": "Tooling"
+  },
+  {
+    "name": "ERGO Market Maker Monitoring System",
+    "description": "A comprehensive monitoring system for protecting ERGO community liquidity on KuCoin and MEXC exchanges. This system provides real-time monitoring, alerting, and recommendations for market making operations.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/andrehafner/ergo_mm",
+    "logo": null,
+    "category": "Tooling"
+  },
+  {
+    "name": "Ergo Index",
+    "description": "A lightweight Ergo blockchain indexer and explorer that runs alongside your node. Provides all Explorer API endpoints without the complexity of the full Explorer stack.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/andrehafner/indexed_node_explorer_replacement",
+    "logo": null,
+    "category": "Explorer"
   }
 ]
