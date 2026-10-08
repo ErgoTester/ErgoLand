@@ -230,7 +230,7 @@
     "websiteLink": "https://www.pandav.io",
     "githubLink": "https://github.com/pandavio",
     "logo": "logo/project/pandav.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "SigmaExplorer",
@@ -1007,7 +1007,7 @@
     "websiteLink": "https://ergo.bene.stability.nexus",
     "githubLink": "https://github.com/StabilityNexus/BenefactionPlatform-Ergo",
     "logo": "logo/project/bene.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Citadel",
@@ -1015,7 +1015,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/arkadianet/citadel",
     "logo": "logo/project/citadel.svg",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Crux Finance",
@@ -1023,7 +1023,7 @@
     "websiteLink": "https://cruxfinance.io",
     "githubLink": "https://github.com/cruxfinance",
     "logo": "logo/project/cruxfinance.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Crystalpool",
@@ -1031,7 +1031,7 @@
     "websiteLink": "https://crystalpool.cc",
     "githubLink": null,
     "logo": "logo/project/crystalpool.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Degens World",
@@ -1039,7 +1039,7 @@
     "websiteLink": "https://degens.world",
     "githubLink": "https://github.com/degens-world",
     "logo": "logo/project/degensworld.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Duckpools",
@@ -1047,7 +1047,7 @@
     "websiteLink": "https://www.duckpools.io",
     "githubLink": "https://github.com/duckpools",
     "logo": "logo/project/duckpools.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Ergo Raffle",
@@ -1055,7 +1055,7 @@
     "websiteLink": "https://ergoraffle.com",
     "githubLink": "https://github.com/ErgoRaffle",
     "logo": "logo/project/ergoraffle.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "ErgoDEX",
@@ -1071,7 +1071,7 @@
     "websiteLink": "https://www.ergonames.io",
     "githubLink": "https://github.com/ergonames",
     "logo": "logo/project/ergonames.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Ergone",
@@ -1079,7 +1079,7 @@
     "websiteLink": "https://www.ergone.io",
     "githubLink": null,
     "logo": "logo/project/ergone.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Etcha",
@@ -1087,7 +1087,7 @@
     "websiteLink": "https://ergo-p2p-options-frontend-web.vercel.app",
     "githubLink": "https://github.com/cannonQ/ergo-p2p-options-frontend",
     "logo": "logo/project/etcha.svg",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Exle",
@@ -1095,7 +1095,7 @@
     "websiteLink": "https://exle.io",
     "githubLink": "https://github.com/ergo-lend",
     "logo": "logo/project/exle.svg",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Gluon",
@@ -1103,7 +1103,7 @@
     "websiteLink": "https://gluon.gold",
     "githubLink": "https://github.com/StabilityNexus/Gluon-Ergo-UI",
     "logo": "logo/project/gluon.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Hodlcoin",
@@ -1111,7 +1111,7 @@
     "websiteLink": "https://app.hodlcoin.co.in",
     "githubLink": "https://github.com/pulsarz/hodlcoin-frontend",
     "logo": "logo/project/hodlcoin.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Mew Finance",
@@ -1119,7 +1119,7 @@
     "websiteLink": "https://mewfinance.com",
     "githubLink": null,
     "logo": "logo/project/mewfinance.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Paideia",
@@ -1127,7 +1127,7 @@
     "websiteLink": "https://paideia.im",
     "githubLink": "https://github.com/paideiadao",
     "logo": "logo/project/paideia.svg",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "PhoenixFi",
@@ -1135,7 +1135,7 @@
     "websiteLink": "https://www.phoenixfi.app",
     "githubLink": "https://github.com/PhoenixErgo",
     "logo": "logo/project/phoenixfinance.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Rosen Bridge",
@@ -1143,7 +1143,7 @@
     "websiteLink": "https://rosen.tech",
     "githubLink": "https://github.com/rosen-bridge",
     "logo": "logo/project/rosenbridge.svg",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "SigmaFi",
@@ -1151,7 +1151,7 @@
     "websiteLink": "https://sigmafi.app",
     "githubLink": "https://github.com/capt-nemo429/sigmafi-ui",
     "logo": "logo/project/sigmafi.svg",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "SigmaO",
@@ -1159,7 +1159,7 @@
     "websiteLink": "https://sigmao.cc",
     "githubLink": "https://github.com/ThierryM1212/sigmaO",
     "logo": "logo/project/sigmao.svg",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "SigmaUSD",
@@ -1167,7 +1167,7 @@
     "websiteLink": "https://sigmausd.io",
     "githubLink": "https://github.com/anon-real/sigma-usd",
     "logo": "logo/project/sigmausd.svg",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "TokenJay",
@@ -1175,7 +1175,7 @@
     "websiteLink": "https://tokenjay.app/app/#",
     "githubLink": null,
     "logo": "logo/project/tokenjay.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "TrufflΣ",
@@ -1183,7 +1183,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/FlyingPig5/truffle",
     "logo": "logo/project/truffle.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "ErgoMixer",
@@ -1191,7 +1191,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/ergoMixer/ergoMixBack",
     "logo": "logo/project/ergomixer.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Zero-Knowledge Treasury",
@@ -1199,7 +1199,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/anon-real/DistributedSigsServer",
     "logo": null,
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Degens Wallet",
@@ -1352,7 +1352,7 @@
     "websiteLink": "https://multipulse.vercel.app",
     "githubLink": null,
     "logo": "logo/project/pulse.svg",
-    "category": "dApp",
+    "category": "DApp",
     "publish": false
   },
   {
@@ -1361,7 +1361,7 @@
     "websiteLink": "http://pulseon-ergo.vercel.app",
     "githubLink": null,
     "logo": null,
-    "category": "dApp",
+    "category": "DApp",
     "publish": false
   },
   {
@@ -1402,7 +1402,7 @@
     "websiteLink": "https://blocknest.vercel.app",
     "githubLink": null,
     "logo": null,
-    "category": "dApp",
+    "category": "DApp",
     "publish": false
   },
   {
@@ -1452,7 +1452,7 @@
     "websiteLink": "https://notis.fun",
     "githubLink": "https://github.com/mwaddip/notis",
     "logo": "logo/project/notis.svg",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Ergo Blockchain Org",
@@ -1476,7 +1476,7 @@
     "websiteLink": "https://celaut-project.github.io",
     "githubLink": null,
     "logo": "logo/project/celaut.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Sigma Reputation and Payment Systems",
@@ -1484,7 +1484,7 @@
     "websiteLink": "https://reputation-systems.github.io/reputation-system",
     "githubLink": null,
     "logo": "logo/project/sigmareputationandpaymentsystems.png",
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Ergots",
@@ -1532,7 +1532,7 @@
     "websiteLink": null,
     "githubLink": "https://codeberg.org/Fede88/Feeless-Ergodex-standalone",
     "logo": null,
-    "category": "dApp"
+    "category": "DApp"
   },
   {
     "name": "Ergo Node CLI",
