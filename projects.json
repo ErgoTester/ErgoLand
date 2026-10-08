@@ -671,7 +671,7 @@
     "websiteLink": "https://www.blitz-tcg.com",
     "githubLink": "https://github.com/Blitz-TCG",
     "logo": "logo/project/blitztcg.png",
-    "category": "Gaming"
+    "category": "Game"
   },
   {
     "name": "CyberRace",
@@ -679,7 +679,7 @@
     "websiteLink": "https://nft-races.vercel.app",
     "githubLink": "https://github.com/cannonQ/nft-races",
     "logo": "logo/project/cyberrace.svg",
-    "category": "Gaming"
+    "category": "Game"
   },
   {
     "name": "Cyberverse",
@@ -687,7 +687,7 @@
     "websiteLink": "https://www.cyberversegame.io",
     "githubLink": null,
     "logo": "logo/project/cyberversegame.png",
-    "category": "Gaming"
+    "category": "Game"
   },
   {
     "name": "GAME OF PROMPTS",
@@ -695,7 +695,7 @@
     "websiteLink": "https://game-of-prompts.github.io",
     "githubLink": null,
     "logo": "logo/project/gameofprompts.png",
-    "category": "Gaming"
+    "category": "Game"
   },
   {
     "name": "GladiatERG",
@@ -711,7 +711,7 @@
     "websiteLink": "https://provably-fair-games.vercel.app",
     "githubLink": "https://github.com/cannonQ/provably-fair-games",
     "logo": "logo/project/provablyfairgames.svg",
-    "category": "Gaming"
+    "category": "Game"
   },
   {
     "name": "Sigma Valley",
@@ -719,7 +719,7 @@
     "websiteLink": "https://www.sigmavalley.org",
     "githubLink": null,
     "logo": "logo/project/sigmavalley.png",
-    "category": "Gaming"
+    "category": "Game"
   },
   {
     "name": "Space InvadERG",
@@ -735,7 +735,7 @@
     "websiteLink": "https://2miners.com/erg-mining-pool",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "Cruxpool",
@@ -743,7 +743,7 @@
     "websiteLink": "https://cruxpool.com/ergo",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "CyberPool",
@@ -751,7 +751,7 @@
     "websiteLink": "https://cyberpool.io",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "FenixPool",
@@ -759,7 +759,7 @@
     "websiteLink": "https://fenixpool.com/pools/ergsolo",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "GuapSwap",
@@ -767,7 +767,7 @@
     "websiteLink": "https://guapswap.org",
     "githubLink": "https://github.com/GuapSwap",
     "logo": "logo/project/guapswap.png",
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "HashBay",
@@ -783,7 +783,7 @@
     "websiteLink": "https://ergo.herominers.com",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "JJPool",
@@ -791,7 +791,7 @@
     "websiteLink": "https://jjpool.fr",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "K1 Pool",
@@ -799,7 +799,7 @@
     "websiteLink": "https://k1pool.com/pool/erg",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "Knight",
@@ -807,7 +807,7 @@
     "websiteLink": "https://ntminerpool.com",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "Korvex",
@@ -815,7 +815,7 @@
     "websiteLink": "https://korvexpool.com/coin/ergo",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "Kryptex",
@@ -823,7 +823,7 @@
     "websiteLink": "https://pool.kryptex.com/erg",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "Lithos",
@@ -831,7 +831,7 @@
     "websiteLink": "https://lithos.work",
     "githubLink": "https://github.com/Lithos-Protocol",
     "logo": "logo/project/lithos.png",
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "MoneroOcean",
@@ -839,7 +839,7 @@
     "websiteLink": "https://moneroocean.stream",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "NanoPool",
@@ -847,7 +847,7 @@
     "websiteLink": "https://ergo.nanopool.org",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "NextPool",
@@ -855,7 +855,7 @@
     "websiteLink": "https://nextpoolmining.com",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "Sigmanauts Mining Pool",
@@ -863,7 +863,7 @@
     "websiteLink": "https://ergominers.com",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "Unicorn Pool",
@@ -871,7 +871,7 @@
     "websiteLink": "https://www.666pool.com/#/pool-data?coin=ERGO",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "WoolyPooly",
@@ -879,7 +879,7 @@
     "websiteLink": "https://woolypooly.com/en/coin/erg",
     "githubLink": null,
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "Banxa",
@@ -903,7 +903,7 @@
     "websiteLink": "https://www.sigmavalley.org/airdrop",
     "githubLink": null,
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "CYTI - Choose Your Token ID",
@@ -911,7 +911,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/ThierryM1212/cyti",
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "Ergo NFT Bulk Minter",
@@ -919,7 +919,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/mgpai22/ergo-nft-bulk-minter",
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "Ergo Payment Portal",
@@ -927,7 +927,7 @@
     "websiteLink": "https://thierrym1212.github.io/paymentportal/about.html",
     "githubLink": null,
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "Ergo Token Minter",
@@ -935,7 +935,7 @@
     "websiteLink": "https://thierrym1212.github.io/tokenminter",
     "githubLink": null,
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "Ergo Transaction Builder",
@@ -943,7 +943,7 @@
     "websiteLink": "https://thierrym1212.github.io/txbuilder",
     "githubLink": null,
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "Ergo Utils",
@@ -951,7 +951,7 @@
     "websiteLink": "https://ergoutils.org",
     "githubLink": null,
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "ErgoPay Showcase",
@@ -959,7 +959,7 @@
     "websiteLink": "https://golfgl.de/ergopayshowcase/#",
     "githubLink": null,
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "ErgoVision",
@@ -967,7 +967,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/CryptoCream/ErgoVision",
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "KuPyBot",
@@ -975,7 +975,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/FlyingPig5/KuPyBot",
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "Machina Finance",
@@ -983,7 +983,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/machinafi",
     "logo": "logo/project/machinafinance.png",
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "Off the Grid",
@@ -991,7 +991,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/Telefragged/off-the-grid",
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "SigUSD on Cryptocurrency Checkout",
@@ -999,7 +999,7 @@
     "websiteLink": "https://cryptocurrencycheckout.com/coin/ergo",
     "githubLink": null,
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "Bene",
@@ -1336,7 +1336,7 @@
     "websiteLink": "https://ergo.games",
     "githubLink": null,
     "logo": "logo/project/ergo.games.png",
-    "category": "Gaming"
+    "category": "Game"
   },
   {
     "name": "Lumen",
@@ -1378,7 +1378,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/odiseusme/matrix-pulse",
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "Ergo Community Forum",
@@ -1394,7 +1394,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/cannonQ/ergo-use-x402",
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "Blocknest",
@@ -1427,7 +1427,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/blindrun/soat-miner",
     "logo": null,
-    "category": "Mining"
+    "category": "Mine"
   },
   {
     "name": "PoW Tokenomics",
@@ -1508,7 +1508,7 @@
     "websiteLink": "https://games.ebiome.cc",
     "githubLink": "https://github.com/FlyingPig5/SigmaFleet",
     "logo": "logo/project/sigmafleet.png",
-    "category": "Gaming"
+    "category": "Game"
   },
   {
     "name": "Ergo Forge",
@@ -1548,7 +1548,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/jellymlg/ergo-vanitygen",
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "Ergo Vanity GPU",
@@ -1556,7 +1556,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/arkadianet/erg-vanity-gpu",
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "Bisq",
@@ -1684,7 +1684,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/arkadianet/ergo-stratum-rs",
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "CyberverseWiki",
@@ -1732,7 +1732,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/The-Last-Byte-Bar/Nurse-Shark-Bot",
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "Rosen Port",
@@ -1772,7 +1772,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/codeUTXO/ergo-price-mcp",
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "ERGO Market Maker Monitoring System",
@@ -1780,7 +1780,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/andrehafner/ergo_mm",
     "logo": null,
-    "category": "Tooling"
+    "category": "Tool"
   },
   {
     "name": "Ergo Index",
