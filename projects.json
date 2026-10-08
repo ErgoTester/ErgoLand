@@ -671,7 +671,7 @@
     "websiteLink": "https://www.blitz-tcg.com",
     "githubLink": "https://github.com/Blitz-TCG",
     "logo": "logo/project/blitztcg.png",
-    "category": "Game"
+    "category": "Archive"
   },
   {
     "name": "CyberRace",
@@ -1508,7 +1508,7 @@
     "websiteLink": "https://games.ebiome.cc",
     "githubLink": "https://github.com/FlyingPig5/SigmaFleet",
     "logo": "logo/project/sigmafleet.png",
-    "category": "Game"
+    "category": "Archive"
   },
   {
     "name": "Ergo Forge",
