@@ -1523,7 +1523,7 @@
     "description": "Standalone Ergo blockchain explorer: Rust indexer + API over redb, SvelteKit frontend.",
     "websiteLink": "https://explorer.kadia.io",
     "githubLink": "https://github.com/arkadianet/kadia-explorer",
-    "logo": null,
+    "logo": "logo/project/kadiaexplorer.svg",
     "category": "Explorer"
   },
   {
@@ -1579,7 +1579,7 @@
     "description": "Fan-made block explorer for the Ergo mainnet.",
     "websiteLink": "https://explorer.erg.vn",
     "githubLink": "https://github.com/dungvn3000/ergoexplorer",
-    "logo": null,
+    "logo": "logo/project/ergoexplorerfan.svg",
     "category": "Explorer"
   },
   {
