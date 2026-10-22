@@ -1840,5 +1840,13 @@
     "logo": null,
     "category": "Discover",
     "publish": false
+  },
+  {
+    "name": "Machina",
+    "description": "On-chain limit orders and two-way grids on Ergo.",
+    "websiteLink": "https://machina-ebp.pages.dev",
+    "githubLink": null,
+    "logo": "logo/project/machina.png",
+    "category": "DApp"
   }
 ]
