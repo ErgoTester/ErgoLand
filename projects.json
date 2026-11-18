@@ -997,8 +997,8 @@
     "name": "SigUSD on Cryptocurrency Checkout",
     "description": "Cryptocurrency Checkout is a Non-Custodial Payment Gateway providing plugins that make accepting multiple cryptocurrencies for your products and services as easy as entering your wallet addresses, and copying some code into your website or application.",
     "websiteLink": "https://cryptocurrencycheckout.com/coin/ergo",
-    "githubLink": null,
-    "logo": null,
+    "githubLink": "https://github.com/CryptocurrencyCheckout",
+    "logo": "logo/project/cryptocurrencycheckout.png",
     "category": "Tool"
   },
   {
@@ -1848,5 +1848,29 @@
     "githubLink": null,
     "logo": "logo/project/machina.png",
     "category": "DApp"
+  },
+  {
+    "name": "SuperErgo",
+    "description": "Ergo explorer and Rosen Bridge hub.",
+    "websiteLink": "https://superergo.net",
+    "githubLink": null,
+    "logo": "logo/project/superergo.svg",
+    "category": "Explorer"
+  },
+  {
+    "name": "FreeDEX",
+    "description": "FreeDEX for Ergo: a self-hosted static DEX page. Free as in freedom, and as in beer.",
+    "websiteLink": "https://cafebedouin.github.io/freedex",
+    "githubLink": null,
+    "logo":  null,
+    "category": "DApp"
+  },
+  {
+    "name": "Tachys",
+    "description": "Experimental Ergo light wallet for agents and low-end phones: no node of your own, one JSON answer per command.",
+    "websiteLink": "https://github.com/cafebedouin/tachys",
+    "githubLink": null,
+    "logo": "logo/project/tachys.png",
+    "category": "Wallet"
   }
 ]
