@@ -1868,8 +1868,8 @@
   {
     "name": "Tachys",
     "description": "Experimental Ergo light wallet for agents and low-end phones: no node of your own, one JSON answer per command.",
-    "websiteLink": "https://github.com/cafebedouin/tachys",
-    "githubLink": null,
+    "websiteLink": null,
+    "githubLink": "https://github.com/cafebedouin/tachys",
     "logo": "logo/project/tachys.png",
     "category": "Wallet"
   }
