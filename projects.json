@@ -1390,6 +1390,14 @@
     "category": "Tool"
   },
   {
+    "name": "Ergo Register Census",
+    "description": "Two-stage type and opcode census of Ergo output registers and context extensions.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/odiseusme/ergo-register-census",
+    "logo": null,
+    "category": "Tool"
+  },
+  {
     "name": "Ergo Community Forum",
     "description": null,
     "websiteLink": "https://www.ergoforum.org",
@@ -1907,7 +1915,7 @@
   },
   {
     "name": "SigmaMint",
-    "description": "Mint Ergo tokens and NFTs (EIP-4) from the Ergo wallet .",
+    "description": "Mint Ergo tokens and NFTs (EIP-4) from the Ergo wallet.",
     "websiteLink": "https://my.ergoport.dev/cgi-bin/sigmaswap/sigmamint",
     "githubLink": "https://github.com/andrehafner/SigmaSwap",
     "logo": "logo/project/sigmamint.png",
