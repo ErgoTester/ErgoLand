@@ -1872,5 +1872,53 @@
     "githubLink": "https://github.com/cafebedouin/tachys",
     "logo": "logo/project/tachys.png",
     "category": "Wallet"
+  },
+  {
+    "name": "SigmaSwap",
+    "description": "Mosaik swap app for the ErgoDex liquidity pools.",
+    "websiteLink": "https://my.ergoport.dev/cgi-bin/sigmaswap",
+    "githubLink": "https://github.com/andrehafner/SigmaSwap",
+    "logo": "logo/project/sigmaswap.png",
+    "category": "Mosaik"
+  },
+  {
+    "name": "SigmaLithos",
+    "description": "The Lithos mining pool (lithosprotocol.org) from the Ergo wallet.",
+    "websiteLink": "https://my.ergoport.dev/cgi-bin/sigmaswap/sigmalithos",
+    "githubLink": "https://github.com/andrehafner/SigmaSwap",
+    "logo": "logo/project/sigmalithos.png",
+    "category": "Mosaik"
+  },
+  {
+    "name": "SigmaLP",
+    "description": "Add and remove liquidity on the ErgoDex pools, from the Ergo wallet.",
+    "websiteLink": "https://my.ergoport.dev/cgi-bin/sigmaswap/sigmalp",
+    "githubLink": "https://github.com/andrehafner/SigmaSwap",
+    "logo": "logo/project/sigmalp.png",
+    "category": "Mosaik"
+  },
+  {
+    "name": "SigmaBridge",
+    "description": "Two ways out of Ergo: the Rosen bridge (tokens stay themselves on another# chain) and Swapuz (a custodial exchange sells ERG for another coin).",
+    "websiteLink": "https://my.ergoport.dev/cgi-bin/sigmaswap/sigmabridge",
+    "githubLink": "https://github.com/andrehafner/SigmaSwap",
+    "logo": "logo/project/sigmabridge.png",
+    "category": "Mosaik"
+  },
+  {
+    "name": "SigmaMint",
+    "description": "Mint Ergo tokens and NFTs (EIP-4) from the Ergo wallet .",
+    "websiteLink": "https://my.ergoport.dev/cgi-bin/sigmaswap/sigmamint",
+    "githubLink": "https://github.com/andrehafner/SigmaSwap",
+    "logo": "logo/project/sigmamint.png",
+    "category": "Mosaik"
+  },
+  {
+    "name": "SigmaStats",
+    "description": "Ergo network figures, a portfolio view and price alerts, in the Ergo wallet.",
+    "websiteLink": "https://my.ergoport.dev/cgi-bin/sigmaswap/sigmastats",
+    "githubLink": "https://github.com/andrehafner/SigmaSwap",
+    "logo": "logo/project/sigmastats.png",
+    "category": "Mosaik"
   }
 ]
