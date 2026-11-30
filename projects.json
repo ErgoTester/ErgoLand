@@ -975,7 +975,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/FlyingPig5/KuPyBot",
     "logo": null,
-    "category": "Tool"
+    "category": "Archive"
   },
   {
     "name": "Machina Finance",
@@ -1183,7 +1183,7 @@
     "websiteLink": null,
     "githubLink": "https://github.com/FlyingPig5/truffle",
     "logo": "logo/project/truffle.png",
-    "category": "DApp"
+    "category": "Archive"
   },
   {
     "name": "ErgoMixer",
@@ -1312,8 +1312,7 @@
     "websiteLink": "https://mart-taupe.vercel.app",
     "githubLink": null,
     "logo": null,
-    "category": "Wallet",
-    "publish": false
+    "category": "Archive"
   },
   {
     "name": "Zelcore",
@@ -1361,8 +1360,7 @@
     "websiteLink": "https://multipulse.vercel.app",
     "githubLink": null,
     "logo": "logo/project/pulse.svg",
-    "category": "DApp",
-    "publish": false
+    "category": "Archive"
   },
   {
     "name": "PulseOn",
@@ -1370,8 +1368,7 @@
     "websiteLink": "http://pulseon-ergo.vercel.app",
     "githubLink": null,
     "logo": null,
-    "category": "DApp",
-    "publish": false
+    "category": "Archive"
   },
   {
     "name": "Mempool Watcher",
@@ -1419,8 +1416,7 @@
     "websiteLink": "https://blocknest.vercel.app",
     "githubLink": null,
     "logo": null,
-    "category": "DApp",
-    "publish": false
+    "category": "Archive"
   },
   {
     "name": "Ergo Bounties",
@@ -1968,7 +1964,7 @@
     "websiteLink": "https://hummingbot.org",
     "githubLink": "https://github.com/YOLO-Sigmachain/hummingbot",
     "githubLink2": "https://github.com/YOLO-Sigmachain/gateway",
-    "logo": null,
+    "logo": "logo/project/hummingbot.svg",
     "category": "Tool"
   }
 ]
