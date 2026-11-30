@@ -1936,5 +1936,39 @@
     "githubLink": "https://github.com/andrehafner/SigmaSwap",
     "logo": "logo/project/sigmafi.svg",
     "category": "Mosaik"
+  },
+  {
+    "name": "ErgoDEX",
+    "description": "Non-custodial DEX aggregator on Ergo. Best route across every pool, one transaction, signed only by your wallet.",
+    "websiteLink": "https://ergodex.io",
+    "githubLink": "https://github.com/ergodex",
+    "logo": "logo/project/ergodex.png",
+    "category": "Dapp"
+  },
+  {
+    "name": "Basis",
+    "description": "Basis: an unofficial web app for the Basis offchain-cash protocol on Ergo (sandbox, mainnet observatory, beta wallet).",
+    "websiteLink": "https://basis.ergoscan.me",
+    "githubLink": "https://github.com/kayolo-ergoscan/basis-app",
+    "githubLink2": "https://github.com/kayolo-ergoscan/basis-tracker",
+    "logo": "logo/project/basis.svg",
+    "category": "Dapp"
+  },
+  {
+    "name": "a-shannon",
+    "description": "Ergo Sigma v6 Interactive Protocol Labs & Reusable Tooling.",
+    "websiteLink": "https://a-shannon.github.io",
+    "githubLink": null,
+    "logo": null,
+    "category": "Dev"
+  },
+  {
+    "name": "Hummingbot",
+    "description": "Open source software that helps you create and deploy high-frequency crypto trading bots.",
+    "websiteLink": "https://hummingbot.org",
+    "githubLink": "https://github.com/YOLO-Sigmachain/hummingbot",
+    "githubLink2": "https://github.com/YOLO-Sigmachain/gateway",
+    "logo": null,
+    "category": "Tool"
   }
 ]
