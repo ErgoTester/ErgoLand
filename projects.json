@@ -1292,7 +1292,7 @@
   },
   {
     "name": "SAFEW",
-    "description": "Simple And Fast Ergo Wallet. Dapp connector and mixer functionality.",
+    "description": "Simple And Fast Ergo Wallet. DApp connector and mixer functionality.",
     "websiteLink": "https://chromewebstore.google.com/detail/safew-simple-and-fast-erg/fmpbldieijjehhalgjblbpgjmijencll",
     "githubLink": "https://github.com/ThierryM1212/SAFEW",
     "logo": "logo/project/safewwallet.png",
@@ -1943,7 +1943,7 @@
     "websiteLink": "https://ergodex.io",
     "githubLink": "https://github.com/ergodex",
     "logo": "logo/project/ergodex.png",
-    "category": "Dapp"
+    "category": "DApp"
   },
   {
     "name": "Basis",
@@ -1952,7 +1952,7 @@
     "githubLink": "https://github.com/kayolo-ergoscan/basis-app",
     "githubLink2": "https://github.com/kayolo-ergoscan/basis-tracker",
     "logo": "logo/project/basis.svg",
-    "category": "Dapp"
+    "category": "DApp"
   },
   {
     "name": "a-shannon",
