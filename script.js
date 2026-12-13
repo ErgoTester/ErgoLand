@@ -154,6 +154,15 @@ function displayUI() {
         const query = event.target.value.toLowerCase().trim();
         handleSearch(query);
     };
+
+    // The search box sits in the hero, so jump down to the results on Enter
+    searchInput.onkeydown = event => {
+        if (event.key === 'Enter') {
+            event.preventDefault();
+            searchInput.blur();
+            document.getElementById('projects').scrollIntoView({ behavior: 'smooth' });
+        }
+    };
 }
 
 function handleSearch(query) {

@@ -3,26 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ErgoLand</title>
+    <title>ErgoLand (formerly Sigmaverse)</title>
+    <meta name="description" content="ErgoLand, formerly Sigmaverse: your portal to the Ergo universe. Discover dApps, wallets, explorers, games and tools built on Ergo.">
+    <link rel="icon" href="logo/app/logo.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header class="header">
-        <div class="logo-container">
-            <img src="logo/app/logo.svg" alt="ErgoLand Logo" class="logo">
-        </div>
+    <header class="hero">
+        <nav class="nav">
+            <a class="brand" href="./" aria-label="ErgoLand home">
+                <img src="logo/app/logo.svg" alt="" class="brand-logo">
+                <span class="brand-name">ERGOLAND</span>
+            </a>
 
-        <div class="search-container">
-            <input type="text" id="searchInput" placeholder="Search projects..." aria-label="Search projects">
-        </div>
+            <div class="nav-links">
+                <a href="./">Home</a>
+                <a href="#projects">Browse Projects</a>
+            </div>
 
-        <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+            <div class="nav-actions">
+                <a class="btn btn-solid btn-small add-dapp" href="https://github.com/andrehafner/ergoland" target="_blank" rel="noopener noreferrer">
+                    <span aria-hidden="true">+</span> Add your dApp
+                </a>
+                <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+            </div>
+        </nav>
+
+        <div class="hero-inner">
+            <div class="hero-text">
+                <p class="eyebrow">Welcome to ErgoLand</p>
+                <h1>ErgoLand <span class="formerly">(formerly Sigmaverse)</span></h1>
+                <p class="tagline">Your portal to the Ergo universe. Discover the dApps, wallets, explorers, games and tools built on Ergo.</p>
+
+                <div class="search-container">
+                    <input type="text" id="searchInput" placeholder="Search projects..." aria-label="Search projects">
+                </div>
+
+                <div class="hero-buttons">
+                    <a class="btn btn-solid" href="#projects">Browse All Projects</a>
+                    <a class="btn btn-outline add-dapp" href="https://github.com/andrehafner/ergoland" target="_blank" rel="noopener noreferrer">
+                        <span aria-hidden="true">+</span> Add your dApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-art" aria-hidden="true">
+                <div class="emblem">
+                    <img src="logo/app/logo.svg" alt="">
+                </div>
+            </div>
+        </div>
     </header>
 
-    <div class="filter-bar" id="filterBar" style="display:none;"></div>
-    <div id="loading" class="loading">Loading projects...</div>
-    <div id="grid" class="grid"></div>
+    <main id="projects" class="content">
+        <div class="filter-bar" id="filterBar" style="display:none;"></div>
+        <div id="loading" class="loading">Loading projects...</div>
+        <div id="grid" class="grid"></div>
+    </main>
 
     <script src="script.js"></script>
 </body>
