@@ -12,21 +12,24 @@ Anyone can add or update a project. Everything shown on the site comes from one 
 
 ## Add your project
 
-### 1. Upload a logo (optional, but recommended)
+There's an illustrated version of this guide on the site: **[Add your dApp](https://ergoland.ergoplatform.com/add-dapp.html)**.
 
-1. Open the [`logo/project`](logo/project) folder.
-2. Click **Add file → Upload files** and upload your logo.
-   - **Format:** PNG or SVG
-   - **Size:** square, ideally **80×80 px** (PNG), with a transparent background if possible
-   - **Name:** lowercase, no spaces, e.g. `myproject.png`
-3. GitHub will offer to create a copy of the repository (a "fork") under your account, because you can't change this one directly. Accept, then choose **Create a new branch and start a pull request** and continue. You'll add the project details in the next step, on the same branch.
+You'll need a free [GitHub account](https://github.com/signup).
 
-No logo? Skip this step and the ErgoLand logo is shown instead.
+### 1. Prepare a logo (optional, but recommended)
 
-### 2. Add your project to `projects.json`
+- **Format:** PNG or SVG
+- **Size:** square, ideally **80×80 px** (PNG), with a transparent background if possible
+- **Name:** lowercase, no spaces, e.g. `myproject.png`
 
-1. Open [`projects.json`](projects.json) (on your fork, in the branch from step 1 if you uploaded a logo) and click the **pencil icon** to edit.
-2. Add an entry for your project. It can go anywhere in the list, because the site sorts projects alphabetically on its own. Copy this template:
+No logo? Skip it and the ErgoLand logo is shown instead.
+
+### 2. Submit it on GitHub
+
+1. Click **Fork** at the top of this page, then **Create fork**. This makes your own copy to edit.
+2. In your fork, open the [`logo/project`](logo/project) folder, click **Add file → Upload files**, drag in your logo, and press **Commit changes**. (Skip if you have no logo.)
+3. Go back to your fork's main page, open [`projects.json`](projects.json), and click the **pencil icon** to edit it.
+4. Paste your entry right after the opening `[` on the first line. The site sorts projects alphabetically on its own, so the position doesn't matter. Copy this template:
 
    ```json
    {
@@ -39,7 +42,8 @@ No logo? Skip this step and the ErgoLand logo is shown instead.
    },
    ```
 
-3. Click **Commit changes**, then **Propose changes**, and open the pull request.
+5. Press **Commit changes**.
+6. On your fork's main page, click **Contribute → Open pull request**, review your changes, and press **Create pull request**.
 
 A maintainer will review it, and once it's merged your project appears on the site.
 
@@ -48,7 +52,7 @@ A maintainer will review it, and once it's merged your project appears on the si
 `projects.json` must stay valid JSON, or the whole site stops loading:
 
 - Each project is wrapped in `{ }`, and projects are separated by a **comma**.
-- The **last** project in the list has **no** comma after it.
+- The **last** project in the list has **no** comma after it. Pasting your entry at the top, as in step 4, keeps this right automatically.
 - Text goes in `"double quotes"`; use `null` (no quotes) for an empty value.
 
 If you're unsure, paste the whole file into [jsonlint.com](https://jsonlint.com) before committing.

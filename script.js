@@ -349,4 +349,62 @@ function createCard(project, container) {
     updateThemeIcons();
 }
 
-fetchProjects();
+// ---------- Add your dApp page ----------
+
+// Show the categories from sort.json, so the guide never goes out of date
+async function renderCategoryList() {
+    const listEl = document.getElementById('categoryList');
+
+    try {
+        const response = await fetch(sortUrl + '?t=' + Date.now(), { cache: 'no-store' });
+
+        if (!response.ok) {
+            throw new Error('Failed to fetch categories');
+        }
+
+        const categories = await response.json();
+        listEl.innerHTML = '';
+
+        categories.forEach(category => {
+            const chip = document.createElement('code');
+            chip.className = 'category-chip';
+            chip.textContent = category;
+            listEl.appendChild(chip);
+        });
+    } catch (error) {
+        console.error(error);
+    }
+}
+
+// "Copy" buttons next to code blocks
+function setupCopyButtons() {
+    document.querySelectorAll('[data-copy-target]').forEach(button => {
+        button.addEventListener('click', async () => {
+            const source = document.getElementById(button.dataset.copyTarget);
+            const original = button.textContent;
+
+            try {
+                await navigator.clipboard.writeText(source.textContent);
+                button.textContent = 'Copied!';
+            } catch (error) {
+                button.textContent = 'Select & copy manually';
+            }
+
+            setTimeout(() => {
+                button.textContent = original;
+            }, 1800);
+        });
+    });
+}
+
+// ---------- Start ----------
+
+if (document.getElementById('grid')) {
+    fetchProjects();
+}
+
+if (document.getElementById('categoryList')) {
+    renderCategoryList();
+}
+
+setupCopyButtons();
