@@ -298,44 +298,30 @@ body {
     font-size: 1rem;
 }
 
-/* ---------- Hero art (Σ emblem) ---------- */
+/* ---------- Hero art (astronaut mascot) ---------- */
 
 .hero-art {
     flex-shrink: 0;
-    width: 340px;
-    height: 340px;
+    width: 360px;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-.emblem {
-    width: 260px;
-    height: 260px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: radial-gradient(circle at 35% 30%, #ffffff 0%, #ece7ff 45%, #b9aafc 100%);
-    box-shadow:
-        0 30px 60px rgba(25, 8, 110, 0.35),
-        0 0 0 18px rgba(255, 255, 255, 0.08),
-        0 0 0 40px rgba(255, 255, 255, 0.05);
+.mascot {
+    width: 300px;
+    height: auto;
+    filter: drop-shadow(0 30px 40px rgba(25, 8, 110, 0.35));
     animation: float 6s ease-in-out infinite;
 }
 
-.emblem img {
-    width: 62%;
-    height: 62%;
-}
-
 @keyframes float {
-    0%, 100% { transform: translateY(0) rotate(-4deg); }
-    50% { transform: translateY(-16px) rotate(4deg); }
+    0%, 100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-18px) rotate(3deg); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .emblem { animation: none; }
+    .mascot { animation: none; }
     html { scroll-behavior: auto; }
 }
 
