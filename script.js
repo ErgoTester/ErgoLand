@@ -1,4 +1,7 @@
-const apiUrl = '/api/projects';
+// Data files are loaded directly (relative paths), so the site runs as plain
+// static files on any web server, at a domain root or in a subfolder.
+const projectsUrl = 'projects.json';
+const sortUrl = 'sort.json';
 
 // Global state variables
 let allProjects = [];
@@ -46,24 +49,42 @@ async function fetchProjects() {
     const loadingEl = document.getElementById('loading');
 
     try {
-        const response = await fetch(apiUrl + '?t=' + Date.now(), {
-            cache: 'no-store'
+        const fetchJson = async url => {
+            const response = await fetch(url + '?t=' + Date.now(), {
+                cache: 'no-store'
+            });
+
+            if (!response.ok) {
+                throw new Error(`Failed to fetch ${url}`);
+            }
+
+            return response.json();
+        };
+
+        const [projectsData, sortData] = await Promise.all([
+            fetchJson(projectsUrl),
+            fetchJson(sortUrl)
+        ]);
+
+        const projects = Array.isArray(projectsData)
+            ? projectsData
+            : (projectsData.projects || []);
+
+        // Sort projects alphabetically by name
+        projects.sort((a, b) => {
+            const nameA = (a.name || '').trim().toLowerCase();
+            const nameB = (b.name || '').trim().toLowerCase();
+            return nameA.localeCompare(nameB);
         });
 
-        if (!response.ok) {
-            throw new Error('Failed to fetch data');
-        }
-
-        const data = await response.json();
-
-        allProjects = data.projects.filter(project => project.publish !== false);
-        customCategoryOrder = data.customOrder;
+        allProjects = projects.filter(project => project.publish !== false);
+        customCategoryOrder = Array.isArray(sortData) ? sortData : [];
 
         displayUI();
         loadingEl.style.display = 'none';
     } catch (error) {
         console.error(error);
-        loadingEl.textContent = 'Could not load projects. Please check the API configuration.';
+        loadingEl.textContent = 'Could not load projects. Please try again later.';
         loadingEl.className = 'error';
     }
 }
