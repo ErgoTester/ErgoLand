@@ -1,5 +1,7 @@
 # ErgoLand (formerly Sigmaverse)
 
+*Designed by Michael of Ergo.*
+
 **Your portal to the Ergo universe.** ErgoLand is a directory of the dApps, wallets, explorers, games and tools built on the [Ergo](https://ergoplatform.org) blockchain.
 
 Live at **[ergoland.ergoplatform.com](https://ergoland.ergoplatform.com)** and **[sigmaverse.io](https://sigmaverse.io)**.
