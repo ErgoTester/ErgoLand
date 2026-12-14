@@ -1589,7 +1589,7 @@
     "name": "ErgoScan",
     "description": "Independent Ergo blockchain explorer. Blocks, transactions in plain words, addresses, tokens and NFTs, plus the mempool, storage rent, oracle pools, Rosen Bridge, 30+ network charts and DeFi pages for ErgoDEX, SigmaUSD, Dexy, SigmaFi, Lithos and more.",
     "websiteLink": "https://ergoscan.me",
-    "githubLink": null,
+    "githubLink": "https://github.com/ergoscan/ergoscan",
     "logo": "logo/project/ergoscan.svg",
     "category": "Explorer"
   },
@@ -1597,7 +1597,7 @@
     "name": "ErgoScan API",
     "description": "Free public Ergo explorer API with Explorer API paths (/api/v1 and /api/v0), interactive docs and published rate limits.",
     "websiteLink": "https://api.ergoscan.me/docs",
-    "githubLink": null,
+    "githubLink": "https://github.com/ergoscan/ergoscan",
     "logo": "logo/project/ergoscan.svg",
     "category": "Dev"
   },
