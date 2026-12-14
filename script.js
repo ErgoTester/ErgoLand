@@ -2,6 +2,11 @@
 // static files on any web server, at a domain root or in a subfolder.
 const projectsUrl = 'projects.json';
 const sortUrl = 'sort.json';
+// featured.json: the handful of projects the maintainers highlight. They get their own
+// first tab here, and ergoplatform.org lists them on its "Popular services" page.
+const featuredUrl = 'featured.json';
+const FEATURED = 'Featured';
+let featuredProjects = [];
 
 // Global state variables
 let allProjects = [];
@@ -61,9 +66,10 @@ async function fetchProjects() {
             return response.json();
         };
 
-        const [projectsData, sortData] = await Promise.all([
+        const [projectsData, sortData, featuredData] = await Promise.all([
             fetchJson(projectsUrl),
-            fetchJson(sortUrl)
+            fetchJson(sortUrl),
+            fetchJson(featuredUrl).catch(() => [])   // the site works without the file
         ]);
 
         const projects = Array.isArray(projectsData)
@@ -79,6 +85,19 @@ async function fetchProjects() {
 
         allProjects = projects.filter(project => project.publish !== false);
         customCategoryOrder = Array.isArray(sortData) ? sortData : [];
+
+        // An entry of featured.json is a project name, or { "name", "websiteLink" } when
+        // two projects share a name. Kept in the order of that file.
+        featuredProjects = (Array.isArray(featuredData) ? featuredData : [])
+            .map(entry => {
+                const want = typeof entry === 'string' ? { name: entry } : (entry || {});
+                const name = String(want.name || '').trim().toLowerCase();
+                return allProjects.find(project =>
+                    (project.name || '').trim().toLowerCase() === name &&
+                    project.category !== 'Archive' &&
+                    (!want.websiteLink || project.websiteLink === want.websiteLink));
+            })
+            .filter((project, index, list) => project && list.indexOf(project) === index);
 
         displayUI();
         loadingEl.style.display = 'none';
@@ -106,6 +125,10 @@ function displayUI() {
 
             return indexA - indexB;
         });
+
+    if (featuredProjects.length > 0) {
+        categories.unshift(FEATURED);
+    }
 
     activeCategory = categories.length > 0 ? categories[0] : null;
 
@@ -202,9 +225,11 @@ function renderProjects(projects, selectedCategory) {
     const gridEl = document.getElementById('grid');
     gridEl.innerHTML = '';
 
-    const filteredProjects = projects.filter(
-        project => (project.category || 'Uncategorized') === selectedCategory
-    );
+    const filteredProjects = selectedCategory === FEATURED
+        ? featuredProjects
+        : projects.filter(
+            project => (project.category || 'Uncategorized') === selectedCategory
+        );
 
     filteredProjects.forEach(project => {
         createCard(project, gridEl);
@@ -246,6 +271,14 @@ function createCard(project, container) {
     title.textContent = (project.name || '').trim();
 
     projectInfo.appendChild(title);
+
+    if (featuredProjects.includes(project)) {
+        card.classList.add('featured');
+        const badge = document.createElement('span');
+        badge.className = 'featured-badge';
+        badge.textContent = '★ Featured';
+        projectInfo.appendChild(badge);
+    }
     cardHeader.appendChild(logo);
     cardHeader.appendChild(projectInfo);
 

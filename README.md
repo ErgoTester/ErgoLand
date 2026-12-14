@@ -110,4 +110,5 @@ Then open <http://localhost:8000>. The page has to be served this way, because o
 ## For maintainers
 
 - The site is served as static files from a clone of `main` on the web server. To publish merged changes, run `git pull` in that folder (`/var/www/ergoland`).
+- **Featured projects.** [`featured.json`](featured.json) is a short list of project names, in the order they are shown. Those projects get the first tab on this site ("Featured") and a small badge on their cards, and [ergoplatform.org](https://ergoplatform.org/en/services/) lists them on its "Popular services" page, which re-reads the file about every 30 minutes. Write a name exactly as in `projects.json`; when two projects share a name, use `{"name": "ErgoDEX", "websiteLink": "https://ergodex.io"}` instead. Keep it to a handful (ergoplatform.org shows at most 12), and only projects with an `https://` website. Archived projects are skipped.
 - When you change `style.css` or `script.js`, bump the `?v=` number on their links in `index.html`, so returning visitors get the new files instead of a cached copy.
