@@ -521,6 +521,14 @@
     "category": "Explorer"
   },
   {
+    "name": "Lite Ergexplorer",
+    "description": "An Ergo blockchain explorer that reads everything from your own indexed node.",
+    "websiteLink": "https://lite.ergexplorer.com/",
+    "githubLink": "https://github.com/AcoSmrkas/ErgExplorer",
+    "logo": "logo/project/ergexplorer.png",
+    "category": "Explorer"
+  },
+  {
     "name": "Ergo Docs",
     "description": "A comprehensive resource for learning development on the Ergo blockchain.",
     "websiteLink": "https://docs.ergoplatform.com",
@@ -892,7 +900,7 @@
   {
     "name": "Voltpay",
     "description": "Convert cryptocurrency to gift cards instantly. Secure & trusted platform.",
-    "websiteLink": "https://voltpay-4kn.pages.dev",
+    "websiteLink": "https://vooltpay.pages.dev/",
     "githubLink": null,
     "logo": "logo/project/voltpay.png",
     "category": "OnRamp/Swap"
@@ -1098,11 +1106,29 @@
     "category": "DApp"
   },
   {
-    "name": "Gluon",
+    "name": "Gluon Gold",
     "description": "A novel autonomous crypto-backed stablecoin protocol.",
     "websiteLink": "https://gluon.gold",
     "githubLink": "https://github.com/StabilityNexus/Gluon-Ergo-UI",
-    "logo": "logo/project/gluon.png",
+    "logo": "logo/project/gluongold.png",
+    "category": "DApp"
+  },
+  {
+    "name": "Gluon Gold V3",
+    "description": "A novel autonomous crypto-backed stablecoin protocol.",
+    "websiteLink": "https://gold.ergo.gluon.stability.nexus",
+    "githubLink": "https://github.com/StabilityNexus/Gluon-Ergo-UI-Gold",
+    "githubLink2": "https://github.com/StabilityNexus/Gluon-Ergo-Contracts",
+    "logo": "logo/project/gluongold.png",
+    "category": "DApp"
+  },
+  {
+    "name": "Gluon Dollar V3",
+    "description": "A novel autonomous crypto-backed stablecoin protocol.",
+    "websiteLink": "https://dollar.ergo.gluon.stability.nexus",
+    "githubLink": "https://github.com/StabilityNexus/Gluon-Ergo-UI-Dollar",
+    "githubLink2": "https://github.com/StabilityNexus/Gluon-Ergo-Contracts",
+    "logo": "logo/project/gluondollar.png",
     "category": "DApp"
   },
   {
@@ -1450,14 +1476,6 @@
     "category": "Discover"
   },
   {
-    "name": "Notis",
-    "description": "An invite-only network where reputation isn't for sale.",
-    "websiteLink": "https://notis.fun",
-    "githubLink": "https://github.com/mwaddip/notis",
-    "logo": "logo/project/notis.svg",
-    "category": "DApp"
-  },
-  {
     "name": "Ergo Blockchain Org",
     "description": null,
     "websiteLink": "https://www.ergoblockchain.org",
@@ -1490,10 +1508,26 @@
     "category": "DApp"
   },
   {
+    "name": "Notis",
+    "description": "An invite-only network where reputation isn't for sale.",
+    "websiteLink": "https://notis.fun",
+    "githubLink": "https://github.com/mwaddip/notis",
+    "logo": "logo/project/notis.svg",
+    "category": "DApp"
+  },  
+  {
     "name": "Ergots",
     "description": "Pure-TypeScript Ergo consensus stack — NiPoPoW proofs (prove + verify), ErgoTree interpreter + sigma-protocol verifier, AVL+ authenticated trees, transactions. Browser-runnable, no WASM; validated byte-for-byte against sigma-rust and the JVM references.",
     "websiteLink": null,
     "githubLink": "https://github.com/mwaddip/ergots",
+    "logo": null,
+    "category": "Dev"
+  },
+  {
+    "name": "Hexless",
+    "description": "Build, read and compare Ergo bytes through the reference implementation, so agents never touch hex.",
+    "websiteLink": null,
+    "githubLink": "https://github.com/mwaddip/hexless",
     "logo": null,
     "category": "Dev"
   },
@@ -1914,6 +1948,14 @@
     "category": "Mosaik"
   },
   {
+    "name": "SigmaContribute",
+    "description": "Write, publish and edit posts on ergoplatform.org from a wallet that holds a community contributor token.",
+    "websiteLink": "https://my.ergoport.dev/cgi-bin/sigmaswap/sigmacontribute",
+    "githubLink": "https://github.com/andrehafner/SigmaSwap",
+    "logo": "logo/project/sigmacontribute.png",
+    "category": "Mosaik"
+  },
+  {
     "name": "ErgoDEX",
     "description": "Non-custodial DEX aggregator on Ergo. Best route across every pool, one transaction, signed only by your wallet.",
     "websiteLink": "https://ergodex.io",
@@ -1948,6 +1990,14 @@
     "category": "Tool"
   },
   {
+    "name": "ERGOFLIP",
+    "description": "Non-custodial, provably fair coin flip on the Ergo blockchain: commit-reveal and a one-box ErgoScript contract, played with Nautilus.",
+    "websiteLink": "https://ergoflip.app",
+    "githubLink": "https://github.com/dungvn3000/ergoflip",
+    "logo": "logo/project/ergoflip.png",
+    "category": "Game"
+  },
+  {
     "name": "Ergo Astronaut",
     "description": "My builder hub for the Ergo blockchain — new websites and apps, fixes and improvements, built and maintained by Kyle Cox (@kshot9000).",
     "websiteLink": null,
@@ -1963,6 +2013,15 @@
     "githubLink": "https://github.com/richardltc/boxwallet2",
     "logo": "logo/project/boxwallet.png",
     "category": "Wallet",
+    "publish": false
+  },
+  {
+    "name": "Lokkit",
+    "description": "Buy, sell and hire with crypto, without trusting anyone with the money.",
+    "websiteLink": "https://lokkit-three.vercel.app/en",
+    "githubLink": null,
+    "logo": null,
+    "category": "DApp",
     "publish": false
   }
 ]
