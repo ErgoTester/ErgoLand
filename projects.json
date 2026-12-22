@@ -810,11 +810,11 @@
     "category": "Mine"
   },
   {
-    "name": "Knight",
+    "name": "ntminer",
     "description": "A mining pool under Open Source Miners.",
     "websiteLink": "https://ntminerpool.com",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/ntminer.png",
     "category": "Mine"
   },
   {
@@ -863,7 +863,7 @@
     "websiteLink": "https://nextpoolmining.com",
     "githubLink": null,
     "logo": null,
-    "category": "Mine"
+    "category": "Archive"
   },
   {
     "name": "Sigmanauts Mining Pool",
