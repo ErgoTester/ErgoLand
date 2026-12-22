@@ -742,7 +742,7 @@
     "description": "Ergo mining pool for GPU and ASIC. Regular payments, tutorials,",
     "websiteLink": "https://2miners.com/erg-mining-pool",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/2miners.svg",
     "category": "Mine"
   },
   {
@@ -750,7 +750,7 @@
     "description": "Crypto-mining pool for beginners and professionals",
     "websiteLink": "https://cruxpool.com/ergo",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/cruxpool.png",
     "category": "Mine"
   },
   {
@@ -790,7 +790,7 @@
     "description": "CryptoCurrency Mining Pools for Altcoins. We stand for Miners!",
     "websiteLink": "https://ergo.herominers.com",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/herominers.png",
     "category": "Mine"
   },
   {
@@ -806,7 +806,7 @@
     "description": "Our mission is to provide 100% clean and working pool, special",
     "websiteLink": "https://k1pool.com/pool/erg",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/k1pool.png",
     "category": "Mine"
   },
   {
@@ -830,7 +830,7 @@
     "description": "With Kryptex PPS+ mining pool, you get an honest, stable and predictable income.",
     "websiteLink": "https://pool.kryptex.com/erg",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/kryptex.png",
     "category": "Mine"
   },
   {
@@ -870,15 +870,15 @@
     "description": "Join our cosmic mining journey and earn rewards through our reliable, efficient mining pool.",
     "websiteLink": "https://my.ergoport.dev/cgi-bin/mining/mining_SR_mts.html#start-tab",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/sigmanauts.png",
     "category": "Mine"
   },
   {
-    "name": "Unicorn Pool",
+    "name": "666 Pool",
     "description": "UnicornPool is a world-class mining pool service platform,",
     "websiteLink": "https://www.666pool.com/#/pool-data?coin=ERGO",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/666pool.png",
     "category": "Mine"
   },
   {
@@ -886,7 +886,7 @@
     "description": "We bring money. WoolyPooly is one of the most profitable pools,",
     "websiteLink": "https://woolypooly.com/en/coin/erg",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/woolypooly.png",
     "category": "Mine"
   },
   {
@@ -1998,6 +1998,14 @@
     "category": "Game"
   },
   {
+    "name": "Mew Mosaik",
+    "description": "Mosaik dApps for mew finance",
+    "websiteLink": "https://pulse-mosaik-hq3r.vercel.app",
+    "githubLink": null,
+    "logo": "logo/project/mewfinance.png",
+    "category": "Mosaik"
+  },
+  {
     "name": "Ergo Astronaut",
     "description": "My builder hub for the Ergo blockchain — new websites and apps, fixes and improvements, built and maintained by Kyle Cox (@kshot9000).",
     "websiteLink": null,
@@ -2023,13 +2031,5 @@
     "logo": null,
     "category": "DApp",
     "publish": false
-  },
-  {
-    "name": "Mew Mosaik",
-    "description": null,
-    "websiteLink": "https://pulse-mosaik-hq3r.vercel.app",
-    "githubLink": null,
-    "logo": null,
-    "category": "Mosaik"
   }
 ]
