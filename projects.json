@@ -489,10 +489,10 @@
     "category": "Discover"
   },
   {
-    "name": "4EYES Consulting",
+    "name": "4EYES Labs",
     "description": "Consulting and Auditing group.",
     "websiteLink": null,
-    "githubLink": "https://github.com/4EYESConsulting",
+    "githubLink": "https://github.com/4EYESLabs",
     "logo": "logo/project/4eyesconsulting.png",
     "category": "Discover"
   },
@@ -655,7 +655,7 @@
     "websiteLink": "https://sigmaspace.io",
     "githubLink": null,
     "logo": "logo/project/sigmaspace.png",
-    "category": "Explorer"
+    "category": "Archive"
   },
   {
     "name": "Stability Nexus",
@@ -1244,11 +1244,11 @@
     "category": "Wallet"
   },
   {
-    "name": "Ergo Mobile Wallet",
-    "description": "Official Ergo Mobile Wallet for Android and iOS. Lightweight and simple to use.",
-    "websiteLink": "https://ergoplatform.org/en/mobile-wallets",
+    "name": "Ergo Wallet",
+    "description": "Official Ergo Wallet for Android,iOS and Desktop. Lightweight and simple to use.",
+    "websiteLink": "https://ergoplatform.org/en/ergo-wallet-app/",
     "githubLink": "https://github.com/ergoplatform/ergo-wallet-app",
-    "logo": null,
+    "logo": "logo/project/ergowallet.png",
     "category": "Wallet"
   },
   {
@@ -1321,7 +1321,7 @@
     "websiteLink": "https://chromewebstore.google.com/detail/safew-simple-and-fast-erg/fmpbldieijjehhalgjblbpgjmijencll",
     "githubLink": "https://github.com/ThierryM1212/SAFEW",
     "logo": "logo/project/safewwallet.png",
-    "category": "Wallet"
+    "category": "Archive"
   },
   {
     "name": "Satergo",
@@ -1377,7 +1377,7 @@
     "websiteLink": "https://ergolumen.net",
     "githubLink": "https://github.com/from-ufa/lumen",
     "logo": "logo/project/lumen.png",
-    "category": "Discover"
+    "category": "Archive"
   },
   {
     "name": "Pulse",
@@ -1745,7 +1745,7 @@
     "websiteLink": "https://www.cyberversewiki.com",
     "githubLink": null,
     "logo": "logo/project/cyberversewiki.png",
-    "category": "Discover"
+    "category": "Archive"
   },
   {
     "name": "Sigmanauts",
@@ -2023,5 +2023,13 @@
     "logo": null,
     "category": "DApp",
     "publish": false
+  },
+  {
+    "name": "Mew Mosaik",
+    "description": null,
+    "websiteLink": "https://pulse-mosaik-hq3r.vercel.app",
+    "githubLink": null,
+    "logo": null,
+    "category": "Mosaik"
   }
 ]
