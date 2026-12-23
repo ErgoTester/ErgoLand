@@ -579,7 +579,7 @@
   },
   {
     "name": "Ergo Wallet Statement",
-    "description": "Ergo Wallet Dashboard",
+    "description": "Ergo Wallet Dashboard.",
     "websiteLink": "https://ergo-wallet-statement.vercel.app",
     "githubLink": null,
     "logo": null,
@@ -611,7 +611,7 @@
   },
   {
     "name": "ErgoWatch",
-    "description": "Ergo Watch is a blockchain stats and monitoring utility that allows",
+    "description": "Ergo Watch is a blockchain stats and monitoring utility that allows.",
     "websiteLink": "https://ergo.watch",
     "githubLink": "https://github.com/abchrisxyz/ergowatch",
     "logo": "logo/project/ergowatch.svg",
@@ -846,7 +846,7 @@
     "description": "Here you can mine Monero or even more profitable coins but still get payments in Monero, the best private cryptocurrency.",
     "websiteLink": "https://moneroocean.stream",
     "githubLink": null,
-    "logo": null,
+    "logo": "logo/project/moneroocean.svg",
     "category": "Mine"
   },
   {
@@ -1003,7 +1003,7 @@
   },
   {
     "name": "SigUSD on Cryptocurrency Checkout",
-    "description": "Cryptocurrency Checkout is a Non-Custodial Payment Gateway providing plugins that make accepting multiple cryptocurrencies for your products and services as easy as entering your wallet addresses, and copying some code into your website or application.",
+    "description": "A Non-Custodial Payment Gateway providing plugins that make accepting multiple cryptocurrencies for your products and services as easy as entering your wallet addresses, and copying some code into your website or application.",
     "websiteLink": "https://cryptocurrencycheckout.com/coin/ergo",
     "githubLink": "https://github.com/CryptocurrencyCheckout",
     "logo": "logo/project/cryptocurrencycheckout.png",
@@ -1106,7 +1106,7 @@
     "category": "DApp"
   },
   {
-    "name": "Gluon Gold",
+    "name": "Gluon Gold V2",
     "description": "A novel autonomous crypto-backed stablecoin protocol.",
     "websiteLink": "https://gluon.gold",
     "githubLink": "https://github.com/StabilityNexus/Gluon-Ergo-UI",
@@ -1149,7 +1149,7 @@
   },
   {
     "name": "Paideia",
-    "description": "Paideia is an organization whose purpose is to create a functional, secure, and well-documented DAO software suite that supports DAOs as they form and develop. It will make it easy for anyone to initiate a DAO, distribute tokens using various methods, create proposals and collect votes. It will help various organizations share funds in a secure and fair way.",
+    "description": "Decentralized governance platform designed to help individuals and organizations create, manage, and operate Decentralized Autonomous Organizations (DAOs) securely and transparently.",
     "websiteLink": "https://paideia.im",
     "githubLink": "https://github.com/paideiadao",
     "logo": "logo/project/paideia.svg",
@@ -1253,7 +1253,7 @@
   },
   {
     "name": "Ergo Paper Wallet",
-    "description": "Ergo Paper Wallet is an easy-to-use cold wallet generator for Ergo Platform. With it is possible to completely offline generate a foldable and tamper-resistant paper wallet.",
+    "description": "An easy-to-use cold wallet generator for Ergo Platform. With it is possible to completely offline generate a foldable and tamper-resistant paper wallet.",
     "websiteLink": "https://ergopaperwallet.org",
     "githubLink": "https://github.com/arobsn/ergo-paper-wallet",
     "logo": null,
@@ -1261,7 +1261,7 @@
   },
   {
     "name": "Ergo Paper Wallet",
-    "description": "Ergo Paper Wallet is an easy-to-use cold wallet generator for Ergo Platform. With it is possible to completely offline generate a foldable and tamper-resistant paper wallet.",
+    "description": "An easy-to-use cold wallet generator for Ergo Platform. With it is possible to completely offline generate a foldable and tamper-resistant paper wallet.",
     "websiteLink": "https://ergopaperwallet.vercel.app",
     "githubLink": "https://codeberg.org/Fede88/ergo-paper-wallet",
     "logo": null,
@@ -1661,7 +1661,7 @@
   },
   {
     "name": "Ergo Poor Man's Wallet",
-    "description": "The Ergo Poors Man's Wallet (EPMW) project is a simple, DIY, low-cost hardware wallet for Ergo cryptocurrency, which was created during ErgoHackVII hackathon from the Ergo Hackathon series in October 2023. The wallet is designed to be affordable, with a total cost of around $10, including shipping cost of components to Europe.",
+    "description": "The Ergo Poors Man's Wallet (EPMW) project is a simple, DIY, low-cost hardware wallet for Ergo cryptocurrency. The wallet is designed to be affordable, with a total cost of around $10.",
     "websiteLink": null,
     "githubLink": "https://github.com/epmw/epmw",
     "logo": null,
@@ -1765,7 +1765,7 @@
   },
   {
     "name": "Ergo Node Radar",
-    "description": "This radar tracks public Ergo nodes and the peer advertisements they report. While a peer advertisement indicates that one node is aware of another, an active connection cannot be confirmed from this data alone. A higher number of reachable public nodes alongside active peer advertisements boosts overall network resilience, fault tolerance, and peer discovery.",
+    "description": "Tracks public Ergo nodes and the peer advertisements they report.",
     "websiteLink": "https://ergonoderadar.com",
     "githubLink": null,
     "logo": "logo/project/ergonoderadar.png",
